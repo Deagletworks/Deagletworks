@@ -1,6 +1,6 @@
 // =============================================================================
 // Company: Deagletworks / Crystal ARK
-// Engineer: Akima Isao
+// Engineer: Kujira Tenkyu
 // File Name: ref_toctou_sha256_boot_guard.v
 // Description: Hardware Boot Guard with Atomic Read-Verify-Lockout for TOCTOU Mitigation
 // Target: Xilinx/AMD 7-Series / UltraScale+ FPGA (Vivado v2026.1 compatible)
