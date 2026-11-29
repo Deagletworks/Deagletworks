@@ -1,3 +1,9 @@
+## 1. Core Architectural Pillars (Physical AI & Non-von Neumann Computing)
+## 2. 500MHz Pipelined QuPUF & 16D Sedenion FeRAM Engine
+## 3. Zero-TOCTOU Hardware Boot Guard & Live FPGA Benchmark
+## 4. C@I_Press Micro-Economic Wallet & Planetary Xcise Protocol
+## 5. Quickstart: RTL Simulation (Icarus Verilog) & Vivado v2026.1 Batch Flow
+
 # QPU-ARK (SAGA-20): Physical AI Processor & Non-von Neumann Post-Quantum Security Architecture
 
 > **Beyond "Mathematical AI" — Unleashing the Paradigm Shift to True "Physical AI"**  
