@@ -1,3 +1,21 @@
+# Hardware Atomic Boot Guard vs. Legacy Software Verification: FPGA Benchmark (`xc7a35tcpg236-1`)
+
+> **Eliminating the TOCTOU Vulnerability Window in Silicon**  
+> *Side-by-Side RTL Verification & Timing Analysis on AMD/Xilinx Artix-7 FPGA (Vivado v2026.1)*
+
+---
+
+## Executive Summary
+
+Conventional firmware bootloaders suffer from an inherent **Time-of-Check to Time-of-Use (TOCTOU)** vulnerability window: after copying boot images from external SPI Flash to shared SRAM, bus exposure and context-switching delays allow physical glitching or unauthorized code injection prior to CPU execution.
+
+This benchmark repository provides synthesizable Verilog RTL implementations comparing our **Atomic Hardware Boot Guard (`ref_toctou_sha256_boot_guard.v`)** against a **Legacy Software-Simulated Boot Guard (`ref_legacy_sw_boot_guard.v`)** on the same `xc7a35tcpg236-1` FPGA target:
+
+* **Zero TOCTOU Exposure:** Enforces hardware-level CPU reset lockout (`boot_ready = 0`) until on-the-fly streaming hash verification completes.
+* **Up to 5x Faster Boot Latency:** Verifies a 4KB boot image in **~2,050–3,000 cycles** vs. **10,300+ cycles** for sequential DMA-plus-software routines.
+* **Minimal Silicon Footprint:** Consumes approximately **280 LUTs and 140 FFs** with **0% CPU overhead** during verification.
+
+---
 # **【検証ガイド】ハードウェア・ブートガード（アトミックSHA-256 / TOCTOU対策）と従来型ソフトウェア・ブートガードの実測比較ベンチマークガイド (BENCHMARK\_VS\_TOCTOU.md)**
 
 本書は、AMD Vivado v2026.1環境下において、外部SPIフラッシュからのブートイメージ読み込み時に発生するタイムギャップ（TOCTOU窓）を突いた改ざん・グリッチ攻撃を完全に排除する「ハードウェア・アトミック・ブートガード（ref\_toctou\_sha256\_boot\_guard.v）」と、従来の「ソフトウェアによる逐次フェッチ・後判定方式（従来型TOCTOU脆弱モデル）」とを、同一FPGA（xc7a35tcpg236-1）上で同時実装・実測比較するためのベンチマーク手順書および検証ガイドです。
