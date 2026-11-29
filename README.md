@@ -477,6 +477,13 @@ set_false_path -from [get_ports ext_rst_n]
 <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/a97b3098-0f4d-4b01-9902-78b666c8c79d" />
 
 
+### ⚡ Artix-7（100MHz限界）から「1GHz ASIC化」で解放される圧倒的パフォーマンス
+
+* **【Step 1：実機検証】AMD Artix-7（`xc7a35tcpg236-1` / 100MHz上限）**：
+  普及型FPGAであるArtix-7は動作周波数 **100MHz** が実用限界ですが、それでも従来のTOCTOU対策回路を凌駕する常時物理遮断（LUT遅延＜1ns）と内蔵ピンポンBRAMによるバス負荷ゼロ演算を低コストで実証できます。
+* **【Step 2：本格量産】ASICハードマクロ（`.gds` / `.lef`）＆ 1.3μm FeRAM統合LSI（1.0 GHz フルスピード駆動）**：
+  FPGA特有の100MHzの周波数限界とデバイス単価の壁を取り払い、**ASIC化によってクロック周波数を10倍の「1GHz（1クロック＝1ナノ秒）」へ引き上げる**ことで、16元数幾何学演算のスループットは桁違いの次元へ到達します。
+  100MHzのArtix-7で実力を体感された企業様には、**1GHz ASIC化およびフィジカル量子AI統合LSI（量産単価数千円台）**への移行を全面サポートいたします。
 
 
 ### 「従来型ノイマン・パッチ回路（TOCTOUセキュアブート）」と「QPU-ARK（非ノイマン物理層コプロセッサ）」の圧倒的な構造差・性能差を実測比較
