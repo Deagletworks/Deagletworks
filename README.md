@@ -479,7 +479,7 @@ set_false_path -from [get_ports ext_rst_n]
 
 
 
-###「従来型ノイマン・パッチ回路（TOCTOUセキュアブート）」と「QPU-ARK（非ノイマン物理層コプロセッサ）」の圧倒的な構造差・性能差を実測比較
+### 「従来型ノイマン・パッチ回路（TOCTOUセキュアブート）」と「QPU-ARK（非ノイマン物理層コプロセッサ）」の圧倒的な構造差・性能差を実測比較
 
 従来型TOCTOU対策ブートガード サンプルRTL（ref_toctou_sha256_boot_guard.v）との、
 実機・EDAベンチマーク比較ガイド（BENCHMARK_VS_TOCTOU.md）で性能を比較して、現実の有効性をご確認頂けます。
