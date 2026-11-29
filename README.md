@@ -477,4 +477,28 @@ set_false_path -from [get_ports ext_rst_n]
 <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/a97b3098-0f4d-4b01-9902-78b666c8c79d" />
 
 
+
+
+###「従来型ノイマン・パッチ回路（TOCTOUセキュアブート）」と「QPU-ARK（非ノイマン物理層コプロセッサ）」の圧倒的な構造差・性能差を実測比較
+
+従来型TOCTOU対策ブートガード サンプルRTL（ref_toctou_sha256_boot_guard.v）との、
+実機・EDAベンチマーク比較ガイド（BENCHMARK_VS_TOCTOU.md）で性能を比較して、現実の有効性をご確認頂けます。
+
+• 構造と限界の比較サマリー:
+
+	• 設計パラダイム: 従来型はフォン・ノイマン型CPUの起動補助（命令フェッチ前提）に対し、QPU-ARKは非ノイマン・物理層直結（OS不要・CPUをI/Oに従属）を特徴とします。
+	• 防御有効期間: 従来型は起動時（S_FETCH〜S_VERIFY）の1回のみですが、QPU-ARKは稼働中の全クロック（1ナノ秒ごと）で常時物理監視を行います。
+	• 攻撃遮断レイテンシ: 従来型は起動後の外部通信・DMAからの攻撃に無防備ですが、QPU-ARKは異常ハザード検知から1クロック未満でマスタークロックを物理遮断します。
+	• 起動・検証オーバーヘッド: 従来型は全コード転送と64ラウンドハッシュ計算で1,088クロック以上の遅延が発生する一方、QPU-ARKは0クロック遅延で動作します。
+	• AI推論・幾何学演算: 従来型はAI演算機能を持たないのに対し、QPU-ARKは16元数（Sedenion）＆アンプリチューヘドロン演算を同時実行します。
+	• ホストバス占有率: 従来型はCPUがBRAMから命令を逐次フェッチし続けるため常時バスを占有しますが、QPU-ARKは1.5Mbit内蔵ピンポンBRAMにより占有率0%を実現します。
+ 
+• Vivado での比較検証手順:
+
+	• 従来型回路における start_boot から cpu_reset_release までの1,088クロック以上の待機時間や、起動後のランタイム攻撃に対する無力さを確認する手順が含まれます。
+	• QPU-ARKにおける異常パルス入力時の1ナノ秒未満での fused_clk 物理遮断や、内蔵BRAMピンポンバッファからのバス占有ゼロでのバースト読み出しを確認する手順が含まれます。
+ 
+（詳細なMarkdown手順書の全文は、リポジトリ内の BENCHMARK_VS_TOCTOU.md をご参照ください）
+
+
 Copyright (c) 2026 Deagletworks. All Rights Reserved.
