@@ -585,7 +585,8 @@ You can check the actual effectiveness by comparing the performance with the act
 <img width="1376" height="768" alt="10" src="https://github.com/user-attachments/assets/69b331ec-b064-4a81-84b6-143705348d6d" />
 <img width="1376" height="768" alt="11" src="https://github.com/user-attachments/assets/2b241a92-99da-4c6e-86df-170dfb0c0401" />
 <img width="1376" height="768" alt="12" src="https://github.com/user-attachments/assets/a092d209-4dbe-4757-8a4c-542581426db8" />
-<img width="1376" height="768" alt="13" src="https://github.com/user-attachments/assets/b898743f-38f9-46d8-b052-caf8668cb80d" />
+
+<img width="1376" height="768" alt="13" src="https://github.com/user-attachments/assets/e33d4e86-ed4c-4171-8e59-4111382b9b36" />
 
 
 Copyright (c) 2026 Deagletworks. All Rights Reserved.
