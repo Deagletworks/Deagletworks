@@ -532,10 +532,14 @@ Chips in My Number cards, transportation tickets, and public infrastructure term
 The `C@I_Press` chips installed in in-house PCs, SSDs, logistics vehicles, and manufacturing equipment autonomously reason about demand forecasting, supply chain optimization, and capital circulation (Xcise) without relying on external memory round trips or extremely hot data centers, realizing **security guarantees and overwhelmingly high efficiency management** at the same time.
 * **Seamless family/individual social life**: 
 Individual smartphones, cards, and smart home appliances are linked with a completely unique physical key, providing a safe and secure daily life that is completely free from entering IDs and passwords and from fear of information leaks.
-<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/7bf6fda6-1a62-443d-b25c-96d94f1861ed" />
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/a8de15a4-a395-4c00-ab7d-e93c00c206eb" />
 
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/a97b3098-0f4d-4b01-9902-78b666c8c79d" />
+<img width="1376" height="768" alt="Gemini_Generated_Image_mm6kqrmm6kqrmm6k" src="https://github.com/user-attachments/assets/17aba841-5ab1-4bcb-ad7e-ae980d29e18c" />
+
+
+<img width="1318" height="736" alt="Gemini_Generated_Image_5ssyvn5ssyvn5ssy (13)" src="https://github.com/user-attachments/assets/ac99b277-f65c-4c11-a87e-385520fc4507" />
+
+
+<img width="1318" height="736" alt="Gemini_Generated_Image_5ssyvn5ssyvn5ssy (14)" src="https://github.com/user-attachments/assets/017aa706-422b-491a-9026-399b981e337a" />
 
 
 ### ⚡ Overwhelming performance released by converting Artix-7 (100MHz limit) to 1GHz ASIC
