@@ -40,8 +40,9 @@ Of course, it is also possible to replace conventional AI calculations with micr
 
 For more information, please read the detailed article below and README.md of Crystal-Ark-White-Material.
 
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/cee2cf77-d62f-4b01-874e-38bb40214772" />
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/b730ee85-56d5-4dfb-a094-366c764a485e" />
+
+<img width="1318" height="736" alt="Gemini_Generated_Image_xpp6lxxpp6lxxpp6" src="https://github.com/user-attachments/assets/32433429-b63c-4d8a-96b8-a80b56a97dc8" />
+<img width="1318" height="736" alt="Gemini_Generated_Image_xpp6lxxpp6lxxpp6 (4)" src="https://github.com/user-attachments/assets/187c7a9c-1e40-40fb-a160-b7982c3e8a07" />
 
 
 # QPU-ARK Design Center: Contract IP provision service guide
@@ -50,14 +51,16 @@ For more information, please read the detailed article below and README.md of Cr
 ## 1. Service overview
 At the QPU-ARK Design Center, we will customize the **QPU-ARK Digital IP Core**, which implements next-generation physical layer security (1 nanosecond clock cutoff defense core) and 16 elements (Sedenion)/amplitude hedron geometric operations as a pure digital logic circuit, for your specified FPGA or ASIC process, and deliver the data as a **black box IP package (encrypted netlist/hard macro)**. (However, the QPU-ARK core device that we will manufacture and provide here is a normal digital product. To develop and manufacture a complete quantum AI product, a separate manufacturing contract NDA and a mass production contract with a manufacturing company mediated by our company are required.)
 
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/59663145-48f7-478e-9e02-c90c8b9245ca" />
+
+<img width="1318" height="736" alt="Gemini_Generated_Image_xpp6lxxpp6lxxpp6 (5)" src="https://github.com/user-attachments/assets/ba7a9929-b92c-4245-82c2-340dd12dbbc7" />
 
 ### Features of the digital version of the IP core provided (It is a two-dimensional electronic circuit version cut out at a low cost from the quantum version for ultra-low power, high-performance, ultra-high-speed inference prediction processing, quantum cryptographic crime complete defense, absolute information security authentication, etc.)
 * **Pure digital logic without special processes (fully compatible with CMOS/FPGA)**: No external HBM memory or special devices are required, and it can be directly integrated into existing standard FPGA evaluation boards or CMOS ASICs.
 * **1 nanosecond (1 clock) physical layer defense core**: Physically shuts off (freezes) the master clock in less than 1 clock when an illegal pulse or hazard is detected, without waiting for software monitoring or OS startup.
 * **URL binding & passwordless authentication (`qpu_url_bound_guard` standard)**: By directly binding your service's endpoint URL and contract code inside the hardware, we achieve physical layer zero trust authentication (4W proof token output) that does not require an ID or password.
 * **Low-latency host bus integration**: Utilize your existing CPU as a lightweight I/O controller while offloading heavy computation and security via an AXI4-Lite / PCIe bridge.
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/88a956a8-8ac7-432c-803f-d617a6cc9380" />
+
+<img width="1318" height="736" alt="Gemini_Generated_Image_xpp6lxxpp6lxxpp6 (1)" src="https://github.com/user-attachments/assets/34619a78-4abe-4fbf-ad9e-84c7f823553a" />
 
 ---
 
@@ -67,13 +70,15 @@ To protect intellectual property and ensure security, the RTL source code itself
 1. **Encrypted netlist (IEEE 1735 compliant `.dcp` / `.edf`)** or **Hard macro for ASIC (`.gds` / `.lef` / `.lib`)**
 2. **Black box port definition file (stub Verilog `.v`)**
 3. **Timing Constraint Template (`.sdc` / `.xdc`) and MMIO Register Specification**
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/d0e63561-6322-4aa0-8d4d-bac4c8c0b05e" />
+
+<img width="1318" height="736" alt="Gemini_Generated_Image_xpp6lxxpp6lxxpp6 (2)" src="https://github.com/user-attachments/assets/c837a940-e5d6-4ae5-96d8-addcd8e61a72" />
 
 
 ### List of future supported EDA environments and target devices (Support-Planning EDA Tools & Targets)
 
 This designThe center generates and delivers black box IP packages that are fully compliant with industry standard EDA flows. You can integrate it as is without changing your existing design environment.
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/6394f296-d294-4e0d-a640-c6e76eecfe5f" />
+
+<img width="1318" height="736" alt="Gemini_Generated_Image_xpp6lxxpp6lxxpp6 (3)" src="https://github.com/user-attachments/assets/420c3b51-b75e-42d4-8d46-8a43d3958173" />
 
 | Target classification | Compatible EDA tools/processes | Delivery data format (source code not disclosed) | Main target devices/applications |
 | :--- | :--- | :--- | :--- |
@@ -93,7 +98,8 @@ There is no need for actual board rental procedures or transportation costs. You
 | **Step 2: Generation and delivery of IP for prototyping/evaluation** | We will deliver the data of **"Encrypted netlist for evaluation (prototype/debug code binding version)"** with parameters burned in specifically for your company. | ① Connection destination endpoint URL<br>② Device DNA of evaluation FPGA board (64bit)<br>*The evaluation version has an upper limit on the number of shots for operation confirmation. |
 | **Step 3: Evaluation on actual equipment in your company's environment** | Please burn it onto your company's FPGA board and evaluate the calculation performance, power consumption, and 1ns cut-off operation on the actual equipment (online Q&A support included). | Actual machine testing in your company's laboratory |
 | **Step 4: Mass production license agreement/actual delivery** | After this decision is made, we will conclude a commissioned design fee (NRE) and a mass production royalty contract, and we will deliver the ``Mass production IP package (mass production code bound version)'' with the number of times restrictions removed. | Mass production endpoint URL/mass production contract code |
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/3fb6f589-139d-4c8b-be9f-b920c85b6822" />
+
+<img width="1318" height="736" alt="Gemini_Generated_Image_xpp6lxxpp6lxxpp6 (7)" src="https://github.com/user-attachments/assets/3c8512ba-bfe8-466c-9132-f3dc32bd2ee5" />
 
 ---
 ## 4. Contact/Application Desk
@@ -184,12 +190,14 @@ At our design center, we offer three license systems to suit your company's deve
 
 *The above amount is a guideline based on the standard configuration. We will provide an individual quote depending on the target device scale, bus specifications, and customization requirements.
 
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/7a2ae871-be53-4402-8d3e-e5ac2e9e78c1" />
+
+<img width="1318" height="736" alt="Gemini_Generated_Image_xpp6lxxpp6lxxpp6 (8)" src="https://github.com/user-attachments/assets/726512d7-eb87-4f6d-bb00-2be0477396c9" />
 
 
 
 ### [Special Provisions] Special license conditions for "large companies" and giant global companies under the Companies Act
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/c39fcfd2-549b-4cfc-9740-ba1611e5f8b5" />
+
+<img width="1318" height="736" alt="Gemini_Generated_Image_xpp6lxxpp6lxxpp6 (9)" src="https://github.com/user-attachments/assets/fc1a36d1-6fcc-4c0a-bec9-cd6e8dd9148e" />
 
 This IP package (encryption netlist, hard macro, design technology) is commercially available to "large companies" as defined in Article 2, Item 6 of the Japanese Companies Act (corporations with a capital of 500 million yen or more in the balance sheet or a total amount of 20 billion yen or more recorded in liabilities in the last business year), as well as global companies and corporate entities of similar size. When using and implementing this service, the following provisions stipulated in the technical reference ([Crystal-Ark-White-Material](https://github.com/Deagletworks/Crystal-Ark-White-Material)) will apply as special conditions in addition to or in place of the standard rate plan above.
 
@@ -258,7 +266,8 @@ To prevent "Valid license not found" or decryption errors during integration bui
 * This IP is built for the `Target FPGA Part` listed in `LICENSE_RECEIPT.txt`. 
 * Your Vivado environment must have a valid license (WebPACK / Standard Edition, or commercial/evaluation license for the device) that supports the target device. 
 * Please make sure that the environment variable `XILINX_LICENSE_FILE` is set to a valid `.lic` file path (or the license server's `port@host`).
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/b580b4bb-8a3e-4f17-9d97-56f555acff1d" />
+
+<img width="1318" height="736" alt="Gemini_Generated_Image_xpp6lxxpp6lxxpp6 (6)" src="https://github.com/user-attachments/assets/da29bc93-5521-4d1e-9a7c-0ada5ca85bf2" />
 
 ---
 
@@ -429,7 +438,8 @@ set_false_path -from [get_ports ext_rst_n]
 ---
 
 ## 🚀 [Full-scale industry/mass production collaboration program] Physical quantum AI integrated LSI (`qpu_unified_system_top` full implementation version)
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/692b4728-9abc-48bb-8af9-fe016cc53fed" />
+
+<img width="1318" height="736" alt="Gemini_Generated_Image_5ssyvn5ssyvn5ssy (10)" src="https://github.com/user-attachments/assets/0dfb7e8e-e3c1-4364-b871-297777842043" />
 
 
 In addition to the above-mentioned digital IP core for FPGA/ASIC (2D electronic circuit version of 1st layer amplifier hedron + 1ns defense nuclear), the final completed chip "Physical Quantum AI integrated LSI (Physical Quantum-AI Unified LSI)''** We are accepting collaborations for prototype and mass production projects.
@@ -453,14 +463,16 @@ Since this program is a full-scale LSI manufacturing project that involves a spe
 | :--- | :--- | :--- | :--- |
 | **Phase 1: Prototype/process integration demonstration**<br>(MPW/engineering sample prototype) | **Minimum 50 million yen~**<br>(Prototype development cost, mask, fab commission fee, etc.) | Prototype sample evaluation | ・Full integrated logical and physical design specifications will be disclosed after signing a strict NDA. <br>・Prototype wafer/ES chip manufacturing and actual quantum physics inference/QuPUF demonstration in collaboration with collaborative foundries/manufacturing partners. |
 | **Phase 2: Construction of a full-scale commercial mass production line**<br>(Dedicated mask/mass production fab launch) | **Hundreds of millions of yen~**<br>(Initial mass production equipment/dedicated mask investment) | **Chip unit price: Thousands of yen/piece**<br>(Industrial/Automotive/DC/Mobile mass production) | ・Conclusion of mass production manufacturing contract and patent license agreement. <br>・Large-scale mass production supply of ultra-low power AI accelerators for data centers, physical layer eSIM/WALLET chips for next-generation smartphones, and security LSIs for vehicles and social infrastructure. |
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/90142ab5-8504-42a9-af38-2e06642bdbe3" />
+
+<img width="1318" height="736" alt="Gemini_Generated_Image_5ssyvn5ssyvn5ssy (12)" src="https://github.com/user-attachments/assets/518df6b7-94dc-4a10-abee-8bddfd27ce23" />
 
 
 * **Collaboration partners**: Domestic and overseas semiconductor device manufacturers (IDMs), foundries, major electrical and communication infrastructure companies, data center operators, and business companies making strategic investments in next-generation AI hardware.
 * **Contact Us**: For inquiries about signing a non-disclosure agreement (NDA) or initial collaboration, please contact ``kujiraairplane@gmail.com'' with your company name, department, and business plan outline (*We will respond individually only to companies and organizations that we deem appropriate based on our standards).
 
 ### 🏭 Overwhelming superiority of the manufacturing process: No expensive ASML EUV exposure equipment required! Fully achievable with existing 1.3μm FeRAM process
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/6c6eb001-8635-4646-9998-9177f057a792" />
+
+<img width="1318" height="736" alt="Gemini_Generated_Image_5ssyvn5ssyvn5ssy (11)" src="https://github.com/user-attachments/assets/42841efe-80ac-42a8-898b-b5568ef65936" />
 
 
 The biggest feature of this ``Physical Quantum AI Integrated LSI (QPU-ARK)'' is that it does not rely on the ``miniaturization race (3nm / 2nm)'' like conventional von Neumann type AI chips.
