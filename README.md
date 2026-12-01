@@ -461,7 +461,7 @@ set_false_path -from [get_ports ext_rst_n]
 
 ### 🏭 製造プロセスの圧倒的優位性：高価なASML製EUV露光装置は一切不要！既存の1.3μm FeRAMプロセスで十分実現可能
 <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/6c6eb001-8635-4646-9998-9177f057a792" />
-
+https://note.com/kujiraairplane/n/n5586e8afc6be?magazine_key=m0aaa0bfd671f
 
 本『フィジカル量子AI統合LSI（QPU-ARK）』の最大の特徴は、従来のフォン・ノイマン型AIチップのような「微細化競争（3nm / 2nm）」に一切依存しない点にあります。
 
