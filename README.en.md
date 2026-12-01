@@ -472,6 +472,8 @@ Since this program is a full-scale LSI manufacturing project that involves a spe
 
 ### 🏭 Overwhelming superiority of the manufacturing process: No expensive ASML EUV exposure equipment required! Fully achievable with existing 1.3μm FeRAM process
 
+https://note.com/kujiraairplane/n/n5586e8afc6be?magazine_key=m0aaa0bfd671f
+
 <img width="1318" height="736" alt="Gemini_Generated_Image_5ssyvn5ssyvn5ssy (11)" src="https://github.com/user-attachments/assets/42841efe-80ac-42a8-898b-b5568ef65936" />
 
 
