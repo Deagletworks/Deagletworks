@@ -697,9 +697,9 @@ Simply integrating QPU-ARK as a sub-processor (via PCIe, AXI4, or custom ASIC) e
 * **超軽量スマートグラスと「地球防衛センサーグリッド」:** 重い推論をP2Pブロックチェーン結合された世界中のCrystal-Arkノードへ分散オフロードすることで、通常の眼鏡と同等の軽量スマートグラスからミリ秒以下のAR・AI対話が可能になります。同時に、各ノード最上層のDivine層が改ざん不可能な **Crystal-Ark Grid** を形成し、宇宙放射線の $1\text{m}$ 精度リアルタイムマッピングや、地殻歪みに伴う微弱重力波・縦波の逆問題1ショット解析による地震波（P波・S波）の事前予測を、中央集権的な独占を排した形で実現します。
 
 
-<img width="1376" height="768" alt="Gemini_Generated_Image" src="https://github.com/user-attachments/assets/c7d2b7d6-94a5-4302-962f-ce5bb3581456" />
-
 # QPU-ARK 次世代セキュアWALLET アーキテクチャ技術提案書
+
+<img width="1376" height="768" alt="Gemini_Generated_Image" src="https://github.com/user-attachments/assets/c7d2b7d6-94a5-4302-962f-ce5bb3581456" />
 
 **― 公的個人認証（マイナンバーカード）とハードウェア不可分防衛核による、TOCTOUランサムウェア根絶および行政・決済インフラの完全自律化 ―**
 
