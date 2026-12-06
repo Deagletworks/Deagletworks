@@ -699,7 +699,6 @@ Simply integrating QPU-ARK as a sub-processor (via PCIe, AXI4, or custom ASIC) e
 
 # QPU-ARK 次世代セキュアWALLET アーキテクチャ技術提案書
 
-<img width="1376" height="768" alt="Gemini_Generated_Image" src="https://github.com/user-attachments/assets/c7d2b7d6-94a5-4302-962f-ce5bb3581456" />
 
 **― 公的個人認証（マイナンバーカード）とハードウェア不可分防衛核による、TOCTOUランサムウェア根絶および行政・決済インフラの完全自律化 ―**
 
