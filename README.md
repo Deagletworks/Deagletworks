@@ -1,4 +1,5 @@
 🌐 **Language:** **日本語** | [English (Global Enterprise & Technical Portal)](./README.en.md)
+<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/a9f814eb-039c-422b-b721-f64f289d7405" />
 
 ## コア・アーキテクチャー声明：C@I_Press × Crystal-ARK データベース
 
