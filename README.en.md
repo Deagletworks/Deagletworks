@@ -225,22 +225,22 @@ Insufficient digits (15 digits or less) or excess (17 digits or more) may cause 
 
 Please be careful not to misidentify characters (0 [zero] and O [o], 8 and B, 1 and I/l are alphabetic characters that are not included in hexadecimal numbers).
 
-[Supplementary information on acquisition commands (AMD Vivado)]
+[Notes on Retrieval Command (AMD Vivado)]
 
-To check using the GUI (Hardware Manager): After connecting to the target FPGA, execute the following using the Tcl Console.
+When using the GUI (Hardware Manager): After connecting to the target FPGA, execute the following in the Tcl Console:
 
-Tcl
 get_property REGISTER.EFUSE.FUSE_DNA [current_hw_device]
-When checking with 16-digit normalization and digit number check (Tcl one-liner):
 
-Tcl
+To retrieve the value formatted as a 16-character string (with a length check) — use this Tcl one-liner:
+
 set dna [string toupper [string map {_ "" " " ""} [get_property REGISTER.EFUSE.FUSE_DNA [current_hw_device]]]]
 puts "DNA_LEN=[string length $dna] HEX64=$dna"
-*Please make sure that DNA_LEN=16 is displayed and that all 16 digits are 0-9 or A-F.
 
-64-bit device DNA (16 half-width hexadecimal digits):
+* Ensure that the output shows "DNA_LEN=16" and that all 16 characters are within the range 0–9 or A–F.
 
-64'h [ ____ ] - [ ____ ] - [ ____ ] - [ ____ ] (16 digits in total)
+64-bit Device DNA (16-character hexadecimal string):
+
+64'h [ ____ ] - [ ____ ] - [ ____ ] - [ ____ ]  (16 characters total)
 ---
 ## 5. License plan/pricing overview (Licensing & Pricing Overview)
 
