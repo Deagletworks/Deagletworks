@@ -223,13 +223,13 @@ IPバージョンは Ver X.Y (16'hXXXX) の形式で指定してください。
 
 GUI（Hardware Manager）で確認する場合：ターゲットFPGAへ接続後、Tcl Console で以下を実行します。
 
-Tcl
 get_property REGISTER.EFUSE.FUSE_DNA [current_hw_device]
+
 16桁正規化・桁数チェック付きで確認する場合（Tclワンライナー）：
 
-Tcl
 set dna [string toupper [string map {_ "" " " ""} [get_property REGISTER.EFUSE.FUSE_DNA [current_hw_device]]]]
 puts "DNA_LEN=[string length $dna] HEX64=$dna"
+
 ※ DNA_LEN=16 と表示されること、および16桁すべてが 0-9 または A-F であることを確認してください。
 
 64-bit デバイスDNA（半角16進数16桁）：
