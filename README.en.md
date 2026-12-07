@@ -71,6 +71,15 @@ To protect intellectual property and ensure security, the RTL source code itself
 2. **Black box port definition file (stub Verilog `.v`)**
 3. **Timing Constraint Template (`.sdc` / `.xdc`) and MMIO Register Specification**
 
+[Provisions Regarding License Categories]
+
+Preparation of Evaluation Environment: You are responsible for procuring the standard FPGA board (e.g., Artix-7 xc7a35tcpg236-1) to be used for hardware evaluation. Following the execution of an NDA, we will provide an encrypted evaluation netlist, bound to the device DNA of your specific board, via online delivery.
+
+Standard Digital IP License (for standard CMOS / FPGA mass production): Integration of the QPU-ARK core—configured as a purely digital logic circuit (featuring single-clock interruption, ARX-based avalanche verification, and 16-ary digital arithmetic)—into existing SoCs or FPGAs is permitted subject to "Mass Production GO" approval (governed by agreements covering NRE costs, per-unit IP fees, and/or unit-based royalties).
+
+FeRAM Integration / Quantum AI Manufacturing License (for specialized processes): For projects involving the integration of on-chip non-volatile ferroelectric RAM (FeRAM "ping-pong" banks) or the ASIC fabrication of complete Quantum AI devices—including components that utilize physical response fluctuations—a separate manufacturing-focused NDA and a mass-production agreement (facilitated through our designated manufacturing partners) are required, in addition to the standard digital IP agreement.
+
+
 <img width="1318" height="736" alt="Gemini_Generated_Image_xpp6lxxpp6lxxpp6 (2)" src="https://github.com/user-attachments/assets/c837a940-e5d6-4ae5-96d8-addcd8e61a72" />
 
 
