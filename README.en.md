@@ -726,8 +726,6 @@ By uniting 3D-stacked FeRAM with iteration-free geometric inference, CRYSTAL-ARK
 
 # QPU-ARK Next-Generation Secure Wallet Architecture Whitepaper
 
-<img width="1376" height="768" alt="Gemini_Generated_Image (1)" src="https://github.com/user-attachments/assets/c7b4a8e6-d6b5-48e0-bc56-0fe54c69737c" />
-
 **— Eradicating TOCTOU Ransomware and Enabling Autonomous Administrative & Payment Infrastructures via Public Personal Authentication (My Number Card) and Hardware Atomic Defense Cores —**
 
 * **Document ID**: WP-QPU-ARK-2026-1205-EN
