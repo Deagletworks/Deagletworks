@@ -258,7 +258,7 @@ To safeguard proprietary hardware-security technologies, all evaluation and lice
    Commercial products shipped under a valid mass-production license are required to display the designated identification mark (e.g., `Powered by QPU-ARK`) or an agreed equivalent attribution. Any commercial product exhibiting the equivalent hardware-security behavior without such authorized marking shall be treated as an unlicensed infringing product.
 
 
-Example of how to fill out the form
+Contract Example
 
 - [ ] I have reviewed the above intellectual property protection provisions and the criteria for determining imitation, and I agree not to use the material for purposes other than evaluation, nor to engage in reverse engineering or unauthorized implementation. 
 - Applicant (Person in Charge) – Name / Title: [                                        ]
