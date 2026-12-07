@@ -242,8 +242,23 @@ puts "DNA_LEN=[string length $dna] HEX64=$dna"
 
 64'h [ ____ ] - [ ____ ] - [ ____ ] - [ ____ ]  (16 characters total)
 
-### 5. Acknowledgment of Intellectual Property Protection and Criteria for Determining Imitation (Required)
-(Insert the text for Pattern A or B here)
+
+### 5. Intellectual Property Protection, Infringement Criteria & Mandatory Marking
+
+To safeguard proprietary hardware-security technologies, all evaluation and licensing engagements are governed by the following strict terms:
+
+1. **Criteria for Unauthorized Imitation & Infringement**  
+   The physical-layer security mechanisms embedded in the QPU-ARK IP core—specifically the **"1-Cycle Physical Clock-Freeze via Clock-Low Latching"** and the **"Hardware Lockout via ARX (Add-Rotate-XOR) Avalanche Diffusion"**—constitute core patented technologies and trade secrets held by Crystal-ARK / Deagletworks.  
+   If any party, after receiving or evaluating this IP environment, manufactures, uses, or sells any product, ASIC, or FPGA implementing identical or equivalent circuit behavior without executing a formal commercial license ("Production GO" authorization or Per-Unit IP Royalty Agreement), **such implementation shall be deemed unauthorized misappropriation and patent infringement regardless of claimed independent development, and will be subject to immediate legal action, including injunctive relief and damages.**
+
+2. **Prohibition of Reverse Engineering & Unauthorized Transfer**  
+   Disassembly, netlist extraction, reverse engineering, or replication/deployment of encrypted netlists (`.dcp` / `.edf`), hard macros, or bitstreams onto any device other than the registered Target Device DNA is strictly prohibited.
+
+3. **Mandatory Logo / Identification Marking in Mass Production**  
+   Commercial products shipped under a valid mass-production license are required to display the designated identification mark (e.g., `Powered by QPU-ARK`) or an agreed equivalent attribution. Any commercial product exhibiting the equivalent hardware-security behavior without such authorized marking shall be treated as an unlicensed infringing product.
+
+
+Example of how to fill out the form
 
 - [ ] I have reviewed the above intellectual property protection provisions and the criteria for determining imitation, and I agree not to use the material for purposes other than evaluation, nor to engage in reverse engineering or unauthorized implementation. 
 - Applicant (Person in Charge) – Name / Title: [                                        ]
