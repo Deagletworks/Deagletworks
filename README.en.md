@@ -160,32 +160,87 @@ This sheet is a form for specifying unique identification parameters to be burne
 ### 3. URL binding license identification parameter (required)
 Please enter the identification information to authenticate the "Where" and "How" of this IP at the hardware physical layer.
 
-#### ① Connection destination endpoint URL or normalized URI (128-bit hash generation source)
-* **[Pattern A: Cloud/Internal DNS environment]** 
-Please enter the absolute URL including FQDN (Fully Qualified Domain Name). 
-(You can check using the Network tab of the browser developer tools `F12` or `nslookup`) 
-* Example: `https://example.co.jp`
-* **[Pattern B: External cutoff/offline lab environment (local IP/PC direct connection)]** 
-Please specify a unique canonicalized URI in the following format (you can check this by running `hostname` in your PC's terminal). 
-* Format: `qpu://<your company domain>/<debug PC host name>/<department or project name>` 
-* Example: `qpu://example.co.jp/WORKSTATION-EDALAB04/soc-team`
+*If there is a violation of the input rules (including spaces, mismatched upper and lower case letters, mishandling of trailing slashes, etc.), the hardware comparison will not match and it will not work.
 
-* **★ Specified URL/canonicalized URI (exact string)**: 
-`[ ]`
+① Connection destination endpoint URL or normalized URI (128-bit hash generator)
+[Input check rules (common to all patterns)]
 
-#### ② Contract/use classification code (for `How` parameter)
-* **Target project/product name**: `[Example: Next-generation edge AI accelerator prototype]`
-* **Desired IP version**: `[ Example: Ver 2.0 (16'h0200) ]` 
-*The actual `EXPECTED_HOW_CODE (32-bit)` will be numbered and issued by our design center based on the above information and NDA contract number, and will be written on the delivery note.
+Please do not include leading or trailing half-width spaces, line breaks, or full-width characters.
 
----
+Please use lowercase letters (a-z) for all letters (for example, WORKSTATION-EDALAB04 → workstation-edalab04).
+
+Do not add a trailing slash (/) (e.g. [https://example.co.jp](https://example.co.jp) instead of [https://example.co.jp/](https://example.co.jp/)).
+
+If a port number (e.g.:8443) or path is required, please specify the exact string to actually connect.
+
+[Pattern A: Cloud/Internal DNS environment]
+
+Please enter the scheme (in principle https://) + lowercase FQDN (+pass/port as required, ending/none).
+
+How to check: Run nslookup <domain name> in the Network tab of your browser developer tools (F12) or in a command prompt/terminal.
+
+Example: [https://auth-gateway.example.co.jp](https://auth-gateway.example.co.jp)
+
+[Pattern B: External cutoff/offline lab environment (local IP/PC direct connection)]
+
+Please specify a unique normalized URI in the following format (all lowercase letters, no trailing characters).
+
+Format: qpu://<your domain in lower case>/<debug PC host name in lower case>/<department or project name in lower case>
+
+Host name confirmation command:
+
+Linux/macOS: hostname
+
+Windows (PowerShell/CMD): hostname or $env:COMPUTERNAME.ToLower()
+
+Example: qpu://example.co.jp/workstation-edalab04/soc-team
+
+★ Specified URL/normalized URI (exact string, lower case, no trailing slash):
+
+[ ]
+
+② Contract/use classification code (for How parameter)
+[Input check rules]
+
+Half-width alphanumeric characters, hyphens, and underscores are recommended for target project/product names (up to 32 characters).
+
+Please specify the IP version in the format Ver X.Y (16'hXXXX).
+
+The actual EXPECTED_HOW_CODE (32-bit) will be numbered and issued by our design center based on the NDA contract number, license classification (evaluation version/mass production GO approved/digital IP unit price/FeRAM/quantum AI manufacturing contract target, etc.), and IP version, and will be written on the delivery note.
+
+Target project/product name: [Example: card-reader-interposer-eval]
+
+Desired IP version: [Example: Ver 2.0 (16'h0200)]
+
+Assumed license category (select your preference): [ ] Evaluation verification (FPGA) [ ] Mass production GO approval (digital IP) [ ] ARM SoC IP unit price [ ] FeRAM/Quantum AI manufacturing contract
 
 ### 4. Evaluation target board unique ID (required only for prototype/evaluation builds)
-To prevent duplication and unauthorized diversion to non-contracted devices, please enter the **Unique Device DNA (64-bit Hex)** of one FPGA board used for evaluation.
+To prevent duplication and unauthorized diversion to non-contracted devices, please enter the unique device DNA (64-bit Hex) of one FPGA board used for evaluation.
 
-* **64-bit device DNA (16 hexadecimal digits)**: `64'h[ ____ _ ____ _ ____ _ ____ ]` 
-* *AMD (Xilinx) How to check in Vivado: After connecting to the target FPGA in Hardware Manager, execute `get_property REGISTER.EFUSE.FUSE_DNA [current_hw_device]` in Tcl Console to display the hexadecimal string.
+[Input check rules (number of digits/character type)]
 
+Please enter exactly 16 half-width hexadecimal digits (64-bit) (64'h, 0x, space, underscore _ should be treated as the outer frame of the entry field, and please make sure to use pure 16-digit hex characters 0-9, A-F / a-f).
+
+Insufficient digits (15 digits or less) or excess (17 digits or more) may cause build errors/verification mismatches.
+
+Please be careful not to misidentify characters (0 [zero] and O [o], 8 and B, 1 and I/l are alphabetic characters that are not included in hexadecimal numbers).
+
+[Supplementary information on acquisition commands (AMD Vivado)]
+
+To check using the GUI (Hardware Manager): After connecting to the target FPGA, execute the following using the Tcl Console.
+
+Tcl
+get_property REGISTER.EFUSE.FUSE_DNA [current_hw_device]
+When checking with 16-digit normalization and digit number check (Tcl one-liner):
+
+Tcl
+set dna [string toupper [string map {_ "" " " ""} [get_property REGISTER.EFUSE.FUSE_DNA [current_hw_device]]]]
+puts "DNA_LEN=[string length $dna] HEX64=$dna"
+*Please make sure that DNA_LEN=16 is displayed and that all 16 digits are 0-9 or A-F.
+
+64-bit device DNA (16 half-width hexadecimal digits):
+
+64'h [ ____ ] - [ ____ ] - [ ____ ] - [ ____ ] (16 digits in total)
 ---
 ## 5. License plan/pricing overview (Licensing & Pricing Overview)
 
