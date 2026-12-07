@@ -852,6 +852,10 @@ Every business expense or revenue transaction automatically records a hardware-s
 
 ---
 
+Implementation Path: Interposer LSI between Terminal and Reader (from FPGA Verification to ASIC) and Integration with Microcontrollers/Secure Elements. A key practical advantage of this architecture is that it can be implemented as a hardware interposer or external coprocessor positioned between a host terminal and the interface (or control bus) for official authentication media—without requiring a complete redesign of the IC cards or the host microcontrollers themselves. Since an RTL design and a verification path using actual FPGA hardware have already been established, the system can first undergo evaluation and validation (via FPGA) to confirm key behaviors—such as TOCTOU (Time-of-Check to Time-of-Use) mitigation, single-clock freezing, ARX-based avalanche effect verification, and FeRAM "ping-pong" bank recording—before transitioning to a dedicated LSI (ASIC) based on specific requirements. This approach is highly compatible with systems utilizing secure microcontrollers (such as secure elements or embedded security solutions from vendors like STMicroelectronics) as well as technologies from domestic vendors specializing in flash-based microcontrollers and non-volatile memory (e.g., companies with roots in Hitachi or Fujitsu). Consequently, it serves as a practical implementation option for the next generation of "My Number" cards and the modernization of government and payment infrastructure.
+
+
+
 ## 6. Host-Side API Driver & Bridge Reference Implementation (Python)
 
 Below is a reference Python driver implementation demonstrating how a host application (PC, mobile device, or payment terminal) communicates with the QPU-ARK hardware IP over Memory-Mapped I/O (AXI-Lite / PCIe / USB-UART bridge) to bind My Number Card physical entropy and generate PQC signatures.
