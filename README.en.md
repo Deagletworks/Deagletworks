@@ -1,6 +1,7 @@
 🌐 **Language:** [日本語](./README.md) | **English (Global Enterprise & Technical Portal)**
 mermaid graph LR A[Host CPU / SoC / PCIe] -->|24-bit SPI / AXI4-Lite| B[1ns Clock-Freeze Defense Core] B -->|Hazard < 1ns| C((Physical Clock Lockout)) B -->|Valid Phase| D[16D Sedenion & Amplituhedron Core] D -->|1GHz / Zero Bus Load| E[1.5Mbit On-Chip Ping-Pong BRAM] E -->|Burst Read| A D -.->|1.3um FeRAM + VCSEL| F[256-bit QuPUF & PQC Signature] 
 
+<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/71cf580e-10a0-4f9c-83bd-5ce5bfbc0204" />
 
 ## Core Architectural Statement: C@I_Press × Crystal-ARK Database
 
