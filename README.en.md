@@ -241,8 +241,16 @@ puts "DNA_LEN=[string length $dna] HEX64=$dna"
 64-bit Device DNA (16-character hexadecimal string):
 
 64'h [ ____ ] - [ ____ ] - [ ____ ] - [ ____ ]  (16 characters total)
+
+### 5. Acknowledgment of Intellectual Property Protection and Criteria for Determining Imitation (Required)
+(Insert the text for Pattern A or B here)
+
+- [ ] I have reviewed the above intellectual property protection provisions and the criteria for determining imitation, and I agree not to use the material for purposes other than evaluation, nor to engage in reverse engineering or unauthorized implementation. 
+- Applicant (Person in Charge) – Name / Title: [                                        ]
+- Date of Application: 202X, __ / __ (Month/Day)
+
 ---
-## 5. License plan/pricing overview (Licensing & Pricing Overview)
+## ６. License plan/pricing overview (Licensing & Pricing Overview)
 
 At our design center, we offer three license systems to suit your company's development phase, ranging from a "prototype/evaluation plan" that reduces hurdles in initial verification, to a "single URL mass production plan" and "royalty-free purchase plan" depending on the scale of mass production.
 
@@ -279,7 +287,7 @@ For individual users, technical college students, university students, graduate 
 * If you send us the submitted documents and the device DNA/identification URI of the evaluation board, we will issue a dedicated license code (`EXPECTED_HOW_CODE`) for academic research.
 
 
-### 6. Return address/inquiries
+### ７. Return address/inquiries
 After filling out the form, please return it to the address below via email. After receiving the package, we will deliver the encrypted IP package (`.dcp` / `.edf` + black box stub file) via Secure Link, usually within 10 to 20 business days, only if we determine that it is appropriate according to our standards after receiving confirmation.
 However, in principle,
 * **For this service, we will only contact you regarding commissions and contracts if we deem it appropriate.
