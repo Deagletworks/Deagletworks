@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24961699.svg)](https://doi.org/10.5281/zenodo.24961699)
+
 🌐 **Language:** [日本語](./README.md) | **English (Global Enterprise & Technical Portal)**
 mermaid graph LR A[Host CPU / SoC / PCIe] -->|24-bit SPI / AXI4-Lite| B[1ns Clock-Freeze Defense Core] B -->|Hazard < 1ns| C((Physical Clock Lockout)) B -->|Valid Phase| D[16D Sedenion & Amplituhedron Core] D -->|1GHz / Zero Bus Load| E[1.5Mbit On-Chip Ping-Pong BRAM] E -->|Burst Read| A D -.->|1.3um FeRAM + VCSEL| F[256-bit QuPUF & PQC Signature] 
 
