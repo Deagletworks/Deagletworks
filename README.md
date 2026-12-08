@@ -1,4 +1,6 @@
 https://doi.org/10.5281/zenodo.24961699
+<img width="193" height="20" alt="image" src="https://github.com/user-attachments/assets/76d629dd-8f2f-4f31-bc40-cbcd0f3d2478" />
+
 
 🌐 **Language:** **日本語** | [English (Global Enterprise & Technical Portal)](./README.en.md)
 <img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/a9f814eb-039c-422b-b721-f64f289d7405" />
