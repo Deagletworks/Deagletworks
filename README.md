@@ -1,5 +1,4 @@
-https://doi.org/10.5281/zenodo.24961699
-<img width="193" height="20" alt="image" src="https://github.com/user-attachments/assets/76d629dd-8f2f-4f31-bc40-cbcd0f3d2478" />
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24961699.svg)](https://doi.org/10.5281/zenodo.24961699)
 
 
 🌐 **Language:** **日本語** | [English (Global Enterprise & Technical Portal)](./README.en.md)
