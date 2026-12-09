@@ -1093,7 +1093,7 @@ if __name__ == "__main__":
 * **TOCTOU改ざん耐性検証**: 1層目と2層目の境界タイミングでの1bitノンス改ざんに対し、256-bit署名出力の約50%のビット反転（厳格な雪崩基準の達成）を実証。
 * **タイミング収束性**: クライアント統合環境において Worst Negative Slack (WNS) > 8.0ns を達成し、実機での安定動作を確認済み。
 
-Copyright (c) 2026 Deagletworks. All Rights Reserved.
+
 
 
 
@@ -1262,3 +1262,7 @@ flowchart TB
     WR_CTRL -->|"128-bit Parallel Write"| BANK_B
     BANK_A <-->|"Exclusive Toggle"| MUX
     BANK_B <-->|"Exclusive Toggle"| MUX
+
+
+
+Copyright (c) 2026 Deagletworks. All Rights Reserved.
