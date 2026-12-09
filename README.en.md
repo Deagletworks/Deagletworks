@@ -1125,6 +1125,18 @@ This architecture has been verified across both RTL simulation (`iverilog` / `vv
 * **Timing Closure**: Achieved a Worst Negative Slack (WNS) > 8.0 ns in the client integration build, confirming stable physical hardware operation.
 
 
+
+### Seamless Migration from Existing Von Neumann Systems
+
+Even the strongest hardware defense against TOCTOU exploits and OS hijacking becomes difficult to adopt if it requires rewriting an entire existing software stack from scratch. **QPU-ARK** is structured so teams can transition incrementally while preserving existing operational workflows:
+
+* **Absorb Legacy I/O via Parallel ARM + AXI Arbitration:** General-purpose OS tasks, existing application interfaces, and audit-log reads are handled through parallel ARM wrappers over an AXI interconnect, keeping compatibility with established host and peripheral layers.
+* **Isolate Critical Compute & Defense in Non-Von Neumann Logic:** Geometric state-space evaluation, ARX-based signing, and atomic commits to FeRAM ping-pong banks run inside an isolated, asynchronously decoupled hardware domain—eliminating Check-to-Use race windows and OS-level tampering paths[cite: 10, 13, 14, 15, 17, 21].
+* **Incremental Adoption Path:** Teams can start with FPGA/RTL verification, coproscessor/interposer integration, or targeted high-assurance modules before expanding into deeper system integration[cite: 14, 16].
+
+
+
+
 ## Architectural Insight: How QPU-ARK / FePU Achieves a Non-Von Neumann Transition Without Sacrificing Legacy Compatibility
 
 ### 1. The "Compatibility Dilemma" in Next-Generation Computing
