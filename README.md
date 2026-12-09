@@ -1094,3 +1094,171 @@ if __name__ == "__main__":
 * **タイミング収束性**: クライアント統合環境において Worst Negative Slack (WNS) > 8.0ns を達成し、実機での安定動作を確認済み。
 
 Copyright (c) 2026 Deagletworks. All Rights Reserved.
+
+
+
+## アーキテクチャ解説：なぜ QPU-ARK / FePU は既存アプリ互換性を犠牲にせず非フォンノイマン移行を実現できるのか
+
+### 1. 次世代計算基盤における「互換性のジレンマ」
+次世代の非フォンノイマン型プロセッサや量子・物理AIアクセラレータが実用化・普及するうえで、最大の障壁となるのは演算理論そのものではなく、**既存のソフトウェア資産（OS、ミドルウェア、アプリケーションエコシステム）との互換性**です。巨大プラットフォーム企業からエッジ端末開発者に至るまで、既存のアプリ資産をすべて破棄して一から書き直す「全面的な断絶（ハードフォーク）」は現実的ではありません。
+
+一方で、従来のCPU/GPU/TPUのように汎用OSやフォンノイマン型メモリ空間の延長線上に新演算器を置くと、メモリアクセス遅延（フォンノイマン・ボトルネック）や、OS乗っ取り・TOCTOU（検証から実行までの時間差）攻撃といった**構造的脆弱性を引き継いでしまう**というジレンマが生じます。
+
+### 2. 解決策：並列ARMコア＋AXIバスによる「下層I/Oアービトレーション」
+QPU-ARK および FePU（Ferroelectric Processing Unit）は、この二律背反を解消するため、システムを**「既存互換を担う下層I/O・制御プレーン」**と**「非フォンノイマン演算・物理防衛を担う上位コアプレーン」**に明確に分離する二層ハイブリッド構造を採用しています。
+
+* **下層I/Oプレーン（並列ARMラッパー＋AXIインターコネクト）:**
+  汎用OSの実行、ネットワークプロトコル処理、既存アプリケーションからのAPI呼び出しやトランザクション要求の受付は、AXIバス上に並列配置された複数のARMラッパーが担当します。並列AXIバスアービトレーションにより、複数のI/Oチャネルや監査ログ読み出し要求を低遅延かつ並列に調停し、既存エコシステムとの完全な互換性を吸収します。
+* **上位コアプレーン（QPU-ARK / FePU 非フォンノイマン演算領域）:**
+  高次元多元数（4元数・8元数・16元数）演算、アンプリチュヘドロン幾何学状態空間スキャン（第1演算層）、256ビットARX非線形撹拌によるPQC署名生成（第2演算層）、および強誘電体メモリ（FeRAM）ピンポンバンクへのアトミック書き込みは、汎用OSから完全に隔離されたハードウェア領域内で完結します。
+
+### 3. 互換性と物理的隔離（ゼロ・トラスト）を両立する3つの技術機構
+下層にARMコアを配置しながらも、上位の非フォンノイマンコアがフォンノイマン型の弱点に引きずられない理由は、両者の境界に組み込まれた以下のハードウェア機構にあります。
+
+1. **非同期クロックドメイン分離（CDC）と物理的バス遮断:**
+   ARMラッパー側のホストバスと、QPU-ARK / FePUコア内部の演算ステートマシンは非同期クロックドメインで分離されています。仮に下層のARM側OSやアプリケーション層がマルウェアやAI攻撃によって乗っ取られても、コア内部の秘密領域への直接アクセスや偽命令の注入は物理回路レベルで遮断されます。
+2. **OS非介在のハードウェア直結ハンドシェイクと1サイクル凍結:**
+   トランザクションの検証（Check）から署名生成・コミット（Use）までの遷移は、ARM側のOSを介さず第1演算層から第2演算層への電気的直結ハンドシェイクによって不可分に実行されます。さらに、異常や外部ハザードが検知された際は、グリッチフリー・クロックゲーティング回路が1クロックサイクル以内に演算クロックを物理的に凍結します。
+3. **FeRAMピンポンバンクによる排他ダブルバッファリング:**
+   演算コアからの128ビット同時並列書き込みと、AXIバス経由でのARM側からの監査ログ読み出しは、強誘電体メモリ（FeRAM）のメモリ面A・Bを排他的に切り替えるピンポンバンク制御によって調停されます。これにより、バス競合や待機遅延（ストール）を発生させることなく、電源断耐性を備えた不揮発性証跡をリアルタイムに共有できます。
+
+### 4. まとめ：現実的なパラダイムシフトの標準解
+QPU-ARK / FePU アーキテクチャは、**「下層I/Oの互換性は並列ARM＋AXIアービトレーションに任せ、本質的な知性・幾何演算・セキュリティは非フォンノイマンコアに純化させる」**という役割分担により、既存インフラからのスムーズな段階的移行と、脱フォンノイマン型への根本的転換を同時に実現します。
+
+
+flowchart TB
+    subgraph HOST["既存エコシステム・ホスト層 (OS / アプリ / 周辺I/O)"]
+        APP["ホストアプリケーション層 (110)<br/>(既存アプリ・電子申告・決済・会計)"]
+        AUTH_IF["公的認証媒体 I/F (120)<br/>(ICカード / JPKI読取・物理応答揺らぎ)"]
+    end
+
+    subgraph LOWER_IO["下層I/Oアービトレーション層 (既存互換・調停)"]
+        ARM1["並列 ARM ラッパー #1<br/>(ドライバ・プロトコル・Tx受付)"]
+        ARM2["並列 ARM ラッパー #2<br/>(監査ログ読出・I/Oスケジューリング)"]
+        AXI["AXI インターコネクト / アービタ<br/>(並列トランザクション調停)"]
+    end
+
+    subgraph CDC_BOUNDARY["物理・クロック境界 (非同期CDC & 遮断層)"]
+        CDC["非同期バス I/F (130)<br/>(clk / host_rd_clk クロックドメイン分離)"]
+        HAZARD["ハザード・タンパ検知 / OS異常監視<br/>(agora_hazard_pulse / 異常検知)"]
+    end
+
+    subgraph CORE_PLANE["非フォンノイマン上位コアプレーン (FePU / QPU-ARK 200)"]
+        subgraph L1["第1演算層 (210): アンプリチュヘドロンコア"]
+            CG["グリッチフリー・クロックゲーティング (211)<br/>(Low期間ラッチ・1サイクル以内に駆動クロック凍結)"]
+            GEO["幾何学状態空間スキャン演算部 (212)<br/>(多元数・正のグラスマン / 物理揺らぎ評価)"]
+        end
+
+        subgraph L2["第2演算層 (220): セデニオン・PQC署名コア"]
+            ARX["256bit 4レーン ARX 非線形撹拌演算器 (225)<br/>(クロスレーン拡散・厳格な雪崩効果でPQC署名生成)"]
+        end
+    end
+
+    subgraph FERAM_PLANE["不揮発性証跡層 (FeRAM ピンポンバンク 230)"]
+        WR_CTRL["並列書き込み制御部<br/>(128bit同時書込: 4x32bitバンク)"]
+        BANK_A["メモリ面 A (231)<br/>(演算書込中 / アクティブバンク=0)"]
+        BANK_B["メモリ面 B (232)<br/>(監査読出中 / アクティブバンク=1)"]
+        MUX["排他バンク切替制御<br/>(active_pingpong_bank)"]
+    end
+
+    %% 接続フロー
+    APP <-->|"既存API / Tx要求"| ARM1
+    APP <-->|"監査読出要求 (host_rd_en)"| ARM2
+    ARM1 <-->|"AXI Master/Slave"| AXI
+    ARM2 <-->|"AXI Master/Slave"| AXI
+
+    AXI <-->|"Txハッシュ / 制御 / 証跡"| CDC
+    CDC <-->|"非同期クロックドメイン分離"| WR_CTRL
+    CDC <-->|"非同期クロック読出 (host_rd_clk)"| MUX
+
+    AUTH_IF -->|"物理応答揺らぎ / エントロピー"| GEO
+    HAZARD -->|"異常検知 / 遮断要求"| CG
+    CG -.->|"1サイクル凍結 (fused_clk)"| GEO
+    CG -.->|"1サイクル凍結"| ARX
+
+    GEO -->|"デトークン直結ハンドシェイク<br/>(OS非介在・不可分連動)"| ARX
+    ARX -->|"PQC署名 / 監査証跡"| WR_CTRL
+
+    WR_CTRL -->|"128bit並列書込"| BANK_A
+    WR_CTRL -->|"128bit並列書込"| BANK_B
+    BANK_A <-->|"排他切替"| MUX
+    BANK_B <-->|"排他切替"| MUX
+
+
+	## System Architecture: Parallel ARM + AXI (5-Channel & DMA) with Non-Von Neumann FePU / QPU-ARK Core
+
+mermaid
+flowchart TB
+    subgraph HOST["Host & Peripheral Layer (Legacy Compatibility)"]
+        APP["Host Application Layer (110)<br/>(Legacy Apps / e-Tax / Payment / Accounting)"]
+        AUTH_IF["Public Auth Media I/F (120)<br/>(IC Card / JPKI Reader / Physical Response Jitter)"]
+    end
+
+    subgraph IO_PLANE["Lower-Layer I/O Arbitration Plane (Parallel ARM + AXI + DMA)"]
+        ARM1["Parallel ARM Wrapper #1<br/>(Tx Dispatch / API / Driver Control)"]
+        ARM2["Parallel ARM Wrapper #2<br/>(Audit Log Reader / I/O Scheduler)"]
+        AXI_XBAR["AXI Interconnect / Arbiter<br/>(Multi-Master/Slave Arbitration)"]
+
+        subgraph AXI_CH["AXI Bus Channels (AW / W / B / AR / R)"]
+            CH_WR["Write Path:<br/>AW (Addr) / W (Data) / B (Resp)"]
+            CH_RD["Read Path:<br/>AR (Addr) / R (Audit Data)"]
+        end
+
+        DMA["High-Speed DMA Engine<br/>(Burst Tx Payload / Log Streaming)"]
+    end
+
+    subgraph CDC_SEC["Asynchronous CDC & Physical Isolation Boundary"]
+        CDC["Async Bus I/F (130)<br/>(clk / host_rd_clk Domain Crossing)"]
+        HAZARD["Hazard / Tamper / OS Anomaly Monitor<br/>(agora_hazard_pulse / Intrusion Detect)"]
+    end
+
+    subgraph CORE_PLANE["Upper Non-Von Neumann Core Plane (FePU / QPU-ARK 200)"]
+        subgraph L1["Layer 1 (210): Amplituhedron Core"]
+            CG["Glitch-Free Clock Gating (211)<br/>(Low-Level Latch / 1-Cycle Freeze -> fused_clk)"]
+            GEO["Geometric State-Space Scan (212)<br/>(Hypercomplex / Positive Grassmannian Eval)"]
+        end
+
+        subgraph L2["Layer 2 (220): Sedenion & PQC Signature Core"]
+            ARX["256-bit 4-Lane ARX Mixer (225)<br/>(Cross-Lane Diffusion / Strict Avalanche PQC)"]
+        end
+    end
+
+    subgraph FERAM_BANK["Non-Volatile Evidence Plane (FeRAM Ping-Pong Bank 230)"]
+        WR_CTRL["Parallel Write Controller<br/>(128-bit Simultaneous: 4 x 32-bit Banks)"]
+        BANK_A["Memory Plane A (231)<br/>(Active Write / Bank = 0)"]
+        BANK_B["Memory Plane B (232)<br/>(Audit Read / Bank = 1)"]
+        MUX["Exclusive Bank Switch<br/>(active_pingpong_bank)"]
+    end
+
+    %% Host & Lower I/O Connections
+    APP <-->|"API / Tx Request"| ARM1
+    APP <-->|"Audit Read (host_rd_en)"| ARM2
+    ARM1 <-->|"AXI Master"| AXI_XBAR
+    ARM2 <-->|"AXI Master"| AXI_XBAR
+
+    AXI_XBAR <-->|"AW / W / B"| CH_WR
+    AXI_XBAR <-->|"AR / R"| CH_RD
+    AXI_XBAR <-->|"Descriptor / Control"| DMA
+
+    %% CDC & DMA Data Paths
+    CH_WR -->|"Tx Hash / Nonce / Cmd (AW/W)"| CDC
+    CDC -->|"Write Ack (B)"| CH_WR
+    DMA <==>|"Burst Payload / Bulk Transfer"| CDC
+
+    CDC <-->|"Async Domain Crossing"| WR_CTRL
+    CDC <-->|"Async Read (host_rd_clk / AR/R)"| MUX
+
+    %% Core Security & Direct Handshake
+    AUTH_IF -->|"Physical Response Jitter / Entropy"| GEO
+    HAZARD -->|"Anomaly / Tamper Signal"| CG
+    CG -.->|"1-Cycle Clock Freeze (fused_clk)"| GEO
+    CG -.->|"1-Cycle Clock Freeze"| ARX
+
+    GEO -->|"Direct Detoken Handshake<br/>(OS-Bypass / Atomic Lockstep)"| ARX
+    ARX -->|"PQC Signature / Audit Trail"| WR_CTRL
+
+    %% FeRAM Ping-Pong Bank Paths
+    WR_CTRL -->|"128-bit Parallel Write"| BANK_A
+    WR_CTRL -->|"128-bit Parallel Write"| BANK_B
+    BANK_A <-->|"Exclusive Toggle"| MUX
+    BANK_B <-->|"Exclusive Toggle"| MUX
