@@ -30,7 +30,6 @@
 
 <img width="1344" height="756" alt="Gemini_Generated_Image_rnpb1arnpb1arnpb" src="https://github.com/user-attachments/assets/a197eb1c-75ee-441b-8330-a860b88b0726" />
 
-markdown
 ## 地球規模の自律分散メッシュ：グローバル QPU-ARK（C@I_Press）ネットワークの定義
 
 ### 1. 中央集権型クラウド・スパコンを超えるアーキテクチャの到達点
