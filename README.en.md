@@ -335,7 +335,7 @@ At our design center, we offer three license systems to suit your company's deve
 
 
 ### [Special Provisions] Special license conditions for "large companies" and giant global companies under the Companies Act
-
+(Prove, through your stated actions, that your company truly upholds a philosophy and set of principles dedicated to contributing to all of humanity and the entire world!)
 <img width="1318" height="736" alt="Gemini_Generated_Image_xpp6lxxpp6lxxpp6 (9)" src="https://github.com/user-attachments/assets/fc1a36d1-6fcc-4c0a-bec9-cd6e8dd9148e" />
 
 This IP package (encryption netlist, hard macro, design technology) is commercially available to "large companies" as defined in Article 2, Item 6 of the Japanese Companies Act (corporations with a capital of 500 million yen or more in the balance sheet or a total amount of 20 billion yen or more recorded in liabilities in the last business year), as well as global companies and corporate entities of similar size. When using and implementing this service, the following provisions stipulated in the technical reference ([Crystal-Ark-White-Material](https://github.com/Deagletworks/Crystal-Ark-White-Material)) will apply as special conditions in addition to or in place of the standard rate plan above.
