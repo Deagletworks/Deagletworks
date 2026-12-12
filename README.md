@@ -1313,7 +1313,7 @@ Copyright (c) 2026 Deagletworks. All Rights Reserved.
 
 発明者・代表研究者 プロフィール（Executive Biography）
 
-秋間 勇夫（Isao Akima）
+秋間 勇夫（Isao Akima：(Nickname Isac-Ashimov))
 • 役職： Deagletworks（鯨天球）代表 ／ QPU-ARK・FePU アーキテクチャ発明者 ／ 一般財団法人 量子幾何学・強誘電体計算基盤財団 設立発起人
 • 専門領域： 非フォンノイマン型計算機アーキテクチャ、常温固体量子デバイス物理、不揮発性強誘電体メモリ（FeRAM）デバイス・回路設計、ハードウェア・ポスト量子セキュリティ（QuPUF / TOCTOU物理防衛）
 
@@ -1344,7 +1344,7 @@ III-V族化合物半導体の結晶欠陥（カラーセンター／色中心）
 
 Executive Biography
 
-Isao Akima
+Isao Akima：(Nickname Isac-Ashimov)
 • Title: Founder & Principal Architect, Deagletworks / Inventor of the QPU-ARK & FePU Architectures / Founding Chairman, Quantum-Geometric & Ferroelectric Computing Foundation (in preparation)
 • Expertise: Non-von Neumann Computer Architecture, Room-Temperature Solid-State Quantum Physics, Ferroelectric Random-Access Memory (FeRAM) Device & Circuit Design, Hardware Post-Quantum Security (QuPUF / Anti-TOCTOU Physical Defense)
 
