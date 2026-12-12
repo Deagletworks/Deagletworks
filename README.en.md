@@ -1343,3 +1343,67 @@ flowchart TB
 
 
 Copyright (c) 2026 Deagletworks. All Rights Reserved.
+
+
+
+【日本語版】発明者プロフィール ＆ 技術系譜ストーリー
+
+
+発明者・代表研究者 プロフィール（Executive Biography）
+
+秋間 勇夫（Isao Akima：(Nickname Isac-Ashimov))
+• 役職： Deagletworks（鯨天球）代表 ／ QPU-ARK・FePU アーキテクチャ発明者 ／ 一般財団法人 量子幾何学・強誘電体計算基盤財団 設立発起人
+• 専門領域： 非フォンノイマン型計算機アーキテクチャ、常温固体量子デバイス物理、不揮発性強誘電体メモリ（FeRAM）デバイス・回路設計、ハードウェア・ポスト量子セキュリティ（QuPUF / TOCTOU物理防衛）
+
+1. 略歴と技術の源流（40年にわたる半導体物理とメモリ回路の探求）
+
+• 大学時代（固体量子物理・光物性の原点）：
+III-V族化合物半導体の結晶欠陥（カラーセンター／色中心）におけるレーザー光照射時の量子応答物理を専攻。結晶格子内の欠陥準位と光キャビティの相互作用に関する基礎物理を修める。
+• 1980年代（株式会社日立製作所：半導体メモリ回路設計・ダブルセンスアンプ発明）：
+半導体事業部にて次世代メモリの回路設計に従事。ビット線寄生容量の極限バランスと微小信号増幅を両立する「ダブルセンスアンプ（Double Sense Amplifier）」を発明・特許化し、高速・高密度メモリ回路の基礎設計技術を確立。
+• 〜2012年（セイコーエプソン株式会社：FeRAMデバイス・プロセス開発）：
+半導体部門の開発部にて、強誘電体メモリ（FeRAM）のデバイス物理・量産プロセス開発の第一線を牽引。抗電圧制御、分極疲労（ファティーグ）抑制、および成熟CMOSプロセスとの混載量産技術に深く精通。
+• 2013年〜現在（独立研究・Deagletworks創設）：
+2012年の企業退職後、完全に独立した個人研究環境へ移行。2013年に学術界で発表された「アンプリチューヘドロン（Amplituhedron）幾何学」および16元数（Sedenion）超多元数代数に着目し、自身が培ってきた「結晶欠陥の光量子物理」「微小信号センスアンプ回路」「強誘電体メモリ（FeRAM）量産技術」を融合させた常温動作・非フォンノイマン型量子幾何学プロセッサ（QPU-ARK / FePU）を独力で発明・設計。2026年10月〜12月にかけ、物理層・論理コア・セキュリティ・医療創薬を網羅する全12件の基盤特許群を出願し、FPGA（Vivado / Artix-7等）上での実機論理合成・動作検証を完了。
+
+2. 技術系譜ストーリー：なぜ『QPU-ARK / FePU』は必然として生まれたのか
+
+現在のAIおよび量子コンピューティング産業は、2つの巨大な壁に直面している。1つは「極低温（希釈冷凍機）と短すぎる量子ビット寿命（T₂）の壁」、もう1つは「GPUと外部メモリ（HBM）の往復に伴う爆熱・電力枯渇およびOS層のセキュリティ脆弱性（TOCTOU攻撃）の壁」である。
+『QPU-ARK / FePU』アーキテクチャは、単なる思いつきではなく、半導体と量子物理の4つの技術系譜が一本の線として結晶化した必然の解答である。
+1. 「光と結晶欠陥の量子物理（大学時代の研究）」が、強誘電体（HZO）格子中の酸素欠陥スピンとVCSEL光共振器による常温量子干渉を生み、
+2. 「FeRAMのデバイス・量産知見（エプソン時代の開発）」が、高価なEUV装置を不要とし既存の成熟FeRAMライン（1.3μm〜40nm）をそのまま使える現実的な量産プロセスを可能にし、
+3. 「微小信号センスアンプの回路哲学（日立時代のダブルセンスアンプ発明）」が、分極を破壊せずにピコアンペア（pA）オーダーのスピン依存電流を読み出すデュアルモードEDMRセンスアンプへと昇華し、
+4. 「16元数・アンプリチューヘドロン幾何演算（2013年以降の独立研究）」が、計算時間をナノ秒〜マイクロ秒へ超圧縮することで、常温の短いコヒーレンス時間（T₂）の枠内で実用的なAI推論とTOCTOU物理遮断を完結させた。
+【知的財産の独立性に関する声明】
+本技術群および関連特許ポートフォリオは、2012年の企業退職から10年以上の歳月を経た後、2013年以降に提唱された高次元幾何学理論（アンプリチューヘドロン）等を基盤として、発明者個人の独立した研究環境（市販EDAツールおよびFPGA評価ボード）のみを用いて創出された完全新規の知的財産であり、過去の在職企業の職務発明や営業秘密とは一切関係を有しない。
+
+【英語版 / English Version】Inventor Profile & Technological Lineage
+
+
+Executive Biography
+
+Isao Akima：(Nickname Isac-Ashimov)
+• Title: Founder & Principal Architect, Deagletworks / Inventor of the QPU-ARK & FePU Architectures / Founding Chairman, Quantum-Geometric & Ferroelectric Computing Foundation (in preparation)
+• Expertise: Non-von Neumann Computer Architecture, Room-Temperature Solid-State Quantum Physics, Ferroelectric Random-Access Memory (FeRAM) Device & Circuit Design, Hardware Post-Quantum Security (QuPUF / Anti-TOCTOU Physical Defense)
+
+1. Career Trajectory & Origins of Innovation (40 Years of Semiconductor Physics & Memory Engineering)
+
+• Academic Foundation (Solid-State Quantum Physics & Optoelectronics):
+Conducted university research on laser-induced optical and quantum responses of crystal lattice defects (color centers) in III-V compound semiconductors, establishing deep expertise in light-matter interaction within crystalline defects.
+• 1980s (Hitachi, Ltd. — Semiconductor Memory Circuit Design & Invention of the Double Sense Amplifier):
+Served as a memory circuit designer in Hitachi’s semiconductor division. Invented and patented the Double Sense Amplifier, solving critical bit-line parasitic capacitance and micro-signal amplification challenges that laid foundational principles for high-speed, high-density memory architectures.
+• Through 2012 (Seiko Epson Corporation — FeRAM Device & Process Development):
+Led device physics and mass-production process engineering for Ferroelectric Random-Access Memory (FeRAM) in Epson’s semiconductor development division. Mastered coercive voltage tuning, polarization fatigue mitigation, and monolithic integration with mature CMOS processes.
+• 2013 – Present (Independent Research & Founding of Deagletworks):
+Following retirement from corporate employment in 2012, transitioned to completely independent research. Inspired by the discovery of Amplituhedron geometry (introduced in 2013) and 16-dimensional Sedenion hypercomplex algebra, synthesized four decades of expertise in defect quantum optics, precision sense-amplifier circuitry, and FeRAM manufacturing into the QPU-ARK / FePU Room-Temperature Non-von Neumann Processor. Between October and December 2026, filed a comprehensive portfolio of 12 foundational patents spanning physical devices, logic cores, hardware security, and biomedical systems, backed by verified RTL synthesis and hardware execution on commercial FPGAs (AMD/Xilinx Vivado / Artix-7).
+
+2. The Technological Lineage: Why QPU-ARK & FePU Were Inevitable
+
+Modern AI and quantum computing face two insurmountable walls: the cryogenic cooling and short coherence-time (T₂) bottleneck of conventional quantum machines, and the thermal, power, and software-vulnerability (TOCTOU) limits of von Neumann GPU/HBM architectures.
+The QPU-ARK / FePU architecture represents the logical convergence of four distinct technological pillars mastered across a single career:
+1. Quantum Optics of Crystal Defects (University Research): Enabled room-temperature spin manipulation via oxygen-vacancy color centers coupled with VCSEL optical microcavities.
+2. Manufacturable FeRAM Process Physics (Epson Era): Eliminated the need for multi-billion-dollar EUV lithography, allowing mass production on existing mature FeRAM lines (1.3 μm to 40 nm).
+3. Precision Micro-Signal Sense Amplification (Hitachi Era Double Sense Amplifier): Evolved into the non-destructive, virtual-ground Dual-Mode EDMR Sense Amplifier, capable of resolving picoampere-level spin-dependent tunneling currents without disturbing ferroelectric polarization.
+4. Sedenion & Amplituhedron Geometric Compression (Post-2013 Independent Research): Compressed multi-step matrix inference and post-quantum cryptographic signing into single-shot geometric volume computations completed well within room-temperature T₂ coherence limits.
+Statement of Intellectual Property Independence:
+All inventions, circuit implementations, and patent filings comprising the QPU-ARK and FePU portfolio were conceived and developed entirely independently by Isao Akima more than a decade after retiring from corporate employment in 2012, utilizing post-2013 mathematical physics (Amplituhedron geometry) and personal EDA/FPGA development environments. They are wholly independent of, and contain no trade secrets or employee inventions belonging to, any former employer.
