@@ -53,6 +53,25 @@ When embedded across national digital identity infrastructure (such as My Number
 * **Seamless Adoption via Lower-Layer ARM + AXI Bridges:**
   Because each node abstracts legacy network stacks, cellular/OTA provisioning, and existing application APIs through parallel ARM + AXI wrappers, global deployment rides directly on top of existing mobile, payment, and telecom infrastructure.
 
+---
+
+## 📜 Patent Portfolio & Dual-Tier Architecture (`CPU-ARK` × `QPU-ARK`)
+
+The non-von Neumann Physical AI architecture developed by **Deagletworks / Crystal-ARK** is backed by a comprehensive portfolio of **12 filed patent applications (`QPUARK-1` through `QPUARK-12`, Japanese Patent Applications No. 2026-222112 to 2026-287216)** spanning pure-digital silicon logic to room-temperature multiferroic quantum integration.
+
+* **Tier 1 — `CPU-ARK` (Pure-Digital IP Core for Legacy 1.3µm Standard CMOS & Commodity FPGAs)**
+  * Requires **no specialized memory (FeRAM) or optical components**. Implemented purely in standard digital RTL, it runs directly on depreciated **1.3µm standard CMOS lines** and mainstream FPGAs (such as Artix-7).
+  * Combining 16-dimensional Sedenion registers, Amplituhedron geometric accumulators, and a 1-clock hardware freeze core with 256-bit ARX avalanche signing, `CPU-ARK` replaces vulnerable von Neumann embedded MCUs at scale—eliminating TOCTOU/side-channel exploits at the physical layer and transforming edge devices into an autonomous, zero-trust AI mesh network.
+* **Tier 2 — `QPU-ARK` / `APU-ARK` (FeRAM + VCSEL Integrated Quantum-AI LSI)**
+  * Integrates hafnia-based ferroelectric memory (`HZO` / `La:HfO₂`) and vertical-cavity surface-emitting laser (`VCSEL`) optical cavities for room-temperature quantum resonance and in-memory high-dimensional inference.
+  * Bridges generative AI with non-volatile physical memory (`Crystal-ARK`), non-genomic epigenetic cell-fate reprogramming, battery-less intravascular quantum computing stents, and post-quantum autonomous micro-economic infrastructure (`C@I_Press` / `Xcise`).
+
+### 🔗 Patent Portfolio Documentation (12 Filed Applications)
+* 🇺🇸 **English Portfolio**: [`PATENT_PORTFOLIO_EN.md`](./PATENT_PORTFOLIO_EN.md) (Application numbers, titles, and core architectural specifications for `QPUARK-1` – `QPUARK-12`)
+* 🇯🇵 **日本語版ポートフォリオ**: [`PATENT_PORTFOLIO_JA.md`](./PATENT_PORTFOLIO_JA.md)
+* 📄 **Zenodo White Paper (DOI)**: [10.5281/zenodo.24961699](https://doi.org/10.5281/zenodo.24961699)
+
+
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24652614.svg)](https://doi.org/10.5281/zenodo.24652614)
 ## 1. Core Architectural Pillars (Physical AI & Non-von Neumann Computing)
