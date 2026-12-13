@@ -149,3 +149,73 @@ This repository contains the technical specifications, patent claims, and system
 QPUARK unifies nanoscale quantum phenomena (FeRAM oxygen vacancy spins) with multiferroic energy harvesting (Divine layer), autonomous synchronization (Physical OS), and real-world decentralization (micro-economic wallet & bio-medical stents).
 
 
+
+
+
+
+
+
+
+
+
+# QPUARK Patent Portfolio & Dual-Tier Architecture (`CPU-ARK` × `QPU-ARK`)
+
+**Non-von Neumann Physical AI Processor, 1.3µm Standard CMOS MCU Replacement IP, Room-Temperature Quantum-Resonant Computing, Physical OS, Epigenetic Cell-Fate Control, Intravascular Quantum Stents, and Post-Quantum Autonomous Micro-Economic Infrastructure**
+
+* **Author / Organization:** Deagletworks / Isac-Ashimov (Crystal-ARK R&D Design Center)
+* **Scope:** Filed Patent Applications (`QPUARK-1` through `QPUARK-12`, Japanese Patent Applications No. 2026-222112 to 2026-287216)
+* **White Paper (DOI):** [10.5281/zenodo.24961699](https://doi.org/10.5281/zenodo.24961699)
+* **Japanese Version:** [`PATENT_PORTFOLIO_JA.md`](./PATENT_PORTFOLIO_JA.md)
+
+---
+
+## 1. Strategic Architecture: Two-Tier Deployment (`CPU-ARK` × `QPU-ARK`)
+
+The intellectual property portfolio of **Deagletworks / Crystal-ARK** establishes a two-tier deployment model that bridges existing depreciated semiconductor manufacturing lines with next-generation room-temperature quantum-ferroelectric integration:
+
+| Tier / Brand | Implementation & Process | Target Market | Strategic Role |
+| :--- | :--- | :--- | :--- |
+| **`CPU-ARK`**<br>*(Pure-Digital Non-von Neumann IP Core)* | Standard CMOS (`1.3µm` and below) & commodity FPGAs (e.g., Artix-7)<br>*(No FeRAM or optical components required)* | Embedded MCUs & FLASH microcontroller replacement market | **Global Edge Ubiquity:** Replaces legacy von Neumann MCUs with 16D Sedenion + Amplituhedron logic and a 1-clock hardware freeze core, eliminating TOCTOU/side-channel exploits and forming an autonomous AI mesh network. |
+| **`QPU-ARK` / `APU-ARK`**<br>*(Physical Quantum-AI Integrated LSI)* | Monolithic Hafnia FeRAM (`HZO` / `La:HfO₂`) + `VCSEL` optical cavity + Multiferroic layer (`40nm`–`1.3µm` FeRAM lines) | Data-center AI, drug discovery, regenerative medicine, medical stents, & high-security infrastructure | **High-End Quantum Resonance:** Combines pinned oxygen-vacancy spin qubits (`Vo-N`), standing-wave optical control, non-volatile `Crystal-ARK` memory, and generative AI integration. |
+
+---
+
+## 2. Patent Portfolio Overview (`QPUARK-1` – `QPUARK-12`)
+
+All 12 foundational and application-domain patent applications listed below have been filed with established priority dates:
+
+| ID | Application No. | Title of Invention | Key Technical Elements |
+| :--- | :--- | :--- | :--- |
+| **QPUARK-1** | JP 2026-222112 | Optical-Resonant Quantum Network Processing Device and Manufacturing Method Thereof | Perovskite/ferroelectric FeRAM qubits with pinned oxygen vacancies (`Vo`), opposing `VCSEL` composite optical cavities, standing-wave engineering of spin relaxation times ($T_1, T_2$), hybrid integration. |
+| **QPUARK-2** | JP 2026-222123 | Multiferroic Quantum Integration Platform and Physical Operating System | Topmost single-crystal multiferroic (`Divine`) layer, `SAW` transceiver antennas, environmental/gravitational wave sensing, hardware Physical OS interrupts (`HALT`/`RESET`/`FLUSH`), energy harvesting. |
+| **QPUARK-3** | JP 2026-223069 | Information Processing Device Using Physical State Transitions, Physical Computing Accelerator, and Edge AI Device | Closed on-chip physical compute loop, sub-1-clock recursive state updates, zero-latency attention scoring, autonomous nanosecond master-clock freeze against cyber/ransomware attacks. |
+| **QPUARK-4** | JP 2026-223070 | In-Memory Attention Processor Based on Hyperdimensional Algebra and Operating Method Thereof | 16-dimensional Sedenion non-commutative/non-associative logic, single-shot Amplituhedron volume evaluation, 3D multi-stacked multi-level `La:HfO₂` FeRAM, `1.0ns` (`1GHz`) perpetual circular boot. |
+| **QPUARK-5** | JP 2026-223072 | Room-Temperature Quantum Network Processing Device, Driving Method Thereof, and Quantum State Error-Carrier Control System | 120-degree phase-shifted dynamic electric field & Möbius circulation, pinned oxygen vacancies (`4.1%` site ratio) as room-temperature physical qubits, `<1ns` / `1GHz` drive, parallel error correction. |
+| **QPUARK-6** | JP 2026-226522 | Inference and Prediction via On-Chip Attention Based on High-Dimensional Geometric Computation, Operating Method Thereof, and AI Device | Dual-layer stacked FeRAM (attention & inference regression), multi-stage `VCSEL` spectral scanning (`1024Y` / `512Y` / `64Y`), Physical OS autonomous synchronization, `ANGEL` reverse feedback. |
+| **QPUARK-7** | JP 2026-241939 | Geometric State-Space Computing Device, Control Method Thereof, and Cell-Fate Control System | Non-genomic epigenetic reprogramming (`Oct3/4`, `Sox2`, `Klf4`, `c-Myc` equivalents), Twistor coordinates & Simplex Volume, Polytope Boundary Filter (`CiPS` safety window), hierarchical optical scan. |
+| **QPUARK-8** | JP 2026-243393 | Post-Quantum Cryptographic Computing Device Using Quantum Physical Unclonable Function and Autonomous Payment System | Multiferroic physical fluctuations, `256-bit` `QuPUF` device-unique key, multi-stage cascaded `ARX` (`Add-Rotate-XOR`) achieving `50.03%` avalanche rate at `12.5mW`, `JPKI` smart-contract binding. |
+| **QPUARK-9** | JP 2026-243395 | Post-Quantum Security & Next-Generation Personal Authentication Economic Computing Device, Integrated Economic Circulation System, and Wide-Area Economic Synchronization Network | Hardware-register micro-economic wallet processor, real-time disposable income & IP royalty calculation, spending guardrails, 10x reserve-leveraged `UBI` circulation, cross-border & interplanetary energy currency synchronization. |
+| **QPUARK-10** | JP 2026-244186 | Medical Quantum Computing Stent Device, Hybrid Biomedical System, Inter-Biometric Quantum Communication System, and Biometric-Integrated Economic Life-Support System | Intravascular battery-less stent with multiferroic energy harvesting, `SAW-THz` delay-compensated quantum reception window, 2D systolic array, 1-clock medical safety fail-safe (clock gating, high-Z isolation, ferrofluid micro-cooling), biometric wallet bridge. |
+| **QPUARK-11** | JP 2026-283062 | "Physical-Processing-Unison" Hardware Security Processor for Non-von Neumann Crypto-Assets, DeFi, and Next-Generation Administrative Infrastructure, Secure Wallet System, and Control Method Thereof | Atomic `Check-to-Use` hardware binding eliminating `TOCTOU` windows, glitch-free clock gating, `256-bit` 4-lane `ARX` cross-lane diffusion, `FeRAM` ping-pong banks for tamper-proof non-volatile audit logs. |
+| **QPUARK-12** | JP 2026-287216 | Manufacturing Method of Ferroelectric-Memory-Embedded Quantum Computing Device, Readout Circuit, and Semiconductor Device | Single-wafer monolithic integration of digital `FeRAM` and quantum `Hf-FeRAM` using a shared `HZO` thin film (`AlN` buffer & selective `Vo-N` plasma doping), optical guard ring (`M1-M6`), dual-mode latch / chopper-stabilized `EDMR` `TIA` sense amplifier, `BIST` cell mapping. |
+
+---
+
+## 3. Core Architectural Highlights
+
+### 3.1 Pure-Digital Non-von Neumann Compute & 1-Clock Physical Freeze (`QPUARK-3`, `4`, `6`, `11`)
+* **16-Dimensional Sedenion Register Architecture:** Maps `Query`, `Key`, and `Value` vectors directly into non-commutative, non-associative Sedenion registers (`siri_reg_a`, `siri_reg_v`, `siri_reg_b`, `siri_reg_e`, `siri_reg_c`) to evaluate Amplituhedron simplex volumes in a single clock cycle without external DRAM/HBM bottlenecks.
+* **Atomic Check-to-Use & Glitch-Free Clock Gating:** Hardware hazard detectors (`agora_hazard_pulse`) latch clock-enable signals during the low phase of the master clock, freezing execution within `<1` clock cycle upon tampering, electromagnetic anomalies, or `TOCTOU` injection attempts.
+
+### 3.2 Monolithic Hafnia (`HZO`) Digital + Quantum Integration (`QPUARK-1`, `5`, `12`)
+* **Single-Film Dual-Region Process:** Both standard non-volatile `FeRAM` cells and quantum spin-compute cells (`Vo-N` centers) are fabricated from a single `ALD`-deposited `HZO` layer on a standard CMOS substrate, separated by a multi-layer metal-via optical guard ring (`M1–M6`).
+* **Dual-Mode Readout Circuitry:** Switches cleanly between destructive/standard polarization-switching latch sensing and non-destructive chopper-stabilized transimpedance amplification (`TIA`) for picocurrent-level `EDMR` spin-state readout.
+
+### 3.3 Domain-Specific Extensions (`QPUARK-7`, `8`, `9`, `10`)
+* **Epigenetic Cell-Fate Control (`QPUARK-7`):** Hardware Polytope Boundary Filters zero-mask unstable or tumorigenic trajectories in real time, extracting safe geodesic reprogramming schedules (`CiPS` windows) without genomic modification.
+* **Intravascular Biomedical Stent (`QPUARK-10`):** Operates via multiferroic blood-flow/thermal energy harvesting and `SAW-THz` wireless synchronization, protected by hardware thermal/voltage watchdogs that isolate electrodes into high-impedance states within one clock cycle.
+* **Post-Quantum `QuPUF` & Autonomous Economy (`QPUARK-8`, `9`):** Binds physical multiferroic entropy with 4-lane `256-bit` `ARX` avalanche mixing (`50.03%` bit-flip rate) to secure `JPKI`-linked autonomous settlements, hardware-enforced spending limits, and energy-backed circulation ledgers (`C@I_Press` / `Xcise`).
+
+---
+
+*© 2026 Deagletworks / Isac-Ashimov. All Rights Reserved.*
