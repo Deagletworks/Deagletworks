@@ -1496,6 +1496,8 @@ This patent portfolio establishes a comprehensive hardware and physical-layer fo
 | **QPUARK-11** | JP 2026-283062 | "Physical Processing Unison" Hardware Security Processor for Non-Von Neumann Crypto, DeFi, and Next-Gen Public Infrastructure, Secure Wallet System, and Control Method | Atomic Check-to-Use coupling, glitch-free clock gating, 256-bit 4-lane ARX, FeRAM ping-pong audit banks, physical elimination of TOCTOU attacks |
 | **QPUARK-12** | JP 2026-287216 | Manufacturing Method of Ferroelectric-Memory-Embedded Quantum Computing Device, Readout Circuit, and Semiconductor Device | Monolithic masked differentiation of single HZO film (digital FeRAM + quantum Hf-FeRAM), optical guard ring, dual-mode EDMR sense amplifier, BIST repair |
 
+
+[PATENT_PORTFOLIO_JA.md](./PATENT_PORTFOLIO_JA.md)
 ---
 
 ## 3. Architectural Breakdown by Domain
