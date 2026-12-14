@@ -37,6 +37,7 @@ Depending on the size and medium of the adopting product (semiconductor package 
 | **③ 組み込みマイコン向け / Embedded MCU Attribution**<br>`CPU-ARK` 実装製品<br>*Products Implementing `CPU-ARK`* | `CPU-ARK Inside \| Deagletworks © Asset of Humanity` | 組み込み向け標準表記です。<br>*Standard attribution for embedded systems.* |
 | **④ 短縮表記 / Shortened Attribution**<br>半導体チップ刻印・超小型スペース<br>*Semiconductor Chip Markings, Ultra-Compact Spaces* | `DW-QPU-ARK ©` または / or `Deagletworks ©` | 物理的な印字面積が限られる場合に使用します。<br>*Use when physical printing space is limited.*[cite: 11] |
 
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/126a72c9-0d71-4958-ab96-51c1c661cfb0" />
 
 ---
 
