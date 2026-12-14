@@ -364,9 +364,6 @@ This document defines the official brand attribution and license display require
 ## 5-2. 公式認証表記パターン（用途別テンプレート）
 ### Official Certification Mark Patterns (Templates by Use Case)
 
-## 2. 公式認証表記パターン（用途別テンプレート）
-### Official Certification Mark Patterns (Templates by Use Case)
-
 採用製品のサイズや媒体（半導体パッケージ刻印、製品筐体、起動画面、技術資料・Webサイト）に応じて、以下のいずれかの標準表記を使用してください。
 
 Depending on the size and medium of the adopting product (semiconductor package markings, product enclosures, boot screens, technical documentation, and websites), please use one of the following standard attribution patterns[cite: 11]:
