@@ -358,6 +358,7 @@ This document defines the official brand attribution and license display require
 | **② 搭載認証表記**<br>製品筐体・カタログ・Webサイト | `Powered by Crystal-ARK-QPU`<br>`Deagletworks © Asset of Humanity` | "Intel Inside" 型の認証バッジ表記です。 |
 | **③ 組み込みマイコン向け**<br>`CPU-ARK` 実装製品 | `CPU-ARK Inside \| Deagletworks © Asset of Humanity` | 組み込み向け標準表記です。 |
 | **④ 短縮表記**<br>半導体チップ刻印・超小型スペース | `DW-QPU-ARK ©` または `Deagletworks ©` | 物理的な印字面積が限られる場合に使用します[cite: 25]。 |
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/5c6a7c65-f070-4ec8-a512-d1590d9f3940" />
 
 ---
 
