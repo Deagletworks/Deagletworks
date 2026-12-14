@@ -335,7 +335,7 @@ This document defines the official brand attribution and license display require
 
 ---
 
-## 1. 基本理念：Intel Inside型「信頼の証明（Asset of Humanity）」
+## 5-1. 基本理念：Intel Inside型「信頼の証明（Asset of Humanity）」
 ### Core Philosophy: "Proof of Trust (Asset of Humanity)"
 
 本アーキテクチャは、世界中の既存半導体インフラ（1.3µm標準CMOS / FeRAM / 汎用FPGA）上で低コストに量産可能であり、技術普及を最優先とした極めて導入しやすいライセンス条件を提供しています[cite: 25]。
@@ -347,7 +347,7 @@ This document defines the official brand attribution and license display require
 
 ---
 
-## 2. 公式認証表記パターン（用途別テンプレート）
+## 5-2. 公式認証表記パターン（用途別テンプレート）
 ### Official Certification Mark Patterns (Templates by Use Case)
 
 採用製品のサイズや媒体（半導体パッケージ刻印、製品筐体、起動画面、技術資料・Webサイト）に応じて、以下のいずれかの標準表記を使用してください[cite: 25]。
@@ -361,19 +361,19 @@ This document defines the official brand attribution and license display require
 
 ---
 
-## 3. ライセンス契約・仕様書への必須記載条項（コピー＆ペースト用）
+
+## 5-3. ライセンス契約・仕様書への必須記載条項（コピー＆ペースト用）
 ### Mandatory Clauses for License Agreements & Specifications (Copy & Paste)
 
 ライセンス契約書、NDA、および採用製品の公開仕様書（データシート・マニュアル）には、以下の条項を明記してください[cite: 25]。
 
 #### 【日本語版・標準ライセンス表示条項】
-```text
 本製品（または本システム）には、Deagletworks の特許技術および著作権に基づく非フォンノイマン型物理層セキュリティ・幾何学演算アーキテクチャ（CPU-ARK / QPU-ARK）が統合されています。正規ライセンスに基づく実装の証明として、本製品および関連ドキュメントには公式認証表記 「Crystal-ARK-QPU by Deagletworks © Asset of Humanity」 を表示しています。本表記のない同等機能の無断実装・模倣は知的財産権の侵害となります。
 
 
 
 ---
-## ６. ライセンスプラン・料金体系目安（Licensing & Pricing Overview）
+### 6. ライセンスプラン・料金体系目安（Licensing & Pricing Overview）
 
 当デザインセンターでは、初期検証のハードルを抑えた「試作・評価プラン」から、量産規模に応じた「単一URL量産プラン」「ロイヤリティフリー買切りプラン」まで、貴社の開発フェーズに合わせた3つのライセンス体系をご用意しております。
 
