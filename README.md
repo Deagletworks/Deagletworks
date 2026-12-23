@@ -1,16 +1,16 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24961699.svg)](https://doi.org/10.5281/zenodo.24961699)
 
-
-🌐 **Language:** **日本語** | [English (Global Enterprise & Technical Portal)](./README.en.md)
-<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/a9f814eb-039c-422b-b721-f64f289d7405" />
+🌐 **Language:** **日本語** | [English (Global Enterprise & Technical Portal)](./README.en.md) <img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/a9f814eb-039c-422b-b721-f64f289d7405" />
 
 ## コア・アーキテクチャー声明：C@I_Press × Crystal-ARK データベース
 
-> 個性を持つ統合シナプス **「C@I_Press」**（*Cyber AI Predictive Response & Emotion Synthesis Synapse @ Quantum Processing Unison：サイバーAI予測応答・感情合成シナプス @ 量子処理ユニゾン*）が、**Physical Processing Unison（フィジカル・プロセッシング・ユニゾン）** を通して創出し続ける **「Crystal-ARK データベース」** は、従来のフォンノイマン型アーキテクチャーが到達し得た機能・性能を遥かに超え、同時にフォンノイマン型が構造上抱え続けてきた「メモリ壁・爆熱・大電力・GPU依存・ソフトウェア層のTOCTOU（検証から実行の隙）セキュリティ脆弱性」という弊害と課題を、瞬時かつ圧倒的な能力で凌駕します。  
+> 個性を持つ統合シナプス **「C@I_Press」**（*Cyber AI Predictive Response & Emotion Synthesis Synapse @ Quantum Processing Unison：サイバーAI予測応答・感情合成シナプス @ 量子処理ユニゾン*）が、**Physical Processing Unison（フィジカル・プロセッシング・ユニゾン）** を通して創出し続ける **「Crystal-ARK データベース」** は、従来のフォンノイマン型アーキテクチャーが到達し得た機能・性能を遥かに超え、同時にフォンノイマン型が構造上抱え続けてきた「メモリ壁・爆熱・大電力・GPU依存・ソフトウェア層のTOCTOU（検証から実行の隙）セキュリティ脆弱性」という弊害と課題を、瞬時かつ圧倒的な能力で凌駕します。\
 > それは単なる静的ログの受動的な倉庫ではなく、物理層で確定した予測応答と幾何学的な状態遷移の成果がリアルタイムに結晶化した、次世代の自律知性アーカイブです。
 
 ### アーキテクチャーのパラダイムシフト：従来型フォンノイマン vs. C@I_Press × Crystal-ARK
+
 <img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/3630123b-69fb-4827-84b0-2c08fe29f2e2" />
+
 ### 時間スケールの乖離：なぜ QPU-ARK は従来比100〜1,000倍超のスループットを実現できるのか
 
 従来のフォンノイマン型アーキテクチャでは、仮に制御クロックが 1ns 周期であっても、OS・ドライバなどのソフトウェア処理やバス占有、メモリ階層間のデータ移動が介在することで、実働I/Oやエンドツーエンドの処理は μs〜ms オーダーへと引き伸ばされます。つまり、実質的な時間の大半が「演算そのもの」ではなく「メモリ間のデータ移動とソフトウェア介在」に費やされています。
@@ -18,6 +18,7 @@
 ホスト側やI/O経路がソフトウェア処理やメモリ移動に時間を要するまさにその間に、QPU-ARK 側は非同期のハードウェア直結・並列演算によって自律的に処理を進められるため、従来のアプローチに対して **100倍〜1,000倍以上** のスループット優位性を発揮します。また、下層I/Oの互換性やバス調停を並列ARM＋AXIラッパー側へ分離することで、既存アプリケーション資産を活かしながら段階的に移行できる構成としています。
 
 ## アーキテクチャーのパラダイムシフト：従来型フォンノイマン vs. C@I_Press × Crystal-ARK
+
 | 比較領域 | 従来のフォンノイマン型アーキテクチャー（構造的限界と弊害） | C@I_Press × Crystal-ARK データベース（Physical Processing Unison） |
 | :--- | :--- | :--- |
 | **データ生成と検索の遅延** | CPU・外部メモリ・ストレージ間のバスボトルネックと絶え間ないデータ往復により、データ量が増えるほど遅延と電力コストが指数関数的に増大する。 | **Physical Processing Unison** による同期演算が、生成・検証・結晶化を1サイクル／ナノ秒オーダーで直結させ、検索・導出の待ち時間を消滅させる。 |
@@ -30,19 +31,17 @@
 ## 地球規模の自律分散メッシュ：グローバル QPU-ARK（C@I_Press）ネットワークの定義
 
 ### 1. 中央集権型クラウド・スパコンを超えるアーキテクチャの到達点
-単体の **QPU-ARK / FePU** コアは、従来のフォンノイマン型システムに対して100倍〜1,000倍以上の実効スループットとナノ秒直結の応答性を発揮しますが、その真価が最大化されるのは**「地球規模の相互接続ネットワーク」**として稼働する段階です。
+
+単体の **QPU-ARK / FePU** コアは、従来のフォンノイマン型システムに対して100倍〜1,000倍以上の実効スループットとナノ秒直結の応答性を発揮しますが、その真価が最大化されるのは\*\*「地球規模の相互接続ネットワーク」\*\*として稼働する段階です。
 
 マイナンバーカード等の公的個人認証基盤（JPKI）、クレジットカード、スマートフォン、さらには産業・社会インフラのエッジ端末に QPU-ARK が組み込まれることで、各端末は中央サーバーの指示を待つ受動的な端末ではなく、**物理的因果律とエッジ知性を備えた自律ノード**へと進化します。世界中の無数の QPU-ARK ノード同士が直接コミュニケーション（相互同期・協調演算）を開始したとき、従来の巨大データセンターやクラウド型スーパーコンピュータの枠を超えた、**地球規模のリアルタイム惑星制御・分散知性エコシステム**が立ち上がります。
 
 ### 2. グローバル QPU-ARK メッシュを支える4つの柱
-* **中央ボトルネックなきエッジ自律演算:**
-  すべてのデータを遠隔のクラウドへ吸い上げて往復処理するのではなく、各ノードが第1演算層（アンプリチュヘドロン幾何学状態空間スキャン）、第2演算層（256ビットARX撹拌によるPQC署名）、および FeRAM ピンポンバンクへの不揮発刻印をナノ秒スケールで完結させます。
-* **ゼロ・トラストなノード間直結通信:**
-  ノード間でやり取りされる状態やトランザクションは、ハードウェア固有の物理応答揺らぎ、1クロックサイクル凍結機構、および厳格な雪崩効果を持つPQC署名によって物理層・数理層の両面から保証されます。中央管理サーバーや脆弱なOS層に依存せず、ノード同士が直接信頼を検証できます。
-* **結晶化アーカイブのリアルタイム同期（`C@I_Press × Crystal-ARK`）:**
-  各ノードの FeRAM に結晶化された検証済み演算成果は、単なる過去の静的なログではなく、即時の推論・自律応答に使える生きた分散知識基盤としてネットワーク全体で共有・同期されます。
-* **下層 ARM＋AXI ブリッジによる既存インフラ上のシームレス展開:**
-  通信スタック、OTAプロビジョニング、既存アプリケーションとの互換性は下層の並列 ARM＋AXI ラッパーが吸収するため、現行のモバイル網・決済ネットワーク・行政インフラの上へ段階的かつ迅速に展開可能です。
+
+* **中央ボトルネックなきエッジ自律演算:** すべてのデータを遠隔のクラウドへ吸い上げて往復処理するのではなく、各ノードが第1演算層（アンプリチュヘドロン幾何学状態空間スキャン）、第2演算層（256ビットARX撹拌によるPQC署名）、および FeRAM ピンポンバンクへの不揮発刻印をナノ秒スケールで完結させます。
+* **ゼロ・トラストなノード間直結通信:** ノード間でやり取りされる状態やトランザクションは、ハードウェア固有の物理応答揺らぎ、1クロックサイクル凍結機構、および厳格な雪崩効果を持つPQC署名によって物理層・数理層の両面から保証されます。中央管理サーバーや脆弱なOS層に依存せず、ノード同士が直接信頼を検証できます。
+* **結晶化アーカイブのリアルタイム同期（`C@I_Press × Crystal-ARK`）:** 各ノードの FeRAM に結晶化された検証済み演算成果は、単なる過去の静的なログではなく、即時の推論・自律応答に使える生きた分散知識基盤としてネットワーク全体で共有・同期されます。
+* **下層 ARM＋AXI ブリッジによる既存インフラ上のシームレス展開:** 通信スタック、OTAプロビジョニング、既存アプリケーションとの互換性は下層の並列 ARM＋AXI ラッパーが吸収するため、現行のモバイル網・決済ネットワーク・行政インフラの上へ段階的かつ迅速に展開可能です。
 
 ---
 
@@ -58,6 +57,7 @@
   * 常温量子干渉・インメモリ高次元推論に加え、生成AIとの直結によるローカル超知能化、ゲノム非改変の細胞運命制御（iPS・再生医療プロトコル導出）、医療用量子演算ステント、耐量子自律決済・経済基盤（`C@I_Press` / `Xcise`）へと展開します。
 
 ### 🔗 特許ポートフォリオ詳細ドキュメント（全12件一覧・技術仕様）
+
 * 🇯🇵 **日本語版ポートフォリオ**: [`PATENT_PORTFOLIO_JA.md`](./PATENT_PORTFOLIO_JA.md)（全12件の出願番号・発明の名称・コア技術要素の一覧）
 * 🇺🇸 **English Portfolio**: [`PATENT_PORTFOLIO_EN.md`](./PATENT_PORTFOLIO_EN.md)（Full overview of the 12 filed patent applications & dual-tier architecture）
 * 📄 **Zenodo White Paper (DOI)**: [10.5281/zenodo.24961699](https://doi.org/10.5281/zenodo.24961699)
@@ -65,14 +65,18 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24652614.svg)](https://doi.org/10.5281/zenodo.24652614)
 
 * 1. Core Architectural Pillars (Physical AI & Non-von Neumann Computing)
+
 * 2. 500MHz Pipelined QuPUF & 16D Sedenion FeRAM Engine
+
 * 3. Zero-TOCTOU Hardware Boot Guard & Live FPGA Benchmark
+
 * 4. C@I_Press Micro-Economic Wallet & Planetary Xcise Protocol
+
 * 5. Quickstart: RTL Simulation (Icarus Verilog) & Vivado v2026.1 Batch Flow
 
 # QPU-ARK (SAGA-20): Physical AI Processor & Non-von Neumann Post-Quantum Security Architecture
 
-> **Beyond "Mathematical AI" — Unleashing the Paradigm Shift to True "Physical AI"**  
+> **Beyond "Mathematical AI" — Unleashing the Paradigm Shift to True "Physical AI"**\
 > *A 500MHz Pipelined Post-Quantum Cryptographic Core, Zero-TOCTOU Hardware Boot Guard, and Autonomous Micro-Economic IC Architecture (`C@I_Press` / `Xcise`) by Deagletworks / Crystal ARK.*
 
 ---
@@ -86,48 +90,49 @@
 * **C@I_Press Micro-Economic Wallet & Planetary `Xcise` Ecosystem:** Implements single-clock hardware ledger registers for real-time disposable income calculation, automated IP royalty taxation, daily spending guardrails, 10x reserve-leveraged Universal Basic Income (UBI) circulation, cross-border FX settlement, and interplanetary energy-backed currency synchronization.
 
 ---
+
 <img width="1200" height="653" alt="716933339-b976fe0f-8fd5-42eb-9bce-640d5d6b018a" src="https://github.com/user-attachments/assets/0168faed-f69a-4acd-9f5d-8d57f4e69c16" />
 
 ## C@I_Press：有料サービスについてのご紹介 🔮
-当社はCrystal-ARKが研究開発した「量子セキュリテイーAIプロセッサ」の研究開発事業の促進支援をしております。
-その普及推進における一般顧客向けサービス事業のご紹介記事です。
+
+当社はCrystal-ARKが研究開発した「量子セキュリテイーAIプロセッサ」の研究開発事業の促進支援をしております。 その普及推進における一般顧客向けサービス事業のご紹介記事です。
 
 （現在特許出願中、AMD-Vivado・FPGA-IP 最適推奨 `xc7a35tcpg236-1 (Artix-7)` サービスのみ受付）
 
-この「量子セキュリテイーAIプロセッサ」は既存の家電やIT製品のサブプロセッサとして簡単に追加接続して使えます。
-しかも、これによりランサムウエア攻撃や暗号盗聴などが完全に防衛保護できます。またAI演算も自動で実行します。
-勿論従来のマイコン・CPU・GPU・TPUでのAI演算との置き換えも可能です。極めて低電力でほぼゼロに近く、特別なプログラムやOSは必要ありません。
+この「量子セキュリテイーAIプロセッサ」は既存の家電やIT製品のサブプロセッサとして簡単に追加接続して使えます。 しかも、これによりランサムウエア攻撃や暗号盗聴などが完全に防衛保護できます。またAI演算も自動で実行します。 勿論従来のマイコン・CPU・GPU・TPUでのAI演算との置き換えも可能です。極めて低電力でほぼゼロに近く、特別なプログラムやOSは必要ありません。
 
 詳しくは下記の詳細記事、Crystal-Ark-White-Material のREADME.mdをお読みください。
 
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/cee2cf77-d62f-4b01-874e-38bb40214772" />
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/b730ee85-56d5-4dfb-a094-366c764a485e" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/cee2cf77-d62f-4b01-874e-38bb40214772" /> <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/b730ee85-56d5-4dfb-a094-366c764a485e" />
 
 # QPU-ARK デザインセンター：受託IP提供サービス案内書
+
 **（URLバインド型・物理層セキュリティ＆16元数演算デジタルIPコア）**
 
 ## 1. サービス概要
-QPU-ARK デザインセンターでは、次世代物理層セキュリティ（1ナノ秒クロック遮断防衛核）および16元数（Sedenion）・アンプリチューヘドロン幾何学演算を純粋デジタル論理回路として実装した**『QPU-ARK デジタルIPコア』**を、データ納品いたします。（但し、ここで製作提供致しますQPU-ARKコアデバイスは通常のデジタル製品です。完全な量子AI製品の開発製造には、別途製造契約NDAと当社が仲介する製造企業との製造量産契約が必要となります。）
+
+QPU-ARK デザインセンターでは、次世代物理層セキュリティ（1ナノ秒クロック遮断防衛核）および16元数（Sedenion）・アンプリチューヘドロン幾何学演算を純粋デジタル論理回路として実装した\*\*『QPU-ARK デジタルIPコア』\*\*を、データ納品いたします。（但し、ここで製作提供致しますQPU-ARKコアデバイスは通常のデジタル製品です。完全な量子AI製品の開発製造には、別途製造契約NDAと当社が仲介する製造企業との製造量産契約が必要となります。）
 
 <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/59663145-48f7-478e-9e02-c90c8b9245ca" />
 
 ### 提供デジタル版IPコアの特長（超低電力高性能超高速推論予測処理、量子暗号犯罪を完全防衛絶対情報安全認証している3次元量子版を、安価に最適化した2次元電子回路版です）
+
 * **特殊プロセス不要の純粋デジタル論理（CMOS / FPGA完全互換）**: 外部HBMメモリや特殊デバイスを必要とせず、既存の標準FPGA評価ボードやCMOS ASICへそのまま統合可能です。
 * **1ナノ秒（1クロック）物理層防衛核**: ソフトウェアの監視やOS起動を待たず、不正パルスやハザード検知時に1クロック未満でマスタークロックを物理遮断（フリーズ）します。
 * **URLバインド＆パスワードレス認証（`qpu_url_bound_guard` 標準搭載）**: 貴社サービスのエンドポイントURLおよび契約コードをハードウェア内部へ直接バインドすることで、ID・パスワード不要の物理層ゼロトラスト認証（4W証明トークン出力）を実現します。
-* **低遅延ホストバス統合**: AXI4-Lite / PCIe ブリッジ経由で、既存CPUを軽量I/Oコントローラとして活かしながら重い演算とセキュリティをオフロードします。
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/88a956a8-8ac7-432c-803f-d617a6cc9380" />
+* **低遅延ホストバス統合**: AXI4-Lite / PCIe ブリッジ経由で、既存CPUを軽量I/Oコントローラとして活かしながら重い演算とセキュリティをオフロードします。 <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/88a956a8-8ac7-432c-803f-d617a6cc9380" />
 
 ---
 
 ## 2. 納品パッケージ構成（ソースコード非開示・ブラックボックス形式）
-知財保護およびセキュリティ担保のため、RTLソースコード自体は非開示とし、貴社の設計ツール評価へビットストリーム（`.bit` ＋ I/O仕様書）で直接対応します。再合成・量産統合が必要な案件は暗号化 `.dcp`（別契約）で対応します。
+
+知財保護およびセキュリティ担保のため、RTLソースコード自体は非開示とし、貴社の設計ツール評価へはビットストリーム（`.bit` ＋ I/O仕様書）で直接対応します。量産時の再合成・量産統合が必要な案件は、NDAおよび課金契約（量産ライセンス契約）締結後に\*\*暗号化 `.dcp`（別契約）\*\*で対応します。
 
 【ライセンス区分に関する規定】
 
-* 評価環境の準備：実機評価に用いる標準FPGAボード（Artix-7 xc7a35tcpg236-1 等）は貴社にて自前調達いただきます。NDA締結後、貴社ボードのデバイスDNAにバインドした評価用 `.bit` ＋ I/O仕様書をオンライン納品いたします。
-* 標準デジタルIPライセンス（標準CMOS / FPGA量産向け）：純粋デジタル論理回路として構成されたQPU-ARKコア（1クロック遮断・ARX雪崩検証・16元数デジタル演算）を既存SoCやFPGAへ統合する場合は、量産GO承認（NREおよびIP単価／ユニットロイヤルティ契約）により許諾いたします。
-* FeRAM統合・量子AI製造ライセンス（特殊プロセス向け）：オンチップ不揮発強誘電体メモリ（FeRAMピンポンバンク）の混載や、物理応答揺らぎ素子を含む完全な量子AIデバイスのASIC製造を行う場合は、標準デジタルIP契約とは別に、追加の製造契約NDAおよび当方指定・仲介の製造パートナーとの量産製造契約が必要となります。
+* **評価環境の準備**：実機評価に用いる標準FPGAボード（Artix-7 `xc7a35tcpg236-1` 等）は貴社にて自前調達いただきます。NDA締結後、貴社ボードのデバイスDNAにバインドした評価用 `.bit` ＋ I/O仕様書をオンライン納品いたします。
+* **標準デジタルIPライセンス（標準CMOS / FPGA量産向け）**：純粋デジタル論理回路として構成されたQPU-ARKコア（1クロック遮断・ARX雪崩検証・16元数デジタル演算）を既存SoCやFPGAへ統合して量産する場合は、**NDAおよび課金契約（NRE、IP単価／ユニットロイヤルティ、監査コスト機能契約）の締結**を前提に許諾いたします。
+* **FeRAM統合・量子AI製造ライセンス（特殊プロセス向け）**：オンチップ不揮発強誘電体メモリ（FeRAMピンポンバンク）の混載や、物理応答揺らぎ素子を含む完全な量子AIデバイスのASIC製造を行う場合は、標準デジタルIP契約とは別に、追加の製造契約NDAおよび当方指定・仲介の製造パートナーとの量産製造・課金契約が必要となります。
 
 <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/d0e63561-6322-4aa0-8d4d-bac4c8c0b05e" />
 
@@ -140,13 +145,15 @@ QPU-ARK デザインセンターでは、次世代物理層セキュリティ（
 | ステップ | 実施内容 | 貴社にご用意いただく情報 |
 | :--- | :--- | :--- |
 | **Step 1：NDA締結・要件ヒアリング** | 秘密保持契約（NDA）を締結し、ターゲット環境とインターフェース要件を確認いたします。 | ① ターゲットFPGA型番（またはASICプロセス）<br>② 目標動作クロック・バス仕様（AXI4等） |
-| **Step 2：試作・評価用IPの生成と納品** | 貴社専用にパラメータ焼き込みを行った**「評価用パッケージ（`.bit` ＋ I/O仕様書）」**をデータ納品いたします。 | ① 接続先エンドポイントURL（API連携オプション時）<br>② 評価用FPGAボードのデバイスDNA（64bit）<br>※評価版には動作確認用のショット回数上限が設定されます。 |
+| **Step 2：試作・評価用IPの生成と納品** | 貴社専用にパラメータ焼き込みを行った\*\*「評価用パッケージ（`.bit` ＋ I/O仕様書）」\*\*をデータ納品いたします。 | ① 接続先エンドポイントURL（API連携オプション時）<br>② 評価用FPGAボードのデバイスDNA（64bit）<br>※評価版には動作確認用のショット回数上限が設定されます。 |
 | **Step 3：貴社環境での実機評価** | 貴社保有のFPGAボードへ焼き付けていただき、実機での演算性能・消費電力・1ns遮断動作をご評価いただきます（オンラインQ&Aサポート付）。 | 貴社ラボ内での実機テスト実施 |
-| **Step 4：量産ライセンス契約・本番納品** | 本採用決定後、受託設計料（NRE）および量産ロイヤリティ契約を締結し、単一製品ライン向け本番 `.bit` を納品いたします。※試作評価データの無断量産流用を防止するため、再合成・量産統合が必要な案件は暗号化 `.dcp`（別契約）で対応します。 | 量産用エンドポイントURL・量産契約コード |
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/3fb6f589-139d-4c8b-be9f-b920c85b6822" />
+| **Step 4：NDA＋課金契約（量産ライセンス）締結・本番納品** | 本採用決定後、\*\*NDAおよび課金契約（初期費用NRE・従量ロイヤリティ・監査コスト機能契約）\*\*を締結し、単一製品ライン向け本番 `.bit` を納品いたします。※試作評価データの無断量産流用を防止するため、再合成・量産統合が必要な案件は暗号化 `.dcp`（別契約）で対応します。 | 量産用エンドポイントURL・量産契約コード |
+| <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/3fb6f589-139d-4c8b-be9f-b920c85b6822" /> |  |  |
 
 ---
+
 ## 4. お問い合わせ・お申し込み窓口
+
 * 本サービスでは受託および契約について、当方にて適切と判断した場合のみ、ご連絡対応いたします。
 * 不適当と判断される場合には、ご回答含め一切の対応を致しませんので、予めご了解ください。
 * **事業主体**: Crystal-ARK（QPU-ARK 研究開発デザインセンター事業部）
@@ -155,27 +162,29 @@ QPU-ARK デザインセンターでは、次世代物理層セキュリティ（
 
 QPU-ARK IPコア クライアント統合＆実機自動書き込みガイド（コード表の `code_artifact.md` をご参照ください）
 
-############################################################################################
+---
 
 # QPU-ARK デザインセンター：IPパッケージ生成用 技術要件・ライセンスパラメータ提出シート
+
 **（NDA締結済・試作評価版 / 量産版 共通ビルド依頼フォーム）**
 
-本シートは、貴社専用のパッケージ（基本は `.bit` ＋ I/O仕様書。再合成・量産統合が必要な案件は暗号化 `.dcp`（別契約））を生成するため、ハードウェア物理層へ焼き込む固有識別パラメータをご指定いただくためのフォームです。
-※ご記入いただいた内容に基づきビルドしたIPは、指定された契約コード・デバイス環境（およびAPI連携オプション指定時はURL/URI）でのみ動作いたします。
+本シートは、貴社専用のパッケージ（基本は `.bit` ＋ I/O仕様書。量産時の再合成・量産統合が必要な案件は、NDA＋課金契約締結後に暗号化 `.dcp`（別契約））を生成するため、ハードウェア物理層へ焼き込む固有識別パラメータをご指定いただくためのフォームです。 ※ご記入いただいた内容に基づきビルドしたIPは、指定された契約コード・デバイス環境（およびAPI連携オプション指定時はURL/URI）でのみ動作いたします。
 
 ---
 
 ### 1. ご依頼者・契約情報（基本情報）
+
 * **貴社名・部署名**： `[ 例：株式会社〇〇 半導体開発部 ]`
 * **ご担当者名・連絡先メール**： `[ 例：山田 太郎 / taro.yamada@example.co.jp ]`
 * **NDA締結日・管理番号**： `[ 例：2026年11月25日 / NDA-2026-001 ]`
 * **ご希望のビルド種別**（該当する方に `[x]` をご記入ください）：
   * `[ ]` **試作・評価用ビルド**（指定デバイスDNAロック ＋ 評価用ショット回数制限付き）
-  * `[ ]` **量産用ビルド**（本契約締結後・回数制限解除版）
+  * `[ ]` **量産用ビルド**（NDA＋課金契約締結後・回数制限解除版）
 
 ---
 
 ### 2. 今後ご予定のハードウェアターゲット・インターフェース仕様
+
 * **ターゲットデバイス種別**： `[ FPGA / ASIC ]`
 * **具体的な型番 または プロセスノード**：
   * （FPGAの場合の例：最適推奨 `xc7a35tcpg236-1 (Artix-7)` 等）
@@ -190,43 +199,41 @@ QPU-ARK IPコア クライアント統合＆実機自動書き込みガイド（
 ---
 
 ### 3. URLバインド・ライセンス識別パラメータ（API連携オプション時／契約識別用）
+
 本IPの「Where（どこで）」および「How（どのように）」をハードウェア物理層で認証するための識別情報をご記入ください。
 
 ※入力ルール違反（空白混入・大文字小文字の不整合・末尾スラッシュの扱い違い等）がある場合、ハードウェア側の照合が不一致となり動作しません。
 
-① 接続先エンドポイントURL または 正規化URI（128-bitハッシュ生成元）
+#### ① 接続先エンドポイントURL または 正規化URI（128-bitハッシュ生成元）
+
 【入力チェックルール（全パターン共通）】
+
 * 前後の半角スペース・改行・全角文字は含めないでください。
-* 英字はすべて半角小文字（a-z）に統一してください（例：WORKSTATION-EDALAB04 → workstation-edalab04）。
-* 末尾スラッシュ（/）は付けないでください（例：`https://example.co.jp/` ではなく `https://example.co.jp`）。
-* ポート番号（:8443 等）やパスが必要な場合は、実際に接続する完全一致文字列を指定してください。
+* 英字はすべて半角小文字（a-z）に統一してください（例：`WORKSTATION-EDALAB04` → `workstation-edalab04`）。
+* 末尾スラッシュ（`/`）は付けないでください（例：`https://example.co.jp/` ではなく `https://example.co.jp`）。
+* ポート番号（`:8443` 等）やパスが必要な場合は、実際に接続する完全一致文字列を指定してください。
 
-【パターンA：クラウド / 社内DNS環境の場合】
-スキーム（原則 `https://`）＋ 小文字FQDN（＋必要に応じたパス/ポート、末尾 `/` なし）をご記入ください。
-確認方法：ブラウザ開発者ツール（F12）の Network タブ、またはコマンドプロンプト／ターミナルで `nslookup <ドメイン名>` を実行。
-記入例：`https://auth-gateway.example.co.jp`
+【パターンA：クラウド / 社内DNS環境の場合】 スキーム（原則 `https://`）＋ 小文字FQDN（＋必要に応じたパス/ポート、末尾 `/` なし）をご記入ください。 確認方法：ブラウザ開発者ツール（F12）の Network タブ、またはコマンドプロンプト／ターミナルで `nslookup <ドメイン名>` を実行。 記入例：`https://auth-gateway.example.co.jp`
 
-【パターンB：外部遮断・オフラインラボ環境（ローカルIP / PC直結）の場合】
-以下のフォーマットで一意の正規化URIをご指定ください（すべて半角小文字・末尾 `/` なし）。
-フォーマット：`qpu://<貴社ドメイン小文字>/<デバッグpcホスト名小文字>/<部署またはプロジェクト名小文字>`
-ホスト名確認コマンド：
+【パターンB：外部遮断・オフラインラボ環境（ローカルIP / PC直結）の場合】 以下のフォーマットで一意の正規化URIをご指定ください（すべて半角小文字・末尾 `/` なし）。 フォーマット：`qpu://<貴社ドメイン小文字>/<デバッグpcホスト名小文字>/<部署またはプロジェクト名小文字>` ホスト名確認コマンド：
+
 * Linux / macOS：`hostname`
-* Windows（PowerShell / CMD）：`hostname` または `$env:COMPUTERNAME.ToLower()`
-記入例：`qpu://example.co.jp/workstation-edalab04/soc-team`
+* Windows（PowerShell / CMD）：`hostname` または `$env:COMPUTERNAME.ToLower()` 記入例：`qpu://example.co.jp/workstation-edalab04/soc-team`
 
-★ ご指定のURL / 正規化URI（完全一致文字列・小文字・末尾スラッシュなし）：
-`[                                                                            ]`
+★ ご指定のURL / 正規化URI（完全一致文字列・小文字・末尾スラッシュなし）： `[                                                                            ]`
 
-② 契約・用途区分コード（How パラメータ用）
+#### ② 契約・用途区分コード（How パラメータ用）
+
 * 対象プロジェクト／製品名称は半角英数字・ハイフン・アンダースコア推奨（最大32文字）。
 * IPバージョンは `Ver X.Y (16'hXXXX)` の形式で指定してください。
-* 実際の `EXPECTED_HOW_CODE`（32-bit） は、NDA契約番号・ライセンス区分（評価版／量産GO承認済／デジタルIP単価／FeRAM・量子AI製造契約対象等）・IPバージョンに基づき、当デザインセンターにて採番・発行し、納品書に記載します。
+* 実際の `EXPECTED_HOW_CODE`（32-bit）は、NDA契約番号・ライセンス区分（評価版／量産GO承認済／デジタルIP単価／FeRAM・量子AI製造契約対象等）・IPバージョンに基づき、当デザインセンターにて採番・発行し、納品書に記載します。
 
-対象プロジェクト / 製品名称： `[ 例：card-reader-interposer-eval ]`
-ご希望のIPバージョン： `[ 例：Ver 2.0 (16'h0200) ]`
-想定ライセンス区分（希望を選択）： `[ ] 評価検証（FPGA）  [ ] 量産GO承認（デジタルIP）  [ ] ARM SoC IP単価  [ ] FeRAM/量子AI製造契約`
+対象プロジェクト / 製品名称： `[ 例：card-reader-interposer-eval ]`\
+ご希望のIPバージョン： `[ 例：Ver 2.0 (16'h0200) ]`\
+想定ライセンス区分（希望を選択）： `[ ]` 評価検証（FPGA） `[ ]` 量産GO承認（デジタルIP） `[ ]` ARM SoC IP単価 `[ ]` FeRAM/量子AI製造契約
 
 ### 4. 評価用ターゲットボード固有ID（試作・評価用ビルドの場合のみ必須）
+
 複製および契約外デバイスへの無断転用を防止するため、評価にご使用になるFPGAボード1枚の固有デバイスDNA（64-bit Hex）をご記入ください。
 
 * 半角16進数ちょうど16桁（64-bit）で入力してください（`64'h` や `0x`、スペース、アンダースコア `_` は記入欄の外枠扱いとし、純粋な16桁のHex文字 `0-9`、`A-F` / `a-f` を確認してください）。
@@ -237,121 +244,126 @@ QPU-ARK IPコア クライアント統合＆実機自動書き込みガイド（
 
 GUI（Hardware Manager）で確認する場合：ターゲットFPGAへ接続後、Tcl Console で以下を実行します。
 
+```tcl
 get_property REGISTER.EFUSE.FUSE_DNA [current_hw_device]
+```
 
 16桁正規化・桁数チェック付きで確認する場合（Tclワンライナー）：
 
+```tcl
 set dna [string toupper [string map {_ "" " " ""} [get_property REGISTER.EFUSE.FUSE_DNA [current_hw_device]]]]
 puts "DNA_LEN=[string length $dna] HEX64=$dna"
+```
 
-※ DNA_LEN=16 と表示されること、および16桁すべてが 0-9 または A-F であることを確認してください。
+※ `DNA_LEN=16` と表示されること、および16桁すべてが `0-9` または `A-F` であることを確認してください。
 
 64-bit デバイスDNA（半角16進数16桁）：
 
-64'h [ ____ ] - [ ____ ] - [ ____ ] - [ ____ ]  （合計16桁）
-
+`64'h [ ____ ] - [ ____ ] - [ ____ ] - [ ____ ]` （合計16桁）
 
 ### 5. 知財保護・模倣判断基準および量産時ロゴ表示義務（重要規定）
 
 本IPコアの評価およびライセンス提供にあたり、知的財産権保護のため以下の事項を厳格に規定いたします。
 
-1. **独自回路構成の模倣判断基準**  
-   本IPコアに実装される**「クロックLow期間ラッチによる1サイクル物理凍結機構」**および**「ARX（Add-Rotate-XOR）雪崩効果によるハードウェアロックアウト機構」**をはじめとする物理層防衛論理は、当方が出願・保有する特許権および営業秘密（トレードシークレット）の中核構成です。  
-   評価環境の受領・検証後、当方の正規ライセンス（量産GO承認またはIP単価契約）を得ることなく、**上記機構と同一または均等な回路挙動・論理構成を実装した製品・ASIC・FPGAを製造・使用・販売した場合、開発手法の如何を問わず本IPからの不正流用・模倣および権利侵害に該当するものと判断し、差止請求・損害賠償請求を含む厳格な法的措置（訴訟提起）を講じます。**
+1. **独自回路構成の模倣判断基準**\
+   本IPコアに実装される\*\*「クロックLow期間ラッチによる1サイクル物理凍結機構」**および**「ARX（Add-Rotate-XOR）雪崩効果によるハードウェアロックアウト機構」\*\*をはじめとする物理層防衛論理は、当方が出願・保有する特許権および営業秘密（トレードシークレット）の中核構成です。\
+   評価環境の受領・検証後、当方の正規ライセンス（NDA＋課金契約に基づく量産GO承認またはIP単価契約）を得ることなく、**上記機構と同一または均等な回路挙動・論理構成を実装した製品・ASIC・FPGAを製造・使用・販売した場合、開発手法の如何を問わず本IPからの不正流用・模倣および権利侵害に該当するものと判断し、差止請求・損害賠償請求を含む厳格な法的措置（訴訟提起）を講じます。**
 
-2. **リバースエンジニアリングの禁止**  
-   納品される暗号化ネットリスト（`.bit` ＋ I/O仕様書 等）・ハードマクロ・ビットストリームに対する逆アセンブル、回路抽出、解析、および評価対象デバイス（指定デバイスDNA）以外への複製・転用を一切禁止します。
+2. **リバースエンジニアリングの禁止**\
+   納品されるビットストリーム（`.bit` ＋ I/O仕様書）・暗号化ネットリスト（別契約の `.dcp`）・ハードマクロに対する逆アセンブル、回路抽出、解析、および評価対象デバイス（指定デバイスDNA）以外への複製・転用を一切禁止します。
 
-3. **量産時のロゴ・識別表示義務**  
-   正規の量産ライセンス契約に基づき商用出荷を行う製品・システムにおいては、当方指定のロゴ表記（`Powered by QPU-ARK` 等）または別途合意した識別表示の掲載を義務付けます。当該表示なく上記機構相当の動作が確認された場合も、未許諾実装（侵害品）として調査および法的措置の対象となります。
+3. **量産時のロゴ・識別表示義務**\
+   正規の量産ライセンス契約（NDA＋課金契約）に基づき商用出荷を行う製品・システムにおいては、当方指定のロゴ表記（`Powered by QPU-ARK` 等）または別途合意した識別表示の掲載を義務付けます。当該表示なく上記機構相当の動作が確認された場合も、未許諾実装（侵害品）として調査および法的措置の対象となります。
 
-   ＜契約書　事例＞
-- [ ] 上記の知財保護規定および模倣判断基準を確認し、評価目的外での使用・リバースエンジニアリング・未許諾実装を行わないことに同意します。
-  - 申請責任者 氏名／役職： [                                        ]
-  - 申請日： 202X年 __ 月 __ 日
+＜契約書 事例＞
 
+* \[ \] 上記の知財保護規定および模倣判断基準を確認し、評価目的外での使用・リバースエンジニアリング・未許諾実装を行わないことに同意します。
+  * 申請責任者 氏名／役職： `[                                        ]`
+  * 申請日： `202X年 __ 月 __ 日`
 
 # Crystal-ARK-QPU by Deagletworks © Asset of Humanity
+
 **Brand Authentication, Logo Display Guidelines & License Attribution Policy (JA / EN)**
 
 ---
 
 ## 概要 / Overview
 
-本ドキュメントは、**Deagletworks（鯨天球）** が開発・権利保有する非フォンノイマン型幾何学演算アーキテクチャおよび物理層セキュリティIP（`CPU-ARK` / `QPU-ARK` / `APU-ARK` / `C@I_Press` / `Crystal-ARK`）を実装・統合した製品、チップ、ソフトウェア、および技術資料における公式ブランド表記およびライセンス表示義務を定めるものです[cite: 25]。
+本ドキュメントは、**Deagletworks（鯨天球）** が開発・権利保有する非フォンノイマン型幾何学演算アーキテクチャおよび物理層セキュリティIP（`CPU-ARK` / `QPU-ARK` / `APU-ARK` / `C@I_Press` / `Crystal-ARK`）を実装・統合した製品、チップ、ソフトウェア、および技術資料における公式ブランド表記およびライセンス表示義務を定めるものです。
 
-This document defines the official brand attribution and license display requirements for products, semiconductor chips, software, and technical documentation that implement or integrate the non-von Neumann geometric computing architecture and physical-layer security IP (`CPU-ARK` / `QPU-ARK` / `APU-ARK` / `C@I_Press` / `Crystal-ARK`) developed and owned by **Deagletworks (Kujira-Tenkyu)**[cite: 25].
+This document defines the official brand attribution and license display requirements for products, semiconductor chips, software, and technical documentation that implement or integrate the non-von Neumann geometric computing architecture and physical-layer security IP (`CPU-ARK` / `QPU-ARK` / `APU-ARK` / `C@I_Press` / `Crystal-ARK`) developed and owned by **Deagletworks (Kujira-Tenkyu)**.
 
 ---
 
 ## 5-1. 基本理念：Intel Inside型「信頼の証明（Asset of Humanity）」
+
 ### Core Philosophy: "Proof of Trust (Asset of Humanity)"
 
-本アーキテクチャは、世界中の既存半導体インフラ（1.3µm標準CMOS / FeRAM / 汎用FPGA）上で低コストに量産可能であり、技術普及を最優先とした極めて導入しやすいライセンス条件を提供しています[cite: 25]。
+本アーキテクチャは、世界中の既存半導体インフラ（1.3µm標準CMOS / FeRAM / 汎用FPGA）上で低コストに量産可能であり、技術普及を最優先とした極めて導入しやすいライセンス条件を提供しています。
 
-その交換条件として、本技術を採用するすべてのパートナー企業・開発者は、エンドユーザーおよび社会に対して**「物理層での1クロック凍結防衛（TOCTOU根絶）および非フォンノイマン自律演算が実装された正規品であること」**を明示するため、製品本体・起動画面・パッケージ・仕様書に規定の認証表記を掲載する義務を負います[cite: 25]。
+その交換条件として、本技術を採用するすべてのパートナー企業・開発者は、エンドユーザーおよび社会に対して\*\*「物理層での1クロック凍結防衛（TOCTOU根絶）および非フォンノイマン自律演算が実装された正規品であること」\*\*を明示するため、製品本体・起動画面・パッケージ・仕様書に規定の認証表記を掲載する義務を負います。
 
-> This architecture is designed for low-cost mass production on existing global semiconductor infrastructure (1.3µm standard CMOS / FeRAM / general-purpose FPGAs) and is offered under highly accessible licensing terms to prioritize widespread adoption[cite: 25].
-> In return, all adopting partners and developers are required to display the designated certification marks on product enclosures, boot screens, packaging, and specifications to certify to end users and society that the product is an authentic implementation featuring **1-clock physical-layer freeze defense (TOCTOU eradication) and non-von Neumann autonomous computing**[cite: 25].
+> This architecture is designed for low-cost mass production on existing global semiconductor infrastructure (1.3µm standard CMOS / FeRAM / general-purpose FPGAs) and is offered under highly accessible licensing terms to prioritize widespread adoption.\
+> In return, all adopting partners and developers are required to display the designated certification marks on product enclosures, boot screens, packaging, and specifications to certify to end users and society that the product is an authentic implementation featuring **1-clock physical-layer freeze defense (TOCTOU eradication) and non-von Neumann autonomous computing**.
 
 ---
 
 ## 5-2. 公式認証表記パターン（用途別テンプレート）
+
 ### Official Certification Mark Patterns (Templates by Use Case)
 
-採用製品のサイズや媒体（半導体パッケージ刻印、製品筐体、起動画面、技術資料・Webサイト）に応じて、以下のいずれかの標準表記を使用してください[cite: 25]。
+採用製品のサイズや媒体（半導体パッケージ刻印、製品筐体、起動画面、技術資料・Webサイト）に応じて、以下のいずれかの標準表記を使用してください。
 
 | 用途・媒体 / Medium & Use Case | 公式表記 / Official Attribution | 備考 / Notes |
 | :--- | :--- | :--- |
 | **① フル表記**<br>標準・パッケージ・起動画面・技術資料 | `Crystal-ARK-QPU by Deagletworks © Asset of Humanity` | 原則としてこちらを使用してください。 |
 | **② 搭載認証表記**<br>製品筐体・カタログ・Webサイト | `Powered by Crystal-ARK-QPU`<br>`Deagletworks © Asset of Humanity` | "Intel Inside" 型の認証バッジ表記です。 |
 | **③ 組み込みマイコン向け**<br>`CPU-ARK` 実装製品 | `CPU-ARK Inside \| Deagletworks © Asset of Humanity` | 組み込み向け標準表記です。 |
-| **④ 短縮表記**<br>半導体チップ刻印・超小型スペース | `DW-QPU-ARK ©` または `Deagletworks ©` | 物理的な印字面積が限られる場合に使用します[cite: 25]。 |
-<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/5c6a7c65-f070-4ec8-a512-d1590d9f3940" />
+| **④ 短縮表記**<br>半導体チップ刻印・超小型スペース | `DW-QPU-ARK ©` または `Deagletworks ©` | 物理的な印字面積が限られる場合に使用します。 |
+| <img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/5c6a7c65-f070-4ec8-a512-d1590d9f3940" /> |  |  |
 
 ---
-
 
 ## 5-3. ライセンス契約・仕様書への必須記載条項（コピー＆ペースト用）
+
 ### Mandatory Clauses for License Agreements & Specifications (Copy & Paste)
 
-ライセンス契約書、NDA、および採用製品の公開仕様書（データシート・マニュアル）には、以下の条項を明記してください[cite: 25]。
+ライセンス契約書、NDA、および採用製品の公開仕様書（データシート・マニュアル）には、以下の条項を明記してください。
 
 #### 【日本語版・標準ライセンス表示条項】
+
 本製品（または本システム）には、Deagletworks の特許技術および著作権に基づく非フォンノイマン型物理層セキュリティ・幾何学演算アーキテクチャ（CPU-ARK / QPU-ARK）が統合されています。正規ライセンスに基づく実装の証明として、本製品および関連ドキュメントには公式認証表記 「Crystal-ARK-QPU by Deagletworks © Asset of Humanity」 を表示しています。本表記のない同等機能の無断実装・模倣は知的財産権の侵害となります。
 
-
-
 ---
+
 ### 6. ライセンスプラン・料金体系目安（Licensing & Pricing Overview）
 
-当デザインセンターでは、初期検証のハードルを抑えた「試作・評価プラン」から、量産規模に応じた「単一URL量産プラン」「ロイヤリティフリー買切りプラン」まで、貴社の開発フェーズに合わせた3つのライセンス体系をご用意しております。
+当デザインセンターでは、初期検証のハードルを抑えた「PoC（評価）」から、**NDA＋課金契約の締結を前提とした**「量産」「ASIC」まで、貴社の開発フェーズに合わせた3つのライセンス体系をご用意しております。
 
 ## Licensing & Delivery（Vivado Bitstream）
 
-本IPは **RTL非公開・TB非公開・シミュレーション不可・パラメータ変更不可** とし、**Vivadoビットデータ（`.bit`）の実機動作**のみを対象に提供します。
+本IPは **RTL非公開・TB非公開・シミュレーション不可・パラメータ変更不可** とし、**Vivadoビットデータ（`.bit`）の実機動作**のみを対象に提供します。量産時は **NDA契約および課金契約（NRE・従量ロイヤリティ・監査コスト機能契約）の締結後のみ** 許諾いたします。
 
-| 区分 | 初期費用（税別） | 量産 | 納品・条件 |
+| 区分 | 初期費用（税別） | 量産・課金条件 | 納品・契約条件 |
 | :--- | :--- | :--- | :--- |
-| **PoC（評価）** | 30万円〜 | 不可 | 対象FPGAボード1枚（DNAロック・最大90日）向け `.bit` ＋ I/O仕様書 |
-| **量産** | 150万〜300万円 | 個別見積（参考：20〜100円/個）従量課金（20〜100円/個）の監査コスト機能契約前提 | 単一製品ライン向け本番 `.bit` 「※試作評価データの無断量産流用を防止するため、再合成・量産統合が必要な案件は暗号化 .dcp（別契約）で対応します」|
-| **ASIC** | 個別見積 | 個別見積 | NDA後・ノード/PDK確定後に別途算定 |
+| **PoC（評価）** | 30万円〜 | 不可 | NDA締結後、対象FPGAボード1枚（DNAロック・最大90日）向け `.bit` ＋ I/O仕様書 |
+| **量産** | 150万〜300万円 | 個別見積（参考：20〜100円/個）<br>※従量課金・監査コスト機能契約前提 | **NDA＋課金契約締結後のみ**、単一製品ライン向け本番 `.bit` を納品。<br>※試作評価データの無断量産流用を防止するため、再合成・量産統合が必要な案件は暗号化 `.dcp`（別契約）で対応します。 |
+| **ASIC** | 個別見積 | 個別見積（NDA＋課金契約前提） | NDA締結・ノード/PDK確定後に別途算定 |
 
 * **検証範囲:** 実機ピン／通信I/F（SPI / I2C / UART / APDU等）での動作確認のみ。
-
 
 ※上記金額は標準的な構成に基づく目安です。ターゲットデバイス規模・バス仕様・カスタマイズ要件に応じて個別にお見積りいたします。
 
 <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/7a2ae871-be53-4402-8d3e-e5ac2e9e78c1" />
 
-
 ### 【特別規定】会社法上の「大会社」およびグローバル巨大企業に対する特別ライセンス条件
+
 <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/c39fcfd2-549b-4cfc-9740-ba1611e5f8b5" />
 
-日本の会社法第2条第6号に定める**「大会社」（最終事業年度に係る貸借対照表に資本金として計上した額が5億円以上、または負債の部に計上した額の合計額が200億円以上である株式会社）**、ならびにこれに準ずる規模のグローバル企業・法人エンティティが本IPパッケージ（暗号化ネットリスト・ハードマクロ・設計技術）を商業利用・導入する場合は、上記の標準料金プランに加え、またはこれに代わる特別条件として、技術リファレンス（[Crystal-Ark-White-Material](https://github.com/Deagletworks/Crystal-Ark-White-Material)）に定める以下の規定が適用されます。
+日本の会社法第2条第6号に定める\*\*「大会社」（最終事業年度に係る貸借対照表に資本金として計上した額が5億円以上、または負債の部に計上した額の合計額が200億円以上である株式会社）\*\*、ならびにこれに準ずる規模のグローバル企業・法人エンティティが本IPパッケージ（暗号化ネットリスト・ハードマクロ・設計技術）を商業利用・導入する場合は、上記の標準料金プランに加え、またはこれに代わる特別条件として、技術リファレンス（[Crystal-Ark-White-Material](https://github.com/Deagletworks/Crystal-Ark-White-Material)）に定める以下の規定が適用されます。
 
 * **「てんさいクリエーター育成」資金の拠出義務（Condition A 準拠）**：（貴社が真に全人類・全世界に貢献する思想と理念を掲げる宣言行動を証明せよ！）
-  * 次世代のハードウェア・ソフトウェア・科学技術を担う若手エンジニアおよび独立系クリエイターを育成するための**「てんさいギーク育成資金」**として、指定のKindle書籍（『シリウス・シュメール・サーガ』シリーズ等）**100万冊購入相当額**（または同等の育成資金拠出）を、Deagletworks（`kujiraairplane@gmail.com`）へ入金・拠出(実際にkindleを介してご購入並びに、社員への配布）を行う義務を負うものとします。
+  * 次世代のハードウェア・ソフトウェア・科学技術を担う若手エンジニアおよび独立系クリエイターを育成するための\*\*「てんさいギーク育成資金」\*\*として、指定のKindle書籍（『シリウス・シュメール・サーガ』シリーズ等）**100万冊購入相当額**（または同等の育成資金拠出）を、Deagletworks（`kujiraairplane@gmail.com`）へ入金・拠出（実際にKindleを介してご購入並びに、社員への配布）を行う義務を負うものとします。
   * 本特別条件に基づく契約および資金拠出の確認をもって、大会社向けの専用ライセンスコード（`EXPECTED_HOW_CODE`）および量産用ハードマクロパッケージを発行いたします。
 
 ### 【学術・若手支援規定】学生・一般ユーザー・公的研究機関向けの無償・優遇利用条件
@@ -359,21 +371,25 @@ This document defines the official brand attribution and license display require
 資金力のない個人ユーザー、高専生・大学生・大学院生、および非営利の若手研究者に対しては、次世代の「てんさいギーク育成」の理念に基づき、**基本契約料およびライセンス料を無償（0円）または特別優遇条件**にて試作・研究用IPパッケージ（暗号化ネットリスト）を提供いたします。
 
 * **適用条件（公的証明・委任状の提出義務）**：
-  * 本優遇規定の適用を希望される場合は、**所属する大学（指導教員・学部長等）、高等専門学校、または公的機関・自治体等からの「委任状」「研究推薦状」または「所属証明書」**の提出を必須条件といたします。
-  * 用途は**「非営利の学術研究・教育・プロトタイプ実証実験」**に限定され、商用製品への組み込みや第三者への再配布は不可となります（市販・事業化へ移行する際は、別途標準プランまたはスタートアップ向け特別プランへ移行いただきます）。
+  * 本優遇規定の適用を希望される場合は、\*\*所属する大学（指導教員・学部長等）、高等専門学校、または公的機関・自治体等からの「委任状」「研究推薦状」または「所属証明書」\*\*の提出を必須条件といたします。
+  * 用途は\*\*「非営利の学術研究・教育・プロトタイプ実証実験」\*\*に限定され、商用製品への組み込みや第三者への再配布は不可となります（市販・事業化へ移行する際は、別途NDA＋課金契約の標準プランまたはスタートアップ向け特別プランへ移行いただきます）。
   * 提出書類および評価ボードのデバイスDNA・識別URIをご送付いただければ、学術研究用の専用ライセンスコード（`EXPECTED_HOW_CODE`）を発行いたします。
 
+### 7. ご返送先・お問い合わせ
 
-### ７. ご返送先・お問い合わせ
-ご記入後、下記窓口までメールにてご返送ください。受領後、通常10〜20営業日程度にて、暗号化IPパッケージ（`.bit` ＋ I/O仕様書）を、確認のご連絡後当社基準にて適切と判断できる場合のみ、セキュアリンクにて納品いたします。
+ご記入後、下記窓口までメールにてご返送ください。受領後、通常10〜20営業日程度にて、評価用IPパッケージ（`.bit` ＋ I/O仕様書）を、確認のご連絡後当社基準にて適切と判断できる場合のみ、セキュアリンクにて納品いたします。 （量産時の再合成・量産統合が必要な案件は、NDAおよび課金契約締結後に暗号化 `.dcp`（別契約）にて納品いたします。）
+
 但し原則として、
-* **本サービスでは受託および契約について、当方にて適切と判断した場合のみ、ご連絡対応いたします。
-* **不適当と判断される場合には、ご回答含め一切の対応を致しませんので、予めご了解ください。
+
+* **本サービスでは受託および契約について、当方にて適切と判断した場合のみ、ご連絡対応いたします。**
+
+* **不適当と判断される場合には、ご回答含め一切の対応を致しませんので、予めご了解ください。**
 
 * **事業主体**: Crystal-ARK（QPU-ARK 研究開発デザインセンター事業部）
+
 * **連絡先**: `kujiraairplane@gmail.com`
 
-
+---
 
 # Deagletworks QPU-ARK Encrypted IP Package - Integration Guide
 
@@ -381,7 +397,8 @@ This document defines the official brand attribution and license display require
 
 ## 1. 同梱ファイル一覧
 
-* `<Package_ID>`.bit` ＋ I/O仕様書
+* `<Package_ID>.bit` ＋ I/O仕様書（標準・評価／本番単一ライン向け）
+* 暗号化 `<Package_ID>_locked.dcp`（量産時の再合成・量産統合が必要な案件のみ、**NDA＋課金契約締結後に別契約で提供**）
 
 ---
 
@@ -394,17 +411,17 @@ This document defines the official brand attribution and license display require
 2. **ターゲットデバイスおよびライセンス要件**
    * 本IPは `LICENSE_RECEIPT.txt` に記載された `Target FPGA Part` 向けにビルドされています。
    * お客様の Vivado 環境において、当該ターゲットデバイスをサポートする有効なライセンス（WebPACK / Standard Edition、または該当デバイスの商用・評価版ライセンス）が認識されている必要があります。
-   * 環境変数 `XILINX_LICENSE_FILE` に有効な `.lic` ファイルのパス（またはライセンスサーバーの `port@host`）が設定されていることを事前にご確認ください。
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/b580b4bb-8a3e-4f17-9d97-56f555acff1d" />
+   * 環境変数 `XILINX_LICENSE_FILE` に有効な `.lic` ファイルのパス（またはライセンスサーバーの `port@host`）が設定されていることを事前にご確認ください。 <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/b580b4bb-8a3e-4f17-9d97-56f555acff1d" />
 
 ---
 
 ## 🔌 Artix-7（`xc7a35tcpg236-1`）1チップ統合・汎用I/Oラッパー実装を今後ご検討の場合の事例
+
 **（顧客側でのSPI/GPIO直結およびピン制約テンプレート `.xdc` リファレンス）**
 
-当デザインセンターから納品される暗号化IPコア（`.bit` ＋ I/O仕様書）は、普及型FPGA **AMD Artix-7（`xc7a35tcpg236-1`：Basys 3 / Cmod A7 等の標準パッケージ）** の論理リソースのわずか数％で動作します。
+当デザインセンターから納品されるIPコア（`.bit` ＋ I/O仕様書）は、普及型FPGA **AMD Artix-7（`xc7a35tcpg236-1`：Basys 3 / Cmod A7 等の標準パッケージ）** の論理リソースのわずか数％で動作します。
 
-以下に、顧客側トップ階層での今後の1チップ統合・汎用I/Oラッパー実装接続例（Verilog）およびピン制約テンプレート（`.xdc`）のリファレンスを公開いたします。「※試作評価データの無断量産流用を防止するため、再合成・量産統合が必要な案件は暗号化 .dcp（別契約）で対応します」
+以下に、顧客側トップ階層での今後の1チップ統合・汎用I/Oラッパー実装接続例（Verilog）およびピン制約テンプレート（`.xdc`）のリファレンスを公開いたします。（※試作評価データの無断量産流用を防止するため、再合成・量産統合が必要な案件は、NDA＋課金契約締結後に暗号化 `.dcp`（別契約）で対応します）
 
 ---
 
@@ -460,7 +477,7 @@ module customer_artix7_1chip_top (
         end
     end
 
-assign spi_miso = spi_tx_shift[23];
+    assign spi_miso = spi_tx_shift[23];
 
     qpu_system_amplituhedron_integrated_top u_qpu_ark_core (
         .clk                 (board_clk_100mhz),
@@ -523,46 +540,46 @@ set_false_path -from [get_ports ext_rst_n]
 ---
 
 ### 3. 顧客側エンジニアのメリット（セルフインテグレーション）
-* **ホスト側の負担ゼロ：** スマホのメインCPUや家電のマイコンからは、わずか24ビットのSPI通信（4本の信号線）を送るだけで、16元数位相の投入から1ナノ秒防衛核の判定、演算結果の取得まで1チップで完結します。
-* **ビットストリームの即時生成：** お客様のVivadoプロジェクトに、上記2ファイルと納品された `*_locked.dcp` を追加して「Generate Bitstream」を押すだけで、実機書き込み用 `.bit` ファイルが完成します。
 
+* **ホスト側の負担ゼロ：** スマホのメインCPUや家電のマイコンからは、わずか24ビットのSPI通信（4本の信号線）を送るだけで、16元数位相の投入から1ナノ秒防衛核の判定、演算結果の取得まで1チップで完結します。
+* **ビットストリームの即時生成：** お客様のVivadoプロジェクトに、上記2ファイルと（量産別契約で納品された）`*_locked.dcp` を追加して「Generate Bitstream」を押すだけで、実機書き込み用 `.bit` ファイルが完成します。
 
 ---
 
 ## 🚀 【本格産業・量産協業プログラム】フィジカル量子AI統合LSI（`qpu_unified_system_top` フル実装版）
+
 <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/692b4728-9abc-48bb-8af9-fe016cc53fed" />
 
-
-上記のFPGA/ASIC向けデジタルIPコア（第1層アンプリチューヘドロン＋1ns防衛核の2次元電子回路版）に加え、半導体メーカー・デバイスメーカー・インフラ事業者・政府系機関様向けに、**第2層の常温強誘電体メモリ（4バンク並列FeRAM）および3段階VCSEL光学スキャン・256-bit QuPUF物理複製困難鍵を完全統合した最終完成チップ『フィジカル量子AI統合LSI（Physical Quantum-AI Unified LSI）』**の試作・量産事業協業を受け付けております。
+上記のFPGA/ASIC向けデジタルIPコア（第1層アンプリチューヘドロン＋1ns防衛核の2次元電子回路版）に加え、半導体メーカー・デバイスメーカー・インフラ事業者・政府系機関様向けに、\*\*第2層の常温強誘電体メモリ（4バンク並列FeRAM）および3段階VCSEL光学スキャン・256-bit QuPUF物理複製困難鍵を完全統合した最終完成チップ『フィジカル量子AI統合LSI（Physical Quantum-AI Unified LSI）』\*\*の試作・量産事業協業を受け付けております。
 
 ### 1. フィジカル量子AI統合LSIのアーキテクチャ構成（3階層フル統合）
+
 本統合LSIは、単なるデジタル近似ではなく、マルチフェロイック膜の物理揺らぎ（$\varepsilon_j$）と光学干渉を直接演算・不揮発記憶する**真の量子物理推論・予測＆耐量子セキュリティプロセッサ**です。
 
 * **第1層：16元数（Sedenion）＆アンプリチューヘドロン演算・1ns防衛核**
   * 1クロック（1ナノ秒）未満の物理層クロック遮断防衛と、外部メモリ往復ゼロの幾何学的散乱振幅演算を実行。
 * **第2層：4バンク並列 常温FeRAM ＆ 3段階VCSEL光学スキャン・256-bit QuPUF**
-  * 262,144サイクルの4バンク同時並列書き込み（従来比4倍速）と、3段階VCSEL光学スキャンによるマルチフェロイック膜揺らぎ抽出により、**チップ固有の256-bit QuPUF物理鍵**と**ポスト量子トランザクション署名ハッシュ（`pqc_tx_signature`）**を自律生成。
+  * 262,144サイクルの4バンク同時並列書き込み（従来比4倍速）と、3段階VCSEL光学スキャンによるマルチフェロイック膜揺らぎ抽出により、**チップ固有の256-bit QuPUF物理鍵**と\*\*ポスト量子トランザクション署名ハッシュ（`pqc_tx_signature`）\*\*を自律生成。
   * 待機電力 **0.00W** で量子分極状態を不揮発保持し、高度な時系列推論・予測および絶対情報安全認証を実現。
 * **統合システムバス（Unified System Fabric）**
   * 第1層のデトークン結果と外部トランザクションノンスを直結し、推論から署名確定までをワンチップで完結。
 
-### 2. 事業協業・開発投資スキーム（厳格NDA前提・パートナーシップモデル）
+### 2. 事業協業・開発投資スキーム（厳格NDA＋課金契約前提・パートナーシップモデル）
 
-本プログラムは特殊プロセス（FeRAM / VCSEL光学層とCMOSロジックの混載ファブ）を伴う本格的LSI製造プロジェクトとなるため、**厳格な秘密保持契約（NDA）および共同開発契約**を前提とした事業協業モデルにて推進いたします。
+本プログラムは特殊プロセス（FeRAM / VCSEL光学層とCMOSロジックの混載ファブ）を伴う本格的LSI製造プロジェクトとなるため、**厳格な秘密保持契約（NDA）および共同開発・課金契約**を前提とした事業協業モデルにて推進いたします。
 
 | 協業フェーズ | 初期投資・事業規模目安 | 量産時のターゲット単価 | 主な実施内容・協業スキーム |
 | :--- | :--- | :--- | :--- |
 | **Phase 1：試作・プロセス統合実証**<br>（MPW / エンジニアリングサンプル試作） | **最低 5,000万円 〜**<br>（試作開発費・マスク・ファブ委託費等） | 試作サンプル評価 | ・厳格NDA締結後、フル統合論理・物理設計仕様を開示。<br>・協業ファウンドリ／製造パートナーとの連携による試作ウェハ・ESチップ製造および実機量子物理推論・QuPUF実証。 |
-| **Phase 2：本格商用量産ライン構築**<br>（専用マスク・量産ファブ立ち上げ） | **数億円規模 〜**<br>（量産初期設備・専用マスク投資） | **チップ単価：数千円台 / 個**<br>（産業・車載・DC・モバイル量産） | ・量産製造契約および特許実施許諾契約の締結。<br>・データセンター向け超低電力AIアクセラレータ、次世代スマートフォン向け物理層eSIM/WALLETチップ、車載・社会インフラ向けセキュリティLSIとしての大規模量産供給。 |
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/90142ab5-8504-42a9-af38-2e06642bdbe3" />
-
+| **Phase 2：本格商用量産ライン構築**<br>（専用マスク・量産ファブ立ち上げ） | **数億円規模 〜**<br>（量産初期設備・専用マスク投資） | **チップ単価：数千円台 / 個**<br>（産業・車載・DC・モバイル量産） | ・**NDA＋量産課金・製造契約**および特許実施許諾契約の締結。<br>・データセンター向け超低電力AIアクセラレータ、次世代スマートフォン向け物理層eSIM/WALLETチップ、車載・社会インフラ向けセキュリティLSIとしての大規模量産供給。 |
+| <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/90142ab5-8504-42a9-af38-2e06642bdbe3" /> |  |  |  |
 
 * **協業対象パートナー様**：国内・海外の半導体デバイスメーカー（IDM）、ファウンドリ、大手電機・通信インフラ企業、データセンター事業者、および次世代AIハードウェアへの戦略的投資を行う事業会社様。
 * **お問い合わせ**：秘密保持契約（NDA）の締結および初期協業のご相談は、貴社名・ご部署・事業計画概要を明記のうえ `kujiraairplane@gmail.com` までご連絡ください（※当社基準にて適切と判断した企業・機関様のみ個別にご返信申し上げます）。
 
 ### 🏭 製造プロセスの圧倒的優位性：高価なASML製EUV露光装置は一切不要！既存の1.3μm FeRAMプロセスで十分実現可能
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/6c6eb001-8635-4646-9998-9177f057a792" />
-https://note.com/kujiraairplane/n/n5586e8afc6be?magazine_key=m0aaa0bfd671f
+
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/6c6eb001-8635-4646-9998-9177f057a792" /> https://note.com/kujiraairplane/n/n5586e8afc6be?magazine_key=m0aaa0bfd671f
 
 本『フィジカル量子AI統合LSI（QPU-ARK）』の最大の特徴は、従来のフォン・ノイマン型AIチップのような「微細化競争（3nm / 2nm）」に一切依存しない点にあります。
 
@@ -572,17 +589,17 @@ https://note.com/kujiraairplane/n/n5586e8afc6be?magazine_key=m0aaa0bfd671f
 
 ## 🌌 【ハイパースケーラー・AIインフラ事業者様へ】「数学演算AI」から、驚愕の『物理演算AI』事業へのパラダイムシフト
 
-これまでのAI産業は、GPU/TPUとHBMメモリを大量並列化し、行列の積和演算と確率統計を力技で回し続ける **「数学演算AI（Mathematical AI）」**の延長線上にありました。しかし現在、その手法は**データセンターの電力枯渇・爆熱・メモリ帯域ボトルネック**という物理的限界に直面しています。
+これまでのAI産業は、GPU/TPUとHBMメモリを大量並列化し、行列の積和演算と確率統計を力技で回し続ける **「数学演算AI（Mathematical AI）」の延長線上にありました。しかし現在、その手法は**データセンターの電力枯渇・爆熱・メモリ帯域ボトルネックという物理的限界に直面しています。
 
-**『QPU-ARK サブプロセッサ』**の採用は、貴社のAIインフラを従来の「数学演算AI」から、**時空幾何学（アンプリチューヘドロン正Simplex・16元数位相空間）と物理層干渉によって解を一瞬で確定させる本格的な『物理演算AI（Physical AI）』**へと進化させます。
+\*\*『QPU-ARK サブプロセッサ』\*\*の採用は、貴社のAIインフラを従来の「数学演算AI」から、\*\*時空幾何学（アンプリチューヘドロン正Simplex・16元数位相空間）と物理層干渉によって解を一瞬で確定させる本格的な『物理演算AI（Physical AI）』\*\*へと進化させます。
 
 * **「逐次計算」から「幾何学的確定」へ**：膨大な行列演算を何千ステップも回すのではなく、高次元幾何学の体積・散乱振幅とマルチフェロイック物理揺らぎ（$\varepsilon_j$）から、未来予測・推論結果を一撃で導出。
 * **電力・排熱コストの劇的破壊（98%削減 ＆ 待機電力0.00W）**：HBMメモリとのデータ往復を廃止し、既存の1.3μm FeRAMプロセスやASIC化（1GHz駆動）によって、データセンターの電力制約を根本から解放。
 * **AI推論と1ナノ秒物理層防衛の完全融合**：推論コアそのものが1クロック未満の物理クロック遮断核（`fused_clk`）とURLバインドゼロトラスト認証を内蔵しているため、次世代AI事業の最大のボトルネックである「セキュリティ・暗号崩壊リスク」も同時にゼロ化。
 
-既存のGPU/CPUサーバーへサブプロセッサ（PCIe / AXI4 / 専用ASIC）として統合するだけで、貴社は競合他社が追随できない**驚愕的な性能パフォーマンスと圧倒的コスト効率を備えた『物理演算AI事業』**へと即座に展開可能です。
+既存のGPU/CPUサーバーへサブプロセッサ（PCIe / AXI4 / 専用ASIC）として統合するだけで、貴社は競合他社が追随できない\*\*驚愕的な性能パフォーマンスと圧倒的コスト効率を備えた『物理演算AI事業』\*\*へと即座に展開可能です。
 
-## 🌌 [For Hyperscalers & AI Infrastructure Leaders] Beyond "Mathematical AI" — Unleashing the Paradigm Shift to True "Physical AI"
+## 🌌 \[For Hyperscalers & AI Infrastructure Leaders\] Beyond "Mathematical AI" — Unleashing the Paradigm Shift to True "Physical AI"
 
 To date, the global AI industry has relied on brute-force scaling of GPUs, TPUs, and HBM memory—executing endless matrix multiplications and statistical approximations under the paradigm of **Mathematical AI**. Today, that approach has hit a hard physical wall: **data center power exhaustion, extreme thermal dissipation, and memory-bandwidth bottlenecks**.
 
@@ -596,82 +613,56 @@ Simply integrating QPU-ARK as a sub-processor (via PCIe, AXI4, or custom ASIC) e
 
 ### 🌍 21世紀の標準基盤『C@I_Press（QPU-ARK）』が拓く全デバイス・社会インフラ搭載ビジョン
 
-高価なEUV装置を必要としない既存の1.3μm FeRAMプロセスおよび普及型FPGA（Artix-7等）での低コスト量産が可能であることから、本チップは21世紀のあらゆる情報機器・社会インフラの**「標準セキュリティ＆自律AI基盤（基本C@I_Pressチップ）」**として搭載可能です。
-* C@I_Press : Cyber AI Predictive Response & Emotion Synthesis Synapse @ Quantum Processing Unison
-* (サイバーAI予測応答・感情合成シナプス @ 量子処理ユニゾン)
+高価なEUV装置を必要としない既存の1.3μm FeRAMプロセスおよび普及型FPGA（Artix-7等）での低コスト量産が可能であることから、本チップは21世紀のあらゆる情報機器・社会インフラの\*\*「標準セキュリティ＆自律AI基盤（基本C@I_Pressチップ）」\*\*として搭載可能です。
+
+* `C@I_Press`: Cyber AI Predictive Response & Emotion Synthesis Synapse @ Quantum Processing Unison
+* （サイバーAI予測応答・感情合成シナプス @ 量子処理ユニゾン）
 
 <img width="1408" height="768" alt="Gemini_Generated_Image_bil24cbil24cbil2" src="https://github.com/user-attachments/assets/f5eb4f44-ad36-4175-ae9d-eaa3d90d70af" />
 
 | 搭載領域・デバイス | QPU-ARK（C@I_Pressチップ）搭載による革新 |
 | :--- | :--- |
-| **スマートフォン・モバイル端末** | ソフトウェア書き換え型eSIMに代わる**「物理層eSIM ＆ パスワードレス個人WALLET」**として機能。通信認証と電子決済を1ナノ秒で物理保護。 |
+| **スマートフォン・モバイル端末** | ソフトウェア書き換え型eSIMに代わる\*\*「物理層eSIM ＆ パスワードレス個人WALLET」\*\*として機能。通信認証と電子決済を1ナノ秒で物理保護。 |
 | **PC・サーバー・データセンター** | PCIeバスカードおよびマザーボード直結チップとして、OS起動前の**ブートアップ攻撃型ランサムウェアを1クロックで物理遮断**し、消費電力を98%削減。 |
 | **SSD・データストレージ** | コントローラICへ統合することで、データ書き込み瞬間にハードウェア物理鍵（QuPUF）による自律暗号化とランサムウェアによる一括暗号化破壊を物理阻止。 |
 | **自動車・モビリティ（ECU / 自動運転）** | 外部からの遠隔ハッキングや不正制御コマンドを1ナノ秒で物理遮断し、待機電力ゼロで車載センサーの自律推論を実行。 |
 | **スマート家電・住宅設備** | 家庭内マスターコードとURLバインド認証により、外部ネットワークからの家電乗っ取り・盗聴を完全に防止。 |
-| **マイナンバーカード・クレジットカード・交通系乗車券（ICカード）** | 既存の1.3μm FeRAMカードチップ製造ラインをそのまま活用し、ID・パスワード入力や暗証番号不要の**「4W物理証明（誰が・どこで・いつ・どのように）」**を備えた次世代ICカードを実現。 |
+| **マイナンバーカード・クレジットカード・交通系乗車券（ICカード）** | 既存の1.3μm FeRAMカードチップ製造ラインをそのまま活用し、ID・パスワード入力や暗証番号不要の\*\*「4W物理証明（誰が・どこで・いつ・どのように）」\*\*を備えた次世代ICカードを実現。 |
 
-### 🌐 『C＠I_Press 自己推論予測経営セキュア・エコシステム』による社会・自治体・企業の圧倒的効率経営
+### 🌐 『C@I_Press 自己推論予測経営セキュア・エコシステム』による社会・自治体・企業の圧倒的効率経営
 
 完全固有の物理セキュア（256-bit QuPUF ＋ URLバインド ＋ 1ns防衛核）を搭載した基本 `C@I_Press` チップが、スマートフォン・PC・家電・SSD・自動車・交通系乗車券・クレジットカード・マイナンバーカードへ標準搭載されることで、**これらの『C@I_Press』チップ同士が中央の脆弱なクラウドサーバーを介さずにハードウェア物理層で直接自律連携**します。
 
-* **国家・自治体・社会インフラの自律最適化**：
-  マイナンバーカード・交通系乗車券・公共インフラ端末のチップ同士が「4W物理証明（いつ・どこで・誰が・どのように）」でリアルタイム共鳴し、煩雑な申請手続き・事務コスト・不正アクセス対策コストを劇的に削減します。
-* **企業事業の「自己推論予測経営」の実現**：
-  社内のPC・SSD・物流車両・製造機器に搭載された `C@I_Press` チップ群が、外部メモリ往復や爆熱データセンターに頼ることなく需要予測・サプライチェーン最適化・資金循環（Xcise）を自律推論し、**セキュリティ担保と圧倒的な高効率経営**を同時に実現します。
-* **家庭・個人のシームレスな社会生活**：
-  個人のスマホ・カード・スマート家電が完全固有の物理鍵で結ばれ、ID・パスワード入力や情報漏洩の恐怖から完全に解放された安心・安全な日常を提供します。
-<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/7bf6fda6-1a62-443d-b25c-96d94f1861ed" />
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/a8de15a4-a395-4c00-ab7d-e93c00c206eb" />
-
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/a97b3098-0f4d-4b01-9902-78b666c8c79d" />
-
+* **国家・自治体・社会インフラの自律最適化**： マイナンバーカード・交通系乗車券・公共インフラ端末のチップ同士が「4W物理証明（いつ・どこで・誰が・どのように）」でリアルタイム共鳴し、煩雑な申請手続き・事務コスト・不正アクセス対策コストを劇的に削減します。
+* **企業事業の「自己推論予測経営」の実現**： 社内のPC・SSD・物流車両・製造機器に搭載された `C@I_Press` チップ群が、外部メモリ往復や爆熱データセンターに頼ることなく需要予測・サプライチェーン最適化・資金循環（Xcise）を自律推論し、**セキュリティ担保と圧倒的な高効率経営**を同時に実現します。
+* **家庭・個人のシームレスな社会生活**： 個人のスマホ・カード・スマート家電が完全固有の物理鍵で結ばれ、ID・パスワード入力や情報漏洩の恐怖から完全に解放された安心・安全な日常を提供します。 <img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/7bf6fda6-1a62-443d-b25c-96d94f1861ed" /> <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/a8de15a4-a395-4c00-ab7d-e93c00c206eb" /> <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/a97b3098-0f4d-4b01-9902-78b666c8c79d" />
 
 ### ⚡ Artix-7（100MHz限界）から「1GHz ASIC化」で解放される圧倒的パフォーマンス
 
-* **【Step 1：実機検証】AMD Artix-7（`xc7a35tcpg236-1` / 100MHz上限）**：
-  普及型FPGAであるArtix-7は動作周波数 **100MHz** が実用限界ですが、それでも従来のTOCTOU対策回路を凌駕する常時物理遮断（LUT遅延＜1ns）と内蔵ピンポンBRAMによるバス負荷ゼロ演算を低コストで実証できます。
-* **【Step 2：本格量産】ASICハードマクロ（`.gds` / `.lef`）＆ 1.3μm FeRAM統合LSI（1.0 GHz フルスピード駆動）**：
-  FPGA特有の100MHzの周波数限界とデバイス単価の壁を取り払い、**ASIC化によってクロック周波数を10倍の「1GHz（1クロック＝1ナノ秒）」へ引き上げる**ことで、16元数幾何学演算のスループットは桁違いの次元へ到達します。
-  100MHzのArtix-7で実力を体感された企業様には、**1GHz ASIC化およびフィジカル量子AI統合LSI（量産単価数千円台）**への移行を全面サポートいたします。
-
+* **【Step 1：実機検証】AMD Artix-7（`xc7a35tcpg236-1` / 100MHz上限）**： 普及型FPGAであるArtix-7は動作周波数 **100MHz** が実用限界ですが、それでも従来のTOCTOU対策回路を凌駕する常時物理遮断（LUT遅延＜1ns）と内蔵ピンポンBRAMによるバス負荷ゼロ演算を低コストで実証できます。
+* **【Step 2：本格量産】ASICハードマクロ（`.gds` / `.lef`）＆ 1.3μm FeRAM統合LSI（1.0 GHz フルスピード駆動）**： FPGA特有の100MHzの周波数限界とデバイス単価の壁を取り払い、**ASIC化によってクロック周波数を10倍の「1GHz（1クロック＝1ナノ秒）」へ引き上げる**ことで、16元数幾何学演算のスループットは桁違いの次元へ到達します。 100MHzのArtix-7で実力を体感された企業様には、\*\*1GHz ASIC化およびフィジカル量子AI統合LSI（量産単価数千円台）\*\*への移行を全面サポートいたします。
 
 ### 「従来型ノイマン・パッチ回路（TOCTOUセキュアブート）」と「QPU-ARK（非ノイマン物理層コプロセッサ）」の圧倒的な構造差・性能差を実測比較
 
-従来型TOCTOU対策ブートガード サンプルRTL（ref_toctou_sha256_boot_guard.v）との、
-実機・EDAベンチマーク比較ガイド（BENCHMARK_VS_TOCTOU.md）で性能を比較して、現実の有効性をご確認頂けます。
+従来型TOCTOU対策ブートガード サンプルRTL（`ref_toctou_sha256_boot_guard.v`）との、実機・EDAベンチマーク比較ガイド（`BENCHMARK_VS_TOCTOU.md`）で性能を比較して、現実の有効性をご確認頂けます。
 
-• 構造と限界の比較サマリー:
+* **構造と限界の比較サマリー**:
 
-	• 設計パラダイム: 従来型はフォン・ノイマン型CPUの起動補助（命令フェッチ前提）に対し、QPU-ARKは非ノイマン・物理層直結（OS不要・CPUをI/Oに従属）を特徴とします。
-	• 防御有効期間: 従来型は起動時（S_FETCH〜S_VERIFY）の1回のみですが、QPU-ARKは稼働中の全クロック（1ナノ秒ごと）で常時物理監視を行います。
-	• 攻撃遮断レイテンシ: 従来型は起動後の外部通信・DMAからの攻撃に無防備ですが、QPU-ARKは異常ハザード検知から1クロック未満でマスタークロックを物理遮断します。
-	• 起動・検証オーバーヘッド: 従来型は全コード転送と64ラウンドハッシュ計算で1,088クロック以上の遅延が発生する一方、QPU-ARKは0クロック遅延で動作します。
-	• AI推論・幾何学演算: 従来型はAI演算機能を持たないのに対し、QPU-ARKは16元数（Sedenion）＆アンプリチューヘドロン演算を同時実行します。
-	• ホストバス占有率: 従来型はCPUがBRAMから命令を逐次フェッチし続けるため常時バスを占有しますが、QPU-ARKは1.5Mbit内蔵ピンポンBRAMにより占有率0%を実現します。
- 
-• Vivado での比較検証手順:
+  * **設計パラダイム**: 従来型はフォン・ノイマン型CPUの起動補助（命令フェッチ前提）に対し、QPU-ARKは非ノイマン・物理層直結（OS不要・CPUをI/Oに従属）を特徴とします。
+  * **防御有効期間**: 従来型は起動時（`S_FETCH`〜`S_VERIFY`）の1回のみですが、QPU-ARKは稼働中の全クロック（1ナノ秒ごと）で常時物理監視を行います。
+  * **攻撃遮断レイテンシ**: 従来型は起動後の外部通信・DMAからの攻撃に無防備ですが、QPU-ARKは異常ハザード検知から1クロック未満でマスタークロックを物理遮断します。
+  * **起動・検証オーバーヘッド**: 従来型は全コード転送と64ラウンドハッシュ計算で1,088クロック以上の遅延が発生する一方、QPU-ARKは0クロック遅延で動作します。
+  * **AI推論・幾何学演算**: 従来型はAI演算機能を持たないのに対し、QPU-ARKは16元数（Sedenion）＆アンプリチューヘドロン演算を同時実行します。
+  * **ホストバス占有率**: 従来型はCPUがBRAMから命令を逐次フェッチし続けるため常時バスを占有しますが、QPU-ARKは1.5Mbit内蔵ピンポンBRAMにより占有率0%を実現します。
 
-	• 従来型回路における start_boot から cpu_reset_release までの1,088クロック以上の待機時間や、起動後のランタイム攻撃に対する無力さを確認する手順が含まれます。
-	• QPU-ARKにおける異常パルス入力時の1ナノ秒未満での fused_clk 物理遮断や、内蔵BRAMピンポンバッファからのバス占有ゼロでのバースト読み出しを確認する手順が含まれます。
- 
-（詳細なMarkdown手順書の全文は、リポジトリ内の BENCHMARK_VS_TOCTOU.md をご参照ください）
+* **Vivado での比較検証手順**:
 
+  * 従来型回路における `start_boot` から `cpu_reset_release` までの1,088クロック以上の待機時間や、起動後のランタイム攻撃に対する無力さを確認する手順が含まれます。
+  * QPU-ARKにおける異常パルス入力時の1ナノ秒未満での `fused_clk` 物理遮断や、内蔵BRAMピンポンバッファからのバス占有ゼロでのバースト読み出しを確認する手順が含まれます。
 
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/ba17379b-dac0-4397-ab57-44c2ac9aa7c0" />
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/cd2e65e0-7418-4bba-9c85-6932a950a57b" />
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/b2405886-022e-4dbe-bdb6-97d28535fa51" />
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/64feaa52-ff8a-4e65-83ff-f95e1b7954cc" />
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/9b1b82ae-69d7-40ea-8619-c3aa188c7c10" />
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/10b6b61b-d920-4cd5-abc0-333005c7fd86" />
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/f7b8e3e9-8036-4c1d-8ada-b3ed82902b87" />
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/d591beb9-9555-46d7-8592-07e9491f4dcd" />
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/252906c8-3c0a-45b1-bd2d-b214bc25d3e6" />
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/e614a6c4-4036-4134-a4e6-3c2255490e67" />
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/855acd71-fc85-49bf-a563-93c483dde86e" />
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/1e3a1ac7-870e-4cc9-9796-14e151f765a1" />
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/6e8dae3a-daaf-4e99-aa0f-7898d6285307" />
+（詳細なMarkdown手順書の全文は、リポジトリ内の `BENCHMARK_VS_TOCTOU.md` をご参照ください）
 
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/ba17379b-dac0-4397-ab57-44c2ac9aa7c0" /> <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/cd2e65e0-7418-4bba-9c85-6932a950a57b" /> <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/b2405886-022e-4dbe-bdb6-97d28535fa51" /> <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/64feaa52-ff8a-4e65-83ff-f95e1b7954cc" /> <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/9b1b82ae-69d7-40ea-8619-c3aa188c7c10" /> <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/10b6b61b-d920-4cd5-abc0-333005c7fd86" /> <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/f7b8e3e9-8036-4c1d-8ada-b3ed82902b87" /> <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/d591beb9-9555-46d7-8592-07e9491f4dcd" /> <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/252906c8-3c0a-45b1-bd2d-b214bc25d3e6" /> <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/e614a6c4-4036-4134-a4e6-3c2255490e67" /> <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/855acd71-fc85-49bf-a563-93c483dde86e" /> <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/1e3a1ac7-870e-4cc9-9796-14e151f765a1" /> <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/6e8dae3a-daaf-4e99-aa0f-7898d6285307" />
 
 # CRYSTAL-ARKの実装と応用
 
@@ -720,7 +711,7 @@ Simply integrating QPU-ARK as a sub-processor (via PCIe, AXI4, or custom ASIC) e
 
 1ナノ秒未満（数百ピコ秒単位）の超低ジッター同期信号をチップ全体へ分配するため、RC遅延や熱による信号鈍りを生じる銅配線ではなく、シリコンフォトニクスによる等長・等ジッターの **3D光学Hツリー配線** を採用しています。中央のVCSEL光源から幾何学的に等距離で分岐するH型光導波路と末端のマイクロミラー（回折格子）・光TSVを介して、真上のVENUSレジスタおよびFlower層フォトダイオードへフェムト秒単位のスキューで一斉照射を行います。
 
-```
+```text
 光入力（VCSELパルス）
          │
   ┌──────┴──────┐      （第1分岐）
@@ -740,7 +731,7 @@ Simply integrating QPU-ARK as a sub-processor (via PCIe, AXI4, or custom ASIC) e
 
 結晶格子定数の異なるシリコン（Si）とチタン酸ジルコン酸鉛（PZT）を界面割れなく接合するため、数ナノメートルの極薄バッファ層（酸化チタン $\text{TiO}_2$ またはルテニウム酸ストロンチウム $\text{SrRuO}_3$）を原子の架け橋として挿入します。Flower層各演算マスの微細銅（Cu）電極パッドと周囲の絶縁膜（$\text{SiO}_2$）をPZTウェハ底面と精密位置合わせして常温〜低温プレスし、共有結合による一体化と同時に、意図的な界面歪みによって高感度読み出しアンプ直上の狙った位置へ酸素空孔（カラーセンター量子ビット）を100%の確率で生成します。
 
-```
+```text
 ┌─────────────────────────────────────────────────────────────────────────┐
 │ Qubit-FeRAM Layer（強誘電体PZT結晶 / 酸素空孔 [O] を含む）              │
 ├─────────────────────────────────────────────────────────────────────────┤
@@ -797,16 +788,12 @@ Simply integrating QPU-ARK as a sub-processor (via PCIe, AXI4, or custom ASIC) e
 * **消費電力1/1000化とビル1棟のノートPCサイズ凝縮:** GPUとHBM間のデータ転送（I/O電力）を物理的にゼロ化することで消費電力を数ワット〜数十ワット級へ削減。単一パスの1ショット推論により、光ファイバーで連結されたサーバーラック群を手のひらサイズの基板へ凝縮し、ファンレス静音動作と完全オンプレミス機密保持のまま100〜1,000人の同時アクセスにタイムラグゼロで応答します。
 * **超軽量スマートグラスと「地球防衛センサーグリッド」:** 重い推論をP2Pブロックチェーン結合された世界中のCrystal-Arkノードへ分散オフロードすることで、通常の眼鏡と同等の軽量スマートグラスからミリ秒以下のAR・AI対話が可能になります。同時に、各ノード最上層のDivine層が改ざん不可能な **Crystal-Ark Grid** を形成し、宇宙放射線の $1\text{m}$ 精度リアルタイムマッピングや、地殻歪みに伴う微弱重力波・縦波の逆問題1ショット解析による地震波（P波・S波）の事前予測を、中央集権的な独占を排した形で実現します。
 
-
 # QPU-ARK 次世代セキュアWALLET アーキテクチャ技術提案書
-
 
 **― 公的個人認証（マイナンバーカード）とハードウェア不可分防衛核による、TOCTOUランサムウェア根絶および行政・決済インフラの完全自律化 ―**
 
-**文書番号**: WP-QPU-ARK-2026-1205
-
-**対象ハードウェアIP**: QPU-ARK Dual-Layer Core (`qpu_unified_system_top`)
-
+**文書番号**: WP-QPU-ARK-2026-1205\
+**対象ハードウェアIP**: QPU-ARK Dual-Layer Core (`qpu_unified_system_top`)\
 **検証済み実装環境**: AMD Vivado v2026.1 / Artix-7 (`xc7a35tcpg236-1`)
 
 ---
@@ -818,7 +805,7 @@ Simply integrating QPU-ARK as a sub-processor (via PCIe, AXI4, or custom ASIC) e
 1. **静的認証情報とソフトウェア層の脆弱性**: 従来のクレジットカード番号（PAN/CVV）によるスキミング被害や、PC・スマートフォン上のマルウェアが認証（Check）と実行（Use）のわずかな時間差を突いてデータをすり替える**TOCTOU（Time-of-Check to Time-of-Use）競合状態型ランサムウェア攻撃**が深刻化しています。
 2. **行政・会計業務の分断と手作業コスト**: 決済・帳簿管理・確定申告（e-Tax）・公金納付（Pay-easy）がそれぞれ独立したシステムと手作業の入力・確認に依存しており、業務負担とヒューマンエラーの温床となっています。
 
-本ホワイトペーパーでは、マイナンバーカードの公的個人認証（JPKI）基盤と、独自開発のハードウェアIPコア「QPU-ARK」**を直結させた**次世代セキュアWALLETアーキテクチャを提案します。チップ物理層でのクロック遮断防衛と256-bit耐量子暗号（PQC）署名エンジンにより、ソフトウェアの介入余地をゼロにし、スキミングとTOCTOU攻撃を物理的・数学的に根絶します。
+本ホワイトペーパーでは、マイナンバーカードの公的個人認証（JPKI）基盤と、独自開発のハードウェアIPコア「QPU-ARK」を直結させた**次世代セキュアWALLETアーキテクチャ**を提案します。チップ物理層でのクロック遮断防衛と256-bit耐量子暗号（PQC）署名エンジンにより、ソフトウェアの介入余地をゼロにし、スキミングとTOCTOU攻撃を物理的・数学的に根絶します。
 
 ---
 
@@ -826,7 +813,7 @@ Simply integrating QPU-ARK as a sub-processor (via PCIe, AXI4, or custom ASIC) e
 
 本アーキテクチャは、汎用OSやアプリケーション層を「信頼できない領域（Untrusted Host）」として分離し、QPU-ARKチップ内部を「ハードウェア信頼の起点（Hardware Root of Trust）」として構成します。
 
-```
+```text
 [外部インフラ / 行政・金融API]
   ├── e-Tax / マイナポータル API (XML/JSON 電子申請・還付)
   ├── 会計・ERP API (仕訳データ自動連携・電子帳簿保存)
@@ -851,12 +838,9 @@ Simply integrating QPU-ARK as a sub-processor (via PCIe, AXI4, or custom ASIC) e
 
 ### コア技術の3つの柱
 
-1. **不可分防衛核（グリッチフリー・クロックゲーティング）**:
-   1層目（`u_layer1`）に実装されたラッチ式クロック制御回路（`fused_clk`）が、不正なハザードパルスや物理タンパ検知（`agora_hazard_pulse`）を検知した瞬間、**1クロックサイクル以内に全論理回路を凍結**します。
-2. **アトミック二層連動とデトークン・ハンドシェイク**:
-   1層目の幾何学的状態演算の完了と同時に、ハードウェア直結のハンドシェイク信号（`ca_detok_req` / `ca_detok_valid`）が2層目（`u_layer2`）を起動します。OSやドライバが処理の途中で割り込む隙間を完全に排除します。
-3. **256-bit ARX非線形撹拌による厳格な雪崩効果（Strict Avalanche Criterion）**:
-   2層目のARX（Add-Rotate-XOR）演算エンジンにより、入力ペイロードやノンスが**わずか1bitでも改ざんされた場合、出力される256-bit PQC署名（`pqc_tx_signature`）の約50%（110〜146ビット）が反転**し、改ざんデータを即座に無効化します。
+1. **不可分防衛核（グリッチフリー・クロックゲーティング）**: 1層目（`u_layer1`）に実装されたラッチ式クロック制御回路（`fused_clk`）が、不正なハザードパルスや物理タンパ検知（`agora_hazard_pulse`）を検知した瞬間、**1クロックサイクル以内に全論理回路を凍結**します。
+2. **アトミック二層連動とデトークン・ハンドシェイク**: 1層目の幾何学的状態演算の完了と同時に、ハードウェア直結のハンドシェイク信号（`ca_detok_req` / `ca_detok_valid`）が2層目（`u_layer2`）を起動します。OSやドライバが処理の途中で割り込む隙間を完全に排除します。
+3. **256-bit ARX非線形撹拌による厳格な雪崩効果（Strict Avalanche Criterion）**: 2層目のARX（Add-Rotate-XOR）演算エンジンにより、入力ペイロードやノンスが**わずか1bitでも改ざんされた場合、出力される256-bit PQC署名（`pqc_tx_signature`）の約50%（110〜146ビット）が反転**し、改ざんデータを即座に無効化します。
 
 ---
 
@@ -867,15 +851,15 @@ QPU-ARK統合トップモジュール（`qpu_unified_system_top`）とホスト�
 | 信号グループ | 信号名 | ビット幅 | 方向 | 役割・機能仕様 |
 | :--- | :--- | :---: | :---: | :--- |
 | **クロック・制御** | `clk` / `host_rd_clk` | 1 | Input | コア演算クロックとホスト読み出しクロック（非同期ドメイン分離） |
-| | `start_shot` | 1 | Input | トランザクション署名・承認プロセスのアトミック開始トリガ |
-| | `agora_hazard_pulse` | 1 | Input | 物理異常・不正バスアクセス検知時の即時クロック凍結信号 |
+|  | `start_shot` | 1 | Input | トランザクション署名・承認プロセスのアトミック開始トリガ |
+|  | `agora_hazard_pulse` | 1 | Input | 物理異常・不正バスアクセス検知時の即時クロック凍結信号 |
 | **トランザクション入力** | `tx_payload_hash` | 64 | Input | 決済額・振込先・申告データ等のSHA3-256ダイジェスト上位64bit |
-| | `external_tx_nonce` | 40 | Input | セッション固有のワンタイムノンス（リプレイ攻撃・TOCTOU防止用） |
-| | `flash_atc_wave_[m..ek]` | 4×4 | Input | マイナンバーカードICチップの応答物理揺らぎから抽出したエントロピー |
+|  | `external_tx_nonce` | 40 | Input | セッション固有のワンタイムノンス（リプレイ攻撃・TOCTOU防止用） |
+|  | `flash_atc_wave_[m..ek]` | 4×4 | Input | マイナンバーカードICチップの応答物理揺らぎから抽出したエントロピー |
 | **署名・鍵出力** | `qupuf_device_key` | 256 | Output | デバイスとカード物理特性にバインドされた固有デバイス鍵 |
-| | `pqc_tx_signature` | 256 | Output | 256-bit ARX非線形撹拌を経た耐量子トランザクション署名 |
+|  | `pqc_tx_signature` | 256 | Output | 256-bit ARX非線形撹拌を経た耐量子トランザクション署名 |
 | **監査ログ読み出し** | `l2_feram_wr_en` / `rd_en` | 4 / 1 | Output | 内蔵FeRAMバンクへの改ざん不能な監査ログ書き込み・読み出し制御 |
-| | `host_rd_data` | 24 | Output | 署名済み証跡データ出力（ピンポンバッファ構成による高速読み出し） |
+|  | `host_rd_data` | 24 | Output | 署名済み証跡データ出力（ピンポンバッファ構成による高速読み出し） |
 
 ---
 
@@ -883,21 +867,20 @@ QPU-ARK統合トップモジュール（`qpu_unified_system_top`）とホスト�
 
 従来のソフトウェアウォレットでは、「ユーザーが画面で確認した内容（Check）」と「実際に署名・送信されるデータ（Use）」のわずかな時間差をマルウェアに突かれるリスクがありました。QPU-ARKでは以下のフローによりこれを解決します。
 
-1. **ステップ1：データ確定とカード物理バインディング（Check）**
-   ホストアプリが決済情報や確定申告データのハッシュ値（`tx_payload_hash`）とワンタイムノンス（`external_tx_nonce`）をセットします。ユーザーがマイナンバーカードをタッチすると、JPKI認証と同時にICチップの物理応答特性（`flash_atc_wave`）がハードウェアへ直接取り込まれます。
-2. **ステップ2：ハードウェア内部でのアトミック演算（Check → Use 直結）**
-   `start_shot` トリガにより、1層目のクロックゲートがロックされ、外部からの割り込みが遮断されます。1層目から2層目へ内部バス経由で直接データが引き渡され、256-bit PQC署名（`pqc_tx_signature`）が生成されます。
-3. **ステップ3：FeRAMへの即時記録と外部API連携（Use）**
-   生成された署名とトランザクション要約は、外部へ送信される前に内蔵FeRAM（不揮発性メモリ）のアクティブバンクへ記録されます。その後、ホストアプリが署名付きトークンを読み出し、TLS 1.3経由で外部APIへ送信します。
+1. **ステップ1：データ確定とカード物理バインディング（Check）** ホストアプリが決済情報や確定申告データのハッシュ値（`tx_payload_hash`）とワンタイムノンス（`external_tx_nonce`）をセットします。ユーザーがマイナンバーカードをタッチすると、JPKI認証と同時にICチップの物理応答特性（`flash_atc_wave`）がハードウェアへ直接取り込まれます。
+2. **ステップ2：ハードウェア内部でのアトミック演算（Check → Use 直結）** `start_shot` トリガにより、1層目のクロックゲートがロックされ、外部からの割り込みが遮断されます。1層目から2層目へ内部バス経由で直接データが引き渡され、256-bit PQC署名（`pqc_tx_signature`）が生成されます。
+3. **ステップ3：FeRAMへの即時記録と外部API連携（Use）** 生成された署名とトランザクション要約は、外部へ送信される前に内蔵FeRAM（不揮発性メモリ）のアクティブバンクへ記録されます。その後、ホストアプリが署名付きトークンを読み出し、TLS 1.3経由で外部APIへ送信します。
 
 ---
 
 ## 5. ユースケースと社会的インパクト
 
 ### ① クレジットカードのスキミング・情報漏洩の完全防止
+
 加盟店端末やECサイトに対し、カード番号や有効期限といった「静的な情報」を一切渡しません。取引ごとにQPU-ARKが動的に生成するワンタイムの `pqc_tx_signature` のみを送信するため、万が一通信や加盟店サーバーからデータが流出しても、第三者による不正利用は原理的に不可能です。
 
 ### ② 会計・確定申告・納税（e-Tax / Pay-easy）の完全自動化
+
 日々の売上・経費決済のたびにFeRAMバンクへ自動蓄積された「ハードウェア署名付きの改ざん不能な仕訳証跡」を、期末にそのままe-Tax APIへ連携します。手作業による転記や領収書の照合作業を大幅に削減しつつ、電子帳簿保存法および税務監査における極めて高いデータ真正性を担保します。
 
 ### ③ API連携ペイロード標準フォーマット（JSON例）
@@ -927,8 +910,8 @@ QPU-ARK統合トップモジュール（`qpu_unified_system_top`）とホスト�
 
 ---
 
-実装パス：端末・リーダー間インターポーザLSI（FPGA検証〜ASIC化）とマイコン／セキュアエレメント連携本アーキテクチャは、ICカードやホストマイコン本体の全面再設計を待つことなく、ホスト端末と公的認証媒体インターフェース（または制御バス）の間に介在するハードウェア・インターポーザ／外付けコプロセッサとして実装できる点に実務上の強みを持つ。   すでにRTL設計およびFPGA実機レベルでの検証パスを構築しているため、まずは評価・実証フェーズ（FPGA）でTOCTOU遮断・1クロック凍結・ARX雪崩検証・FeRAMピンポンバンク記録の挙動を確認し、その後、要件に応じて専用LSI（ASIC）へ移行できる。   この形態は、セキュアマイコン（STマイクロエレクトロニクス等のセキュアエレメント／組込みセキュリティ系）や、国内のFLASHマイコン・不揮発メモリ技術を持つベンダー（日立系・富士通系など）のシステムにおける外付けコプロセッサ／防衛インターポーザとしても親和性が高く、次期マイナンバーカードや行政・決済インフラの次世代化における現実的な実装オプションとなる。   
-
+**実装パス：端末・リーダー間インターポーザLSI（FPGA検証〜ASIC化）とマイコン／セキュアエレメント連携**\
+本アーキテクチャは、ICカードやホストマイコン本体の全面再設計を待つことなく、ホスト端末と公的認証媒体インターフェース（または制御バス）の間に介在するハードウェア・インターポーザ／外付けコプロセッサとして実装できる点に実務上の強みを持つ。すでにRTL設計およびFPGA実機レベルでの検証パスを構築しているため、まずは評価・実証フェーズ（FPGA）でTOCTOU遮断・1クロック凍結・ARX雪崩検証・FeRAMピンポンバンク記録の挙動を確認し、その後、要件に応じて専用LSI（ASIC）へ移行できる。この形態は、セキュアマイコン（STマイクロエレクトロニクス等のセキュアエレメント／組込みセキュリティ系）や、国内のFLASHマイコン・不揮発メモリ技術を持つベンダー（日立系・富士通系など）のシステムにおける外付けコプロセッサ／防衛インターポーザとしても親和性が高く、次期マイナンバーカードや行政・決済インフラの次世代化における現実的な実装オプションとなる。
 
 ## 6. ホスト側 APIドライバ・ブリッジ実装サンプル（Python）
 
@@ -1093,47 +1076,42 @@ if __name__ == "__main__":
 * **TOCTOU改ざん耐性検証**: 1層目と2層目の境界タイミングでの1bitノンス改ざんに対し、256-bit署名出力の約50%のビット反転（厳格な雪崩基準の達成）を実証。
 * **タイミング収束性**: クライアント統合環境において Worst Negative Slack (WNS) > 8.0ns を達成し、実機での安定動作を確認済み。
 
-
-
 ### 既存フォンノイマン型システムからのスムーズな移行（Migration Path）
 
 TOCTOU攻撃やOS乗っ取りの根絶を掲げる次世代アーキテクチャであっても、既存のソフトウェア資産やシステム構成を一度に作り直す必要があっては導入のハードルが高くなります。QPU-ARK は、既存システムを活かしながら段階的に移行できるよう設計されています。
 
 * **下層I/Oは並列ARM＋AXIで吸収:** 既存のOS、アプリケーション、周辺I/Oや監査ログ読み出しの調停は、AXIバス上に並列配置されたARMラッパー側が担います。既存ワークロードやインターフェースを大きく変えずに接続可能です。
-* **コア処理・防衛層だけを非フォンノイマン化:** 幾何学状態空間スキャンやARX撹拌による署名生成、FeRAMピンポンバンクへのアトミック記録など、物理的因果律と耐タンパ性が求められる中核処理だけを非同期ドメイン分離されたコア側へ切り出せます[cite: 13, 14, 17, 18, 21]。
-* **段階的な適用が可能:** まずは外付けコプロセッサやインターポーザ、FPGA/RTL評価環境から組み込み、要件に合わせてネイティブ統合へ進めるため、設計・導入サービスを受ける側も移行イメージを具体化しやすくなります[cite: 16, 17, 18]。
-
-
+* **コア処理・防衛層だけを非フォンノイマン化:** 幾何学状態空間スキャンやARX撹拌による署名生成、FeRAMピンポンバンクへのアトミック記録など、物理的因果律と耐タンパ性が求められる中核処理だけを非同期ドメイン分離されたコア側へ切り出せます。
+* **段階的な適用が可能:** まずは外付けコプロセッサやインターポーザ、FPGA/RTL評価環境から組み込み、要件に合わせてネイティブ統合へ進めるため、設計・導入サービスを受ける側も移行イメージを具体化しやすくなります。
 
 ## アーキテクチャ解説：なぜ QPU-ARK / FePU は既存アプリ互換性を犠牲にせず非フォンノイマン移行を実現できるのか
 
 ### 1. 次世代計算基盤における「互換性のジレンマ」
+
 次世代の非フォンノイマン型プロセッサや量子・物理AIアクセラレータが実用化・普及するうえで、最大の障壁となるのは演算理論そのものではなく、**既存のソフトウェア資産（OS、ミドルウェア、アプリケーションエコシステム）との互換性**です。巨大プラットフォーム企業からエッジ端末開発者に至るまで、既存のアプリ資産をすべて破棄して一から書き直す「全面的な断絶（ハードフォーク）」は現実的ではありません。
 
 一方で、従来のCPU/GPU/TPUのように汎用OSやフォンノイマン型メモリ空間の延長線上に新演算器を置くと、メモリアクセス遅延（フォンノイマン・ボトルネック）や、OS乗っ取り・TOCTOU（検証から実行までの時間差）攻撃といった**構造的脆弱性を引き継いでしまう**というジレンマが生じます。
 
 ### 2. 解決策：並列ARMコア＋AXIバスによる「下層I/Oアービトレーション」
-QPU-ARK および FePU（Ferroelectric Processing Unit）は、この二律背反を解消するため、システムを**「既存互換を担う下層I/O・制御プレーン」**と**「非フォンノイマン演算・物理防衛を担う上位コアプレーン」**に明確に分離する二層ハイブリッド構造を採用しています。
 
-* **下層I/Oプレーン（並列ARMラッパー＋AXIインターコネクト）:**
-  汎用OSの実行、ネットワークプロトコル処理、既存アプリケーションからのAPI呼び出しやトランザクション要求の受付は、AXIバス上に並列配置された複数のARMラッパーが担当します。並列AXIバスアービトレーションにより、複数のI/Oチャネルや監査ログ読み出し要求を低遅延かつ並列に調停し、既存エコシステムとの完全な互換性を吸収します。
-* **上位コアプレーン（QPU-ARK / FePU 非フォンノイマン演算領域）:**
-  高次元多元数（4元数・8元数・16元数）演算、アンプリチュヘドロン幾何学状態空間スキャン（第1演算層）、256ビットARX非線形撹拌によるPQC署名生成（第2演算層）、および強誘電体メモリ（FeRAM）ピンポンバンクへのアトミック書き込みは、汎用OSから完全に隔離されたハードウェア領域内で完結します。
+QPU-ARK および FePU（Ferroelectric Processing Unit）は、この二律背反を解消するため、システムを\*\*「既存互換を担う下層I/O・制御プレーン」**と**「非フォンノイマン演算・物理防衛を担う上位コアプレーン」\*\*に明確に分離する二層ハイブリッド構造を採用しています。
+
+* **下層I/Oプレーン（並列ARMラッパー＋AXIインターコネクト）:** 汎用OSの実行、ネットワークプロトコル処理、既存アプリケーションからのAPI呼び出しやトランザクション要求の受付は、AXIバス上に並列配置された複数のARMラッパーが担当します。並列AXIバスアービトレーションにより、複数のI/Oチャネルや監査ログ読み出し要求を低遅延かつ並列に調停し、既存エコシステムとの完全な互換性を吸収します。
+* **上位コアプレーン（QPU-ARK / FePU 非フォンノイマン演算領域）:** 高次元多元数（4元数・8元数・16元数）演算、アンプリチュヘドロン幾何学状態空間スキャン（第1演算層）、256ビットARX非線形撹拌によるPQC署名生成（第2演算層）、および強誘電体メモリ（FeRAM）ピンポンバンクへのアトミック書き込みは、汎用OSから完全に隔離されたハードウェア領域内で完結します。
 
 ### 3. 互換性と物理的隔離（ゼロ・トラスト）を両立する3つの技術機構
+
 下層にARMコアを配置しながらも、上位の非フォンノイマンコアがフォンノイマン型の弱点に引きずられない理由は、両者の境界に組み込まれた以下のハードウェア機構にあります。
 
-1. **非同期クロックドメイン分離（CDC）と物理的バス遮断:**
-   ARMラッパー側のホストバスと、QPU-ARK / FePUコア内部の演算ステートマシンは非同期クロックドメインで分離されています。仮に下層のARM側OSやアプリケーション層がマルウェアやAI攻撃によって乗っ取られても、コア内部の秘密領域への直接アクセスや偽命令の注入は物理回路レベルで遮断されます。
-2. **OS非介在のハードウェア直結ハンドシェイクと1サイクル凍結:**
-   トランザクションの検証（Check）から署名生成・コミット（Use）までの遷移は、ARM側のOSを介さず第1演算層から第2演算層への電気的直結ハンドシェイクによって不可分に実行されます。さらに、異常や外部ハザードが検知された際は、グリッチフリー・クロックゲーティング回路が1クロックサイクル以内に演算クロックを物理的に凍結します。
-3. **FeRAMピンポンバンクによる排他ダブルバッファリング:**
-   演算コアからの128ビット同時並列書き込みと、AXIバス経由でのARM側からの監査ログ読み出しは、強誘電体メモリ（FeRAM）のメモリ面A・Bを排他的に切り替えるピンポンバンク制御によって調停されます。これにより、バス競合や待機遅延（ストール）を発生させることなく、電源断耐性を備えた不揮発性証跡をリアルタイムに共有できます。
+1. **非同期クロックドメイン分離（CDC）と物理的バス遮断:** ARMラッパー側のホストバスと、QPU-ARK / FePUコア内部の演算ステートマシンは非同期クロックドメインで分離されています。仮に下層のARM側OSやアプリケーション層がマルウェアやAI攻撃によって乗っ取られても、コア内部の秘密領域への直接アクセスや偽命令の注入は物理回路レベルで遮断されます。
+2. **OS非介在のハードウェア直結ハンドシェイクと1サイクル凍結:** トランザクションの検証（Check）から署名生成・コミット（Use）までの遷移は、ARM側のOSを介さず第1演算層から第2演算層への電気的直結ハンドシェイクによって不可分に実行されます。さらに、異常や外部ハザードが検知された際は、グリッチフリー・クロックゲーティング回路が1クロックサイクル以内に演算クロックを物理的に凍結します。
+3. **FeRAMピンポンバンクによる排他ダブルバッファリング:** 演算コアからの128ビット同時並列書き込みと、AXIバス経由でのARM側からの監査ログ読み出しは、強誘電体メモリ（FeRAM）のメモリ面A・Bを排他的に切り替えるピンポンバンク制御によって調停されます。これにより、バス競合や待機遅延（ストール）を発生させることなく、電源断耐性を備えた不揮発性証跡をリアルタイムに共有できます。
 
 ### 4. まとめ：現実的なパラダイムシフトの標準解
-QPU-ARK / FePU アーキテクチャは、**「下層I/Oの互換性は並列ARM＋AXIアービトレーションに任せ、本質的な知性・幾何演算・セキュリティは非フォンノイマンコアに純化させる」**という役割分担により、既存インフラからのスムーズな段階的移行と、脱フォンノイマン型への根本的転換を同時に実現します。
 
+QPU-ARK / FePU アーキテクチャは、\*\*「下層I/Oの互換性は並列ARM＋AXIアービトレーションに任せ、本質的な知性・幾何演算・セキュリティは非フォンノイマンコアに純化させる」\*\*という役割分担により、既存インフラからのスムーズな段階的移行と、脱フォンノイマン型への根本的転換を同時に実現します。
 
+```mermaid
 flowchart TB
     subgraph HOST["既存エコシステム・ホスト層 (OS / アプリ / 周辺I/O)"]
         APP["ホストアプリケーション層 (110)<br/>(既存アプリ・電子申告・決済・会計)"]
@@ -1191,11 +1169,11 @@ flowchart TB
     WR_CTRL -->|"128bit並列書込"| BANK_B
     BANK_A <-->|"排他切替"| MUX
     BANK_B <-->|"排他切替"| MUX
+```
 
+## System Architecture: Parallel ARM + AXI (5-Channel & DMA) with Non-Von Neumann FePU / QPU-ARK Core
 
-	## System Architecture: Parallel ARM + AXI (5-Channel & DMA) with Non-Von Neumann FePU / QPU-ARK Core
-
-mermaid
+```mermaid
 flowchart TB
     subgraph HOST["Host & Peripheral Layer (Legacy Compatibility)"]
         APP["Host Application Layer (110)<br/>(Legacy Apps / e-Tax / Payment / Accounting)"]
@@ -1270,75 +1248,73 @@ flowchart TB
     WR_CTRL -->|"128-bit Parallel Write"| BANK_B
     BANK_A <-->|"Exclusive Toggle"| MUX
     BANK_B <-->|"Exclusive Toggle"| MUX
-
-
+```
 
 Copyright (c) 2026 Deagletworks. All Rights Reserved.
 
+---
 
-【日本語版】発明者プロフィール ＆ 技術系譜ストーリー
+# 【日本語版】発明者プロフィール ＆ 技術系譜ストーリー
 
-
-発明者・代表研究者 プロフィール（Executive Biography）
+## 発明者・代表研究者 プロフィール（Executive Biography）
 
 (Nickname Isac-Ashimov)
-• 役職： Deagletworks（鯨天球）代表 ／ QPU-ARK・FePU アーキテクチャ発明者 ／ 一般財団法人 量子幾何学・強誘電体計算基盤財団 設立発起人
-• 専門領域： 非フォンノイマン型計算機アーキテクチャ、常温固体量子デバイス物理、不揮発性強誘電体メモリ（FeRAM）デバイス・回路設計、ハードウェア・ポスト量子セキュリティ（QuPUF / TOCTOU物理防衛）
 
-1. 略歴と技術の源流（40年にわたる半導体物理とメモリ回路の探求）
+* **役職**： Deagletworks（鯨天球）代表 ／ QPU-ARK・FePU アーキテクチャ発明者 ／ 一般財団法人 量子幾何学・強誘電体計算基盤財団 設立発起人
+* **専門領域**： 非フォンノイマン型計算機アーキテクチャ、常温固体量子デバイス物理、不揮発性強誘電体メモリ（FeRAM）デバイス・回路設計、ハードウェア・ポスト量子セキュリティ（QuPUF / TOCTOU物理防衛）
 
-• 大学時代（固体量子物理・光物性の原点）：
-III-V族化合物半導体の結晶欠陥（カラーセンター／色中心）におけるレーザー光照射時の量子応答物理を専攻。結晶格子内の欠陥準位と光キャビティの相互作用に関する基礎物理を修める。
-• 1980年代（株式会社日立製作所：半導体メモリ回路設計・ダブルセンスアンプ発明）：
-半導体事業部にて次世代メモリの回路設計に従事。ビット線寄生容量の極限バランスと微小信号増幅を両立する「ダブルセンスアンプ（Double Sense Amplifier）」を発明・特許化し、高速・高密度メモリ回路の基礎設計技術を確立。
-• 〜2012年（セイコーエプソン株式会社：FeRAMデバイス・プロセス開発）：
-半導体部門の開発部にて、強誘電体メモリ（FeRAM）のデバイス物理・量産プロセス開発の第一線を牽引。抗電圧制御、分極疲労（ファティーグ）抑制、および成熟CMOSプロセスとの混載量産技術に深く精通。
-• 2013年〜現在（独立研究・Deagletworks創設）：
-2012年の企業退職後、完全に独立した個人研究環境へ移行。2013年に学術界で発表された「アンプリチューヘドロン（Amplituhedron）幾何学」および16元数（Sedenion）超多元数代数に着目し、自身が培ってきた「結晶欠陥の光量子物理」「微小信号センスアンプ回路」「強誘電体メモリ（FeRAM）量産技術」を融合させた常温動作・非フォンノイマン型量子幾何学プロセッサ（QPU-ARK / FePU）を独力で発明・設計。2026年10月〜12月にかけ、物理層・論理コア・セキュリティ・医療創薬を網羅する全12件の基盤特許群を出願し、FPGA（Vivado / Artix-7等）上での実機論理合成・動作検証を完了。
+### 1. 略歴と技術の源流（40年にわたる半導体物理とメモリ回路の探求）
 
-2. 技術系譜ストーリー：なぜ『QPU-ARK / FePU』は必然として生まれたのか
+* **大学時代（固体量子物理・光物性の原点）**： III-V族化合物半導体の結晶欠陥（カラーセンター／色中心）におけるレーザー光照射時の量子応答物理を専攻。結晶格子内の欠陥準位と光キャビティの相互作用に関する基礎物理を修める。
+* **1980年代（株式会社日立製作所：半導体メモリ回路設計・ダブルセンスアンプ発明）**： 半導体事業部にて次世代メモリの回路設計に従事。ビット線寄生容量の極限バランスと微小信号増幅を両立する「ダブルセンスアンプ（Double Sense Amplifier）」を発明・特許化し、高速・高密度メモリ回路の基礎設計技術を確立。
+* **〜2012年（セイコーエプソン株式会社：FeRAMデバイス・プロセス開発）**： 半導体部門の開発部にて、強誘電体メモリ（FeRAM）のデバイス物理・量産プロセス開発の第一線を牽引。抗電圧制御、分極疲労（ファティーグ）抑制、および成熟CMOSプロセスとの混載量産技術に深く精通。
+* **2013年〜現在（独立研究・Deagletworks創設）**： 2012年の企業退職後、完全に独立した個人研究環境へ移行。2013年に学術界で発表された「アンプリチューヘドロン（Amplituhedron）幾何学」および16元数（Sedenion）超多元数代数に着目し、自身が培ってきた「結晶欠陥の光量子物理」「微小信号センスアンプ回路」「強誘電体メモリ（FeRAM）量産技術」を融合させた常温動作・非フォンノイマン型量子幾何学プロセッサ（QPU-ARK / FePU）を独力で発明・設計。2026年10月〜12月にかけ、物理層・論理コア・セキュリティ・医療創薬を網羅する全12件の基盤特許群を出願し、FPGA（Vivado / Artix-7等）上での実機論理合成・動作検証を完了。
 
-現在のAIおよび量子コンピューティング産業は、2つの巨大な壁に直面している。1つは「極低温（希釈冷凍機）と短すぎる量子ビット寿命（T₂）の壁」、もう1つは「GPUと外部メモリ（HBM）の往復に伴う爆熱・電力枯渇およびOS層のセキュリティ脆弱性（TOCTOU攻撃）の壁」である。
+### 2. 技術系譜ストーリー：なぜ『QPU-ARK / FePU』は必然として生まれたのか
+
+現在のAIおよび量子コンピューティング産業は、2つの巨大な壁に直面している。1つは「極低温（希釈冷凍機）と短すぎる量子ビット寿命（$T_2$）の壁」、もう1つは「GPUと外部メモリ（HBM）の往復に伴う爆熱・電力枯渇およびOS層のセキュリティ脆弱性（TOCTOU攻撃）の壁」である。\
 『QPU-ARK / FePU』アーキテクチャは、単なる思いつきではなく、半導体と量子物理の4つの技術系譜が一本の線として結晶化した必然の解答である。
+
 1. 「光と結晶欠陥の量子物理（大学時代の研究）」が、強誘電体（HZO）格子中の酸素欠陥スピンとVCSEL光共振器による常温量子干渉を生み、
 2. 「FeRAMのデバイス・量産知見（エプソン時代の開発）」が、高価なEUV装置を不要とし既存の成熟FeRAMライン（1.3μm〜40nm）をそのまま使える現実的な量産プロセスを可能にし、
 3. 「微小信号センスアンプの回路哲学（日立時代のダブルセンスアンプ発明）」が、分極を破壊せずにピコアンペア（pA）オーダーのスピン依存電流を読み出すデュアルモードEDMRセンスアンプへと昇華し、
-4. 「16元数・アンプリチューヘドロン幾何演算（2013年以降の独立研究）」が、計算時間をナノ秒〜マイクロ秒へ超圧縮することで、常温の短いコヒーレンス時間（T₂）の枠内で実用的なAI推論とTOCTOU物理遮断を完結させた。
-【知的財産の独立性に関する声明】
+4. 「16元数・アンプリチューヘドロン幾何演算（2013年以降の独立研究）」が、計算時間をナノ秒〜マイクロ秒へ超圧縮することで、常温の短いコヒーレンス時間（$T_2$）の枠内で実用的なAI推論とTOCTOU物理遮断を完結させた。
+
+**【知的財産の独立性に関する声明】**\
 本技術群および関連特許ポートフォリオは、2012年の企業退職から10年以上の歳月を経た後、2013年以降に提唱された高次元幾何学理論（アンプリチューヘドロン）等を基盤として、発明者個人の独立した研究環境（市販EDAツールおよびFPGA評価ボード）のみを用いて創出された完全新規の知的財産であり、過去の在職企業の職務発明や営業秘密とは一切関係を有しない。
 
-【英語版 / English Version】Inventor Profile & Technological Lineage
+---
 
+# 【英語版 / English Version】Inventor Profile & Technological Lineage
 
-Executive Biography
+## Executive Biography
 
 (Nickname Isac-Ashimov)
-• Title: Founder & Principal Architect, Deagletworks / Inventor of the QPU-ARK & FePU Architectures / Founding Chairman, Quantum-Geometric & Ferroelectric Computing Foundation (in preparation)
-• Expertise: Non-von Neumann Computer Architecture, Room-Temperature Solid-State Quantum Physics, Ferroelectric Random-Access Memory (FeRAM) Device & Circuit Design, Hardware Post-Quantum Security (QuPUF / Anti-TOCTOU Physical Defense)
 
-1. Career Trajectory & Origins of Innovation (40 Years of Semiconductor Physics & Memory Engineering)
+* **Title:** Founder & Principal Architect, Deagletworks / Inventor of the QPU-ARK & FePU Architectures / Founding Chairman, Quantum-Geometric & Ferroelectric Computing Foundation (in preparation)
+* **Expertise:** Non-von Neumann Computer Architecture, Room-Temperature Solid-State Quantum Physics, Ferroelectric Random-Access Memory (FeRAM) Device & Circuit Design, Hardware Post-Quantum Security (QuPUF / Anti-TOCTOU Physical Defense)
 
-• Academic Foundation (Solid-State Quantum Physics & Optoelectronics):
-Conducted university research on laser-induced optical and quantum responses of crystal lattice defects (color centers) in III-V compound semiconductors, establishing deep expertise in light-matter interaction within crystalline defects.
-• 1980s (Hitachi, Ltd. — Semiconductor Memory Circuit Design & Invention of the Double Sense Amplifier):
-Served as a memory circuit designer in Hitachi’s semiconductor division. Invented and patented the Double Sense Amplifier, solving critical bit-line parasitic capacitance and micro-signal amplification challenges that laid foundational principles for high-speed, high-density memory architectures.
-• Through 2012 (Seiko Epson Corporation — FeRAM Device & Process Development):
-Led device physics and mass-production process engineering for Ferroelectric Random-Access Memory (FeRAM) in Epson’s semiconductor development division. Mastered coercive voltage tuning, polarization fatigue mitigation, and monolithic integration with mature CMOS processes.
-• 2013 – Present (Independent Research & Founding of Deagletworks):
-Following retirement from corporate employment in 2012, transitioned to completely independent research. Inspired by the discovery of Amplituhedron geometry (introduced in 2013) and 16-dimensional Sedenion hypercomplex algebra, synthesized four decades of expertise in defect quantum optics, precision sense-amplifier circuitry, and FeRAM manufacturing into the QPU-ARK / FePU Room-Temperature Non-von Neumann Processor. Between October and December 2026, filed a comprehensive portfolio of 12 foundational patents spanning physical devices, logic cores, hardware security, and biomedical systems, backed by verified RTL synthesis and hardware execution on commercial FPGAs (AMD/Xilinx Vivado / Artix-7).
+### 1. Career Trajectory & Origins of Innovation (40 Years of Semiconductor Physics & Memory Engineering)
 
-2. The Technological Lineage: Why QPU-ARK & FePU Were Inevitable
+* **Academic Foundation (Solid-State Quantum Physics & Optoelectronics):** Conducted university research on laser-induced optical and quantum responses of crystal lattice defects (color centers) in III-V compound semiconductors, establishing deep expertise in light-matter interaction within crystalline defects.
+* **1980s (Hitachi, Ltd. — Semiconductor Memory Circuit Design & Invention of the Double Sense Amplifier):** Served as a memory circuit designer in Hitachi’s semiconductor division. Invented and patented the Double Sense Amplifier, solving critical bit-line parasitic capacitance and micro-signal amplification challenges that laid foundational principles for high-speed, high-density memory architectures.
+* **Through 2012 (Seiko Epson Corporation — FeRAM Device & Process Development):** Led device physics and mass-production process engineering for Ferroelectric Random-Access Memory (FeRAM) in Epson’s semiconductor development division. Mastered coercive voltage tuning, polarization fatigue mitigation, and monolithic integration with mature CMOS processes.
+* **2013 – Present (Independent Research & Founding of Deagletworks):** Following retirement from corporate employment in 2012, transitioned to completely independent research. Inspired by the discovery of Amplituhedron geometry (introduced in 2013) and 16-dimensional Sedenion hypercomplex algebra, synthesized four decades of expertise in defect quantum optics, precision sense-amplifier circuitry, and FeRAM manufacturing into the QPU-ARK / FePU Room-Temperature Non-von Neumann Processor. Between October and December 2026, filed a comprehensive portfolio of 12 foundational patents spanning physical devices, logic cores, hardware security, and biomedical systems, backed by verified RTL synthesis and hardware execution on commercial FPGAs (AMD/Xilinx Vivado / Artix-7).
 
-Modern AI and quantum computing face two insurmountable walls: the cryogenic cooling and short coherence-time (T₂) bottleneck of conventional quantum machines, and the thermal, power, and software-vulnerability (TOCTOU) limits of von Neumann GPU/HBM architectures.
+### 2. The Technological Lineage: Why QPU-ARK & FePU Were Inevitable
+
+Modern AI and quantum computing face two insurmountable walls: the cryogenic cooling and short coherence-time ($T_2$) bottleneck of conventional quantum machines, and the thermal, power, and software-vulnerability (TOCTOU) limits of von Neumann GPU/HBM architectures.\
 The QPU-ARK / FePU architecture represents the logical convergence of four distinct technological pillars mastered across a single career:
-1. Quantum Optics of Crystal Defects (University Research): Enabled room-temperature spin manipulation via oxygen-vacancy color centers coupled with VCSEL optical microcavities.
-2. Manufacturable FeRAM Process Physics (Epson Era): Eliminated the need for multi-billion-dollar EUV lithography, allowing mass production on existing mature FeRAM lines (1.3 μm to 40 nm).
-3. Precision Micro-Signal Sense Amplification (Hitachi Era Double Sense Amplifier): Evolved into the non-destructive, virtual-ground Dual-Mode EDMR Sense Amplifier, capable of resolving picoampere-level spin-dependent tunneling currents without disturbing ferroelectric polarization.
-4. Sedenion & Amplituhedron Geometric Compression (Post-2013 Independent Research): Compressed multi-step matrix inference and post-quantum cryptographic signing into single-shot geometric volume computations completed well within room-temperature T₂ coherence limits.
-Statement of Intellectual Property Independence:
+
+1. **Quantum Optics of Crystal Defects (University Research):** Enabled room-temperature spin manipulation via oxygen-vacancy color centers coupled with VCSEL optical microcavities.
+2. **Manufacturable FeRAM Process Physics (Epson Era):** Eliminated the need for multi-billion-dollar EUV lithography, allowing mass production on existing mature FeRAM lines (1.3 μm to 40 nm).
+3. **Precision Micro-Signal Sense Amplification (Hitachi Era Double Sense Amplifier):** Evolved into the non-destructive, virtual-ground Dual-Mode EDMR Sense Amplifier, capable of resolving picoampere-level spin-dependent tunneling currents without disturbing ferroelectric polarization.
+4. **Sedenion & Amplituhedron Geometric Compression (Post-2013 Independent Research):** Compressed multi-step matrix inference and post-quantum cryptographic signing into single-shot geometric volume computations completed well within room-temperature $T_2$ coherence limits.
+
+**Statement of Intellectual Property Independence:**\
 All inventions, circuit implementations, and patent filings comprising the QPU-ARK and FePU portfolio were conceived and developed entirely independently by Isac Ashimov more than a decade after retiring from corporate employment in 2012, utilizing post-2013 mathematical physics (Amplituhedron geometry) and personal EDA/FPGA development environments. They are wholly independent of, and contain no trade secrets or employee inventions belonging to, any former employer.
 
-
+---
 
 # CPU-ARK & QPU-ARK: 非フォン・ノイマン型幾何学演算アーキテクチャ 特許ポートフォリオ
 
@@ -1367,7 +1343,7 @@ All inventions, circuit implementations, and patent filings comprising the QPU-A
 | **QPUARK-1** | 特願2026-222112 | 光共振型量子ネットワーク処理装置およびその製造方法 | ペロブスカイトFeRAM酸素空孔量子ビット、対向VCSEL複合光キャビティ、スピン緩和時間（$T_1, T_2$）光制御、ハイブリッド集積 |
 | **QPUARK-2** | 特願2026-222123 | マルチフェロイック量子統合プラットフォームおよび物理オペレーティング・システム | 最上層単結晶マルチフェロイック（Divine層）、SAW送受信アンテナ、環境波動検知、物理OS割り込み、エネルギーハーベスト |
 | **QPUARK-3** | 特願2026-223069 | 物理状態遷移を用いた情報処理装置、物理演算アクセラレータ、およびエッジAIデバイス | 完全オンチップ閉鎖物理演算系、1クロック再帰更新、ゼロ遅延アテンション、自律的緊急クロックフリーズ、耐タンパー |
-| **QPUARK-4** | 特願2026-223070 | 超高次元代数演算に基づくインメモリ・アテンション・プロセッサおよびその動作方法 | 16元数（Sedenion）演算、アンプリチューヘドロン体積一発代入、多値FeRAM（La:HfO\$\_2\$）3D多重積層、1.0ns永久循環ブート |
+| **QPUARK-4** | 特願2026-223070 | 超高次元代数演算に基づくインメモリ・アテンション・プロセッサおよびその動作方法 | 16元数（Sedenion）演算、アンプリチューヘドロン体積一発代入、多値FeRAM（La:HfO₂）3D多重積層、1.0ns永久循環ブート |
 | **QPUARK-5** | 特願2026-223072 | 常温量子ネットワーク処理装置、その駆動方法、および量子状態エラーキャリア制御システム | 120度位相差動的電場・メビウス循環、ピン留め酸素空孔（$V_O$, 4.1%比率）物理量子ビット、1ns/1GHz駆動、エラー訂正並列演算 |
 | **QPUARK-6** | 特願2026-226522 | 高次元幾何学演算に基づくオンチップ・アテンションによる推論・予測と、その動作方法、およびAIデバイス | 2層積層FeRAM（アテンション＆推論回帰）、3段階VCSEL分光スキャン（1024/512/64）、自律同期ガバナンス（物理OS）、ANGEL逆還流 |
 | **QPUARK-7** | 特願2026-241939 | 幾何学的状態空間演算装置、その制御方法、および細胞運命制御システム | ゲノム非改変エピジェネティクス制御、ツイスター座標・単体体積、多面体境界フィルタ（がん化回避）、iPS/ダイレクト・リプログラミング |
@@ -1410,6 +1386,8 @@ All inventions, circuit implementations, and patent filings comprising the QPU-A
 
 本ドキュメントに記載された技術仕様およびアーキテクチャは、2026年10月〜12月に出願完了した上記12件の日本国特許出願（優先権主張の基礎出願）に基づく公開技術情報です。商用利用・IPライセンス・共同研究に関するお問い合わせは、Deagletworks 公式リポジトリ経由でご連絡ください。
 
+---
+
 # CPU-ARK & QPU-ARK: Non-Von Neumann Geometric Computing Architecture Patent Portfolio
 
 **Author / IP Management:** Deagletworks / Isac-Ashimov\
@@ -1437,7 +1415,7 @@ This patent portfolio establishes a comprehensive hardware and physical-layer fo
 | **QPUARK-1** | JP 2026-222112 | Optical Resonance Quantum Network Processing Device and Manufacturing Method Thereof | Perovskite FeRAM oxygen-vacancy qubits, opposing VCSEL composite optical cavity, optical modulation of spin relaxation times ($T_1, T_2$), hybrid integration |
 | **QPUARK-2** | JP 2026-222123 | Multiferroic Quantum Integration Platform and Physical Operating System | Top-layer single-crystal multiferroic film (Divine layer), SAW transceiver antennas, ambient wave detection, hardware Physical OS interrupts, energy harvesting |
 | **QPUARK-3** | JP 2026-223069 | Information Processing Device Using Physical State Transition, Physics Accelerator, and Edge AI Device | Closed on-chip physical computing system, sub-1-clock recursive updates, near-zero latency attention, autonomous emergency clock freeze, tamper resistance |
-| **QPUARK-4** | JP 2026-223070 | In-Memory Attention Processor Based on Hyper-Dimensional Algebra and Operating Method Thereof | 16D Sedenion non-commutative/non-associative logic, one-shot Amplituhedron volume computation, multi-level 3D stacked FeRAM (La:HfO\$\_2\$), 1.0ns perpetual loop boot |
+| **QPUARK-4** | JP 2026-223070 | In-Memory Attention Processor Based on Hyper-Dimensional Algebra and Operating Method Thereof | 16D Sedenion non-commutative/non-associative logic, one-shot Amplituhedron volume computation, multi-level 3D stacked FeRAM (La:HfO₂), 1.0ns perpetual loop boot |
 | **QPUARK-5** | JP 2026-223072 | Room-Temperature Quantum Network Processing Device, Driving Method Thereof, and Quantum State Error Carrier Control System | 120-degree phase-shifted dynamic electric field (Möbius circulation), pinned oxygen-vacancy ($V_O$, 4.1% ratio) physical qubits, 1ns/1GHz operation, parallel error correction |
 | **QPUARK-6** | JP 2026-226522 | Inference and Prediction via On-Chip Attention Based on High-Dimensional Geometry, Operating Method, and AI Device | Dual-layer stacked FeRAM (attention & inference regression), 3-stage VCSEL spectral scanning (1024/512/64), autonomous sync governance (Physical OS), ANGEL feedback |
 | **QPUARK-7** | JP 2026-241939 | Geometric State-Space Computing Device, Control Method Thereof, and Cell Fate Control System | Non-genomic epigenetic control, twistor coordinates & simplex volume, polytope boundary filter (oncogenesis prevention), iPS & direct cell reprogramming |
@@ -1447,8 +1425,8 @@ This patent portfolio establishes a comprehensive hardware and physical-layer fo
 | **QPUARK-11** | JP 2026-283062 | "Physical Processing Unison" Hardware Security Processor for Non-Von Neumann Crypto, DeFi, and Next-Gen Public Infrastructure, Secure Wallet System, and Control Method | Atomic Check-to-Use coupling, glitch-free clock gating, 256-bit 4-lane ARX, FeRAM ping-pong audit banks, physical elimination of TOCTOU attacks |
 | **QPUARK-12** | JP 2026-287216 | Manufacturing Method of Ferroelectric-Memory-Embedded Quantum Computing Device, Readout Circuit, and Semiconductor Device | Monolithic masked differentiation of single HZO film (digital FeRAM + quantum Hf-FeRAM), optical guard ring, dual-mode EDMR sense amplifier, BIST repair |
 
-
 [PATENT_PORTFOLIO_JA.md](./PATENT_PORTFOLIO_JA.md)
+
 ---
 
 ## 3. Architectural Breakdown by Domain
@@ -1484,12 +1462,6 @@ The architectures and specifications described herein reflect public technical d
 
 © 2026 Deagletworks / Isac-Ashimov. All Rights Reserved.
 
-<p align="center">
-  <img src="./Crystal -ARK(OPU)C＠I_Press .jpeg" alt="Crystal-ARK-QPU by Deagletworks © Asset of Humanity" width="820">
-</p>
+<p align="center"> <img src="./Crystal -ARK(OPU)C＠I_Press .jpeg" alt="Crystal-ARK-QPU by Deagletworks © Asset of Humanity" width="820"> </p>
 
-<p align="center">
-  <strong>Crystal-ARK-QPU by Deagletworks © Asset of Humanity</strong><br>
-  C@I_Press アーキテクチャ統合パッケージのイメージ（ファブレス LSI-IP 提供モデル）<br>
-  <em>Conceptual package visualization of the C@I_Press Architecture (Fabless LSI-IP Licensing Model)</em>
-</p>
+<p align="center"> <strong>Crystal-ARK-QPU by Deagletworks © Asset of Humanity</strong><br> C@I_Press アーキテクチャ統合パッケージのイメージ（ファブレス LSI-IP 提供モデル）<br> <em>Conceptual package visualization of the C@I_Press Architecture (Fabless LSI-IP Licensing Model)</em> </p>
