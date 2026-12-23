@@ -161,7 +161,9 @@ No physical board loan paperwork or shipping costs are required. Start hardware 
 | **Step 2: Evaluation IP Generation & Delivery** | Deliver your customized **"Evaluation Package (`.bit` + I/O specification)"** electronically with baked-in parameters. | ① Target endpoint URL (if using API integration option)<br>② Evaluation FPGA board Device DNA (64-bit)<br>*Evaluation builds include a shot-count limit for verification.* |
 | **Step 3: On-Board Evaluation in Your Lab** | Flash onto your FPGA board and evaluate compute performance, power consumption, and 1 ns freeze behavior (includes online Q&A support). | On-site testing within your lab |
 | **Step 4: NDA + Billing Agreement (Mass-Production License) & Production Delivery** | Upon adoption approval, execute an **NDA and commercial billing agreement (initial NRE, per-unit royalty, and audit-cost function agreement)** to receive production `.bit` for a single product line. *To prevent unauthorized mass-production reuse of evaluation data, re-synthesis and production integration require an encrypted `.dcp` (separate contract).* | Production endpoint URL & mass-production contract code |
-| |  |  |
+| |PoC Evaluation Term (Up to 90 Days) & Remedies on Default
+
+If a renewal or mass-production agreement (NDA plus billing terms) is not executed by the end of the PoC evaluation period (up to 90 days under the NDA), a written cure/renewal notice will be issued. Uncured non-compliance following notice results in termination of business relations, license revocation (halting renewals and further builds, requiring lock/disposal of the evaluation setup, and disabling authentication/updates against the registered endpoint).  |  |
 
 <img width="1318" height="736" alt="image" src="https://github.com/user-attachments/assets/761862fb-4d5c-414a-8496-5c3e67d5ceca" />
 
