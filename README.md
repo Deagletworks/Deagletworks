@@ -175,7 +175,7 @@ QPU-ARK IPコア クライアント統合＆実機自動書き込みガイド　
 # QPU-ARK デザインセンター：IPパッケージ生成用 技術要件・ライセンスパラメータ提出シート
 **（NDA締結済・試作評価版 / 量産版 共通ビルド依頼フォーム）**
 
-本シートは、貴社専用の暗号化ネットリスト（IEEE 1735準拠 `.dcp` / `.edf`）またはASICハードマクロ（`.gds` / `.lef`）を生成するため、ハードウェア物理層へ焼き込む固有識別パラメータをご指定いただくためのフォームです。
+本シートは、貴社専用の暗号化ネットリスト（`.bit` ＋ I/O仕様書）を生成するため、ハードウェア物理層へ焼き込む固有識別パラメータをご指定いただくためのフォームです。
 ※ご記入いただいた内容に基づきビルドしたIPは、指定されたURL（URI）・契約コード・デバイス環境でのみ動作いたします。
 
 ---
@@ -190,7 +190,7 @@ QPU-ARK IPコア クライアント統合＆実機自動書き込みガイド　
 
 ---
 
-### 2. ハードウェアターゲット・インターフェース仕様
+### 2. 今後ご予定のハードウェアターゲット・インターフェース仕様
 * **ターゲットデバイス種別**： `[ FPGA / ASIC ]`
 * **具体的な型番 または プロセスノード**：
   * （FPGAの場合の例：最適推奨`xc7a35tcpg236-1 (Artix-7)` 等）
@@ -299,7 +299,7 @@ puts "DNA_LEN=[string length $dna] HEX64=$dna"
    評価環境の受領・検証後、当方の正規ライセンス（量産GO承認またはIP単価契約）を得ることなく、**上記機構と同一または均等な回路挙動・論理構成を実装した製品・ASIC・FPGAを製造・使用・販売した場合、開発手法の如何を問わず本IPからの不正流用・模倣および権利侵害に該当するものと判断し、差止請求・損害賠償請求を含む厳格な法的措置（訴訟提起）を講じます。**
 
 2. **リバースエンジニアリングの禁止**  
-   納品される暗号化ネットリスト（`.dcp` / `.edf` 等）・ハードマクロ・ビットストリームに対する逆アセンブル、回路抽出、解析、および評価対象デバイス（指定デバイスDNA）以外への複製・転用を一切禁止します。
+   納品される暗号化ネットリスト（`.bit` ＋ I/O仕様書 等）・ハードマクロ・ビットストリームに対する逆アセンブル、回路抽出、解析、および評価対象デバイス（指定デバイスDNA）以外への複製・転用を一切禁止します。
 
 3. **量産時のロゴ・識別表示義務**  
    正規の量産ライセンス契約に基づき商用出荷を行う製品・システムにおいては、当方指定のロゴ表記（`Powered by QPU-ARK` 等）または別途合意した識別表示の掲載を義務付けます。当該表示なく上記機構相当の動作が確認された場合も、未許諾実装（侵害品）として調査および法的措置の対象となります。
@@ -373,17 +373,15 @@ This document defines the official brand attribution and license display require
 | 区分 | 初期費用（税別） | 量産 | 納品・条件 |
 | :--- | :--- | :--- | :--- |
 | **PoC（評価）** | 30万円〜 | 不可 | 対象FPGAボード1枚（DNAロック・最大90日）向け `.bit` ＋ I/O仕様書 |
-| **量産** | 150万〜300万円 | 個別見積（参考：20〜100円/個） | 単一製品ライン向け本番 `.bit`（必要に応じ暗号化 `.dcp` / API連携時のみURL縛り） |
+| **量産** | 150万〜300万円 | 個別見積（参考：20〜100円/個） | 単一製品ライン向け本番 `.bit` |
 | **ASIC** | 個別見積 | 個別見積 | NDA後・ノード/PDK確定後に別途算定 |
 
 * **検証範囲:** 実機ピン／通信I/F（SPI / I2C / UART / APDU等）での動作確認のみ。
-* **内部デバッグ:** 相談により ILA 組み込み `.bit` ＋ `.ltx` を提供可能。
 
 
 ※上記金額は標準的な構成に基づく目安です。ターゲットデバイス規模・バス仕様・カスタマイズ要件に応じて個別にお見積りいたします。
 
 <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/7a2ae871-be53-4402-8d3e-e5ac2e9e78c1" />
-
 
 
 ### 【特別規定】会社法上の「大会社」およびグローバル巨大企業に対する特別ライセンス条件
@@ -406,7 +404,7 @@ This document defines the official brand attribution and license display require
 
 
 ### ７. ご返送先・お問い合わせ
-ご記入後、下記窓口までメールにてご返送ください。受領後、通常10〜20営業日程度にて、暗号化IPパッケージ（`.dcp` / `.edf` ＋ ブラックボックススタブファイル）を、確認のご連絡後当社基準にて適切と判断できる場合のみ、セキュアリンクにて納品いたします。
+ご記入後、下記窓口までメールにてご返送ください。受領後、通常10〜20営業日程度にて、暗号化IPパッケージ（`.bit` ＋ I/O仕様書）を、確認のご連絡後当社基準にて適切と判断できる場合のみ、セキュアリンクにて納品いたします。
 但し原則として、
 * **本サービスでは受託および契約について、当方にて適切と判断した場合のみ、ご連絡対応いたします。
 * **不適当と判断される場合には、ご回答含め一切の対応を致しませんので、予めご了解ください。
@@ -414,10 +412,6 @@ This document defines the official brand attribution and license display require
 * **事業主体**: Crystal-ARK（QPU-ARK 研究開発デザインセンター事業部）
 * **連絡先**: `kujiraairplane@gmail.com`
 
-
-【ご参考】顧客送付用：『御見積書 兼 IPライセンス条件提示書（完成版雛形）』概要__- 御見積金額・プラン....pdf
-<!--
-**Deagletworks/Deagletworks** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
@@ -433,16 +427,11 @@ Here are some ideas to get you started:
 
 # Deagletworks QPU-ARK Encrypted IP Package - Integration Guide
 
-本パッケージには、お客様のターゲットデバイスおよびエンドポイント環境にバインドされた暗号化済みRTL IPコア（Design Checkpoint: `.dcp`）が含まれています。
-
 ---
 
 ## 1. 同梱ファイル一覧
 
-* `<Package_ID>_locked.dcp` : 暗号化・合成済みIPコア本体（IEEE 1735準拠）
-* `<Package_ID>_blackbox_stub.v` : トップ階層インスタンス化・ピン配置確認用ブラックボックススタブ
-* `LICENSE_RECEIPT.txt` : 契約条件・バインド情報（Device DNA / Endpoint URL Hash / How Code）証明書
-* `README.md` : 本ドキュメント
+* `<Package_ID>`.bit` ＋ I/O仕様書
 
 ---
 
@@ -460,46 +449,10 @@ Here are some ideas to get you started:
 
 ---
 
-## 3. SoCトップ階層への統合手順
-
-### Step 1: モジュールのインスタンス化
-同梱の `*_blackbox_stub.v` を参照し、お客様のトップデザイン（またはブロックデザイン）に `qpu_system_amplituhedron_integrated_top` をインスタンス化してください。
-
-> **注意:** `*_blackbox_stub.v` はポート定義確認用です。実際の合成・配置配線（Implementation）時には、このスタブファイルではなく **`*_locked.dcp`** のみをプロジェクトに読み込ませてください（両方読み込むとモジュール重複エラーになります）。
-
-### Step 2: 拘束パラメータ・認証信号の接続
-本IPはハードウェアレベルでの不正利用防止機構（URL / Device DNA / How Code ガード）を内蔵しています。評価版（EVAL）ビルドの場合は、必ず `LICENSE_RECEIPT.txt` に記載されたターゲットFPGAの実機（一致する Device DNA）上で動作させてください。
-
-### Step 3: Vivado でのインテグレーション実行（Tcl例）
-```tcl
-# 1. 顧客側トップRTLおよび制約ファイルの読み込み
-read_verilog ./src/your_soc_top.v
-read_xdc     ./constraints/your_constraints.xdc
-
-# 2. 暗号化DCPの読み込み（スタブ.vは読み込まないこと）
-read_checkpoint ./ip/QPU_ARK_ClientA_Alpha_EVAL_xxxxxxxx_locked.dcp
-
-# 3. 合成および配置配線
-synth_design -top your_soc_top -part <Target_FPGA_Part>
-opt_design
-place_design
-route_design
-
-## 4. トラブルシューティング
-●ERROR: Vivado Design Suite cannot be launched because a valid license was not found.
-○Vivadoのライセンスマネージャー（XLCM）または環境変数 XILINX_LICENSE_FILE のパス設定を確認してください。また、WebPACK対象外の大型FPGA（Zynq UltraScale+ MPSoCの一部等）を使用している場合は、対象のライセンスシートが有効かご確認ください。
-●ERROR: [Vivado 12-13638] Failed to decrypt... / 復号エラー
-○Vivado のバージョンが 2026.1 未満である可能性があります。ツールバージョンをアップグレードして再試行してください。
-●実機動作時に guard_locked_status が解除されない（出力が固定される）
-○LICENSE_RECEIPT.txt に記載された Target Device DNA、Bound Endpoint URL（SHA-256上位128bitハッシュ）、および Contract How Code のレジスタ設定値が完全に一致しているかご確認ください。
-
-
-## 🔌 Artix-7（`xc7a35tcpg236-1`）1チップ統合・汎用I/Oラッパー実装事例
+## 🔌 Artix-7（`xc7a35tcpg236-1`）1チップ統合・汎用I/Oラッパー実装を今後ご検討の場合の事例
 **（顧客側でのSPI/GPIO直結およびピン制約テンプレート `.xdc` リファレンス）**
 
-当デザインセンターから納品される暗号化IPコア（`qpu_system_amplituhedron_integrated_top_locked.dcp`）は、普及型FPGA **AMD Artix-7（`xc7a35tcpg236-1`：Basys 3 / Cmod A7 等の標準パッケージ）** の論理リソースのわずか数％で動作します。
-
-そのため、空いているLUT・I/Oリソースにお客様側のシステムに合わせた **汎用I/Oラッパー（SPIスレーブ / 並列GPIO / UART等）** を外付けするだけで、外部メモリや追加マイコン不要の**「完全1チップ・セキュリティ＆AIコプロセッサ（およびeSIM代行モジュール）」**として即座に製品へ組み込むことが可能です。
+当デザインセンターから納品される暗号化IPコア（`.bit` ＋ I/O仕様書）は、普及型FPGA **AMD Artix-7（`xc7a35tcpg236-1`：Basys 3 / Cmod A7 等の標準パッケージ）** の論理リソースのわずか数％で動作します。
 
 以下に、顧客側トップ階層でのラッパー接続例（Verilog）およびピン制約テンプレート（`.xdc`）のリファレンスを公開いたします。
 
