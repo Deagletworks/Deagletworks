@@ -106,7 +106,11 @@ It can also replace AI inference currently run on legacy MCUs, CPUs, GPUs, and T
 
 For technical details, please refer to the `README.md` in `Crystal-Ark-White-Material`.
 
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/cee2cf77-d62f-4b01-874e-38bb40214772" /> <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/b730ee85-56d5-4dfb-a094-366c764a485e" />
+
+
+<img width="1318" height="736" alt="image" src="https://github.com/user-attachments/assets/9a6198e6-e1d3-4d66-bbfe-0b9ec90c5be0" />
+<img width="1318" height="736" alt="image" src="https://github.com/user-attachments/assets/6a8abd68-708c-4c74-a80a-c6f4c0281d4d" />
+
 
 # QPU-ARK Design Center: Contract IP Provision Service Guide
 
@@ -116,14 +120,18 @@ For technical details, please refer to the `README.md` in `Crystal-Ark-White-Mat
 
 The QPU-ARK Design Center delivers the **`QPU-ARK Digital IP Core`**—implementing next-generation physical-layer security (1-nanosecond clock-freeze defense nucleus) and 16-dimensional (Sedenion) / Amplituhedron geometric computation as pure digital logic—via electronic data delivery. *(Note: The QPU-ARK core device provided under this standard service is a digital product. Development and manufacturing of complete quantum-AI products require a separate manufacturing NDA and mass-production contract with our designated/brokered foundry partners.)*
 
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/59663145-48f7-478e-9e02-c90c8b9245ca" />
+
+<img width="1318" height="736" alt="image" src="https://github.com/user-attachments/assets/bea526d2-70d7-4faa-8730-2b8a03eee669" />
+
 
 ### Key Features of the Digital IP Core *(a cost-optimized 2D electronic circuit edition of the 3D quantum edition featuring ultra-low power, high-speed predictive inference, and quantum-era absolute information security)*
 
 * **Pure Digital Logic Requiring No Special Process (Full CMOS / FPGA Compatibility):** Requires no external HBM memory or exotic devices; integrates directly into standard FPGA evaluation boards or CMOS ASICs.
 * **1-Nanosecond (1-Clock) Physical-Layer Defense Nucleus:** Without waiting for software monitoring or OS boot, physically freezes the master clock in under 1 clock cycle upon detecting unauthorized pulses or hazards.
 * **URL-Bound & Passwordless Authentication (`qpu_url_bound_guard` Built-In):** Directly binds your service endpoint URL and contract code into hardware, realizing ID/passwordless physical-layer zero-trust authentication (4W proof token output).
-* **Low-Latency Host Bus Integration:** Offloads heavy computation and security via AXI4-Lite / PCIe bridges while retaining your existing CPU as a lightweight I/O controller. <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/88a956a8-8ac7-432c-803f-d617a6cc9380" />
+* **Low-Latency Host Bus Integration:** Offloads heavy computation and security via AXI4-Lite / PCIe bridges while retaining your existing CPU as a lightweight I/O controller. 
+
+<img width="1318" height="736" alt="image" src="https://github.com/user-attachments/assets/40585d79-482e-48aa-9793-132e01555ecd" />
 
 ---
 
@@ -137,7 +145,9 @@ To protect intellectual property and maintain security, RTL source code is stric
 * **Standard Digital IP License (Standard CMOS / FPGA Mass Production):** Mass production integrating the pure digital QPU-ARK core (1-clock freeze, ARX avalanche verification, 16D digital arithmetic) into existing SoCs or FPGAs is licensed **subject to executing an NDA and commercial billing agreement (NRE, IP unit price / unit royalty, and audit-cost function agreement)**.
 * **FeRAM-Integrated / Quantum-AI Manufacturing License (Special Process):** ASIC manufacturing incorporating on-chip non-volatile ferroelectric memory (FeRAM ping-pong banks) or full quantum-AI devices containing physical fluctuation elements requires an additional manufacturing NDA and mass-production/billing contract with our designated/brokered manufacturing partners, separate from the standard digital IP agreement.
 
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/d0e63561-6322-4aa0-8d4d-bac4c8c0b05e" />
+
+
+<img width="1318" height="736" alt="image" src="https://github.com/user-attachments/assets/06e7180c-d8b0-443d-a574-4382f94c713c" />
 
 ---
 
@@ -151,7 +161,9 @@ No physical board loan paperwork or shipping costs are required. Start hardware 
 | **Step 2: Evaluation IP Generation & Delivery** | Deliver your customized **"Evaluation Package (`.bit` + I/O specification)"** electronically with baked-in parameters. | ① Target endpoint URL (if using API integration option)<br>② Evaluation FPGA board Device DNA (64-bit)<br>*Evaluation builds include a shot-count limit for verification.* |
 | **Step 3: On-Board Evaluation in Your Lab** | Flash onto your FPGA board and evaluate compute performance, power consumption, and 1 ns freeze behavior (includes online Q&A support). | On-site testing within your lab |
 | **Step 4: NDA + Billing Agreement (Mass-Production License) & Production Delivery** | Upon adoption approval, execute an **NDA and commercial billing agreement (initial NRE, per-unit royalty, and audit-cost function agreement)** to receive production `.bit` for a single product line. *To prevent unauthorized mass-production reuse of evaluation data, re-synthesis and production integration require an encrypted `.dcp` (separate contract).* | Production endpoint URL & mass-production contract code |
-| <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/3fb6f589-139d-4c8b-be9f-b920c85b6822" /> |  |  |
+| |  |  |
+
+<img width="1318" height="736" alt="image" src="https://github.com/user-attachments/assets/761862fb-4d5c-414a-8496-5c3e67d5ceca" />
 
 ---
 
@@ -323,7 +335,9 @@ Select the appropriate standard attribution based on product size and medium (ch
 | **② Powered-By Badge**<br>Enclosures, catalogs, websites | `Powered by Crystal-ARK-QPU`<br>`Deagletworks © Asset of Humanity` | "Intel Inside"-style certification badge. |
 | **③ Embedded MCU Products**<br>`CPU-ARK` implementations | `CPU-ARK Inside \| Deagletworks © Asset of Humanity` | Standard attribution for embedded MCUs. |
 | **④ Compact Marking**<br>Silicon package engraving / ultra-small spaces | `DW-QPU-ARK ©` or `Deagletworks ©` | Use only where physical print area is limited. |
-| <img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/5c6a7c65-f070-4ec8-a512-d1590d9f3940" /> |  |  |
+|  |  |  |
+
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/6cf896e3-e037-490d-9979-b722ccfada8a" />
 
 ---
 
@@ -353,11 +367,16 @@ This IP is provided under **undisclosed RTL, undisclosed testbench, no simulatio
 
 *Amounts above are indicative baselines for standard configurations. Final quotes depend on target device scale, bus specs, and customization requirements.*
 
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/7a2ae871-be53-4402-8d3e-e5ac2e9e78c1" />
+
+
+<img width="1318" height="736" alt="image" src="https://github.com/user-attachments/assets/bfecdfdc-6deb-4b18-81e8-2dcd291e5b83" />
 
 ### \[Special Provision\] Licensing Terms for "Large Companies" & Global Mega-Enterprises
 
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/c39fcfd2-549b-4cfc-9740-ba1611e5f8b5" />
+
+
+<img width="1318" height="736" alt="image" src="https://github.com/user-attachments/assets/c12bdca0-a881-4e3c-9cf6-87ec0ad8f2fa" />
+
 
 Where a "Large Company" as defined under Article 2, Item 6 of the Japanese Companies Act (capital ≥ JPY 500M or total liabilities ≥ JPY 20B) or a global corporate entity of equivalent scale seeks to commercially deploy this IP package (encrypted netlist, hard macro, or design technology), the following provision from the technical reference ([Crystal-Ark-White-Material](https://github.com/Deagletworks/Crystal-Ark-White-Material)) applies in addition to or in lieu of standard pricing:
 
@@ -405,7 +424,9 @@ To avoid `"Valid license not found"` or decryption errors during integration bui
 2. **Target Device & License Requirement**
    * This IP is built for the `Target FPGA Part` listed in `LICENSE_RECEIPT.txt`.
    * Your Vivado environment must recognize a valid license supporting that target part (WebPACK / Standard Edition or commercial/evaluation license).
-   * Confirm that `XILINX_LICENSE_FILE` points to a valid `.lic` file path or license server (`port@host`). <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/b580b4bb-8a3e-4f17-9d97-56f555acff1d" />
+   * Confirm that `XILINX_LICENSE_FILE` points to a valid `.lic` file path or license server (`port@host`). 
+
+<img width="1318" height="736" alt="image" src="https://github.com/user-attachments/assets/f4e105d1-8717-46ea-b453-2f68b0fd2f12" />
 
 ---
 
@@ -542,7 +563,10 @@ set_false_path -from [get_ports ext_rst_n]
 
 ## 🚀 \[Industrial & Mass-Production Program\] Physical Quantum-AI Unified LSI (Full `qpu_unified_system_top`)
 
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/692b4728-9abc-48bb-8af9-fe016cc53fed" />
+
+
+<img width="1318" height="736" alt="image" src="https://github.com/user-attachments/assets/0ea14893-26f6-4bbf-ab10-6f9cd4d170b9" />
+
 
 In addition to the digital IP core for FPGAs/ASICs (Layer 1 Amplituhedron + 1 ns defense core in 2D silicon logic), we invite semiconductor manufacturers, device makers, infrastructure operators, and government agencies to collaborate on prototyping and mass-producing the **Physical Quantum-AI Unified LSI**, integrating **Layer 2 room-temperature ferroelectric memory (4-bank parallel FeRAM), 3-stage VCSEL optical scanning, and a 256-bit QuPUF physical unclonable key**.
 
@@ -566,14 +590,22 @@ Because this program involves specialized fabrication processes (monolithic inte
 | :--- | :--- | :--- | :--- |
 | **Phase 1: Prototype & Process Integration**<br>(MPW / Engineering Samples) | **Min. JPY 50M+**<br>(NRE, masks, fab run) | Sample Evaluation | • Full logical/physical design disclosure post strict NDA.<br>• Prototype wafer / ES chip fabrication and live quantum-inference / QuPUF validation with foundry partners. |
 | **Phase 2: Commercial Mass Production**<br>(Dedicated masks & production line) | **Several hundred million JPY+**<br>(Production tooling / masks) | **Several thousand JPY / chip**<br>(Industrial, auto, DC, mobile) | • Execution of **NDA + mass-production billing/manufacturing contract** and patent license.<br>• High-volume supply as ultra-low-power DC AI accelerators, physical eSIM/wallet chips for smartphones, and automotive/infrastructure security LSIs. |
-| <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/90142ab5-8504-42a9-af38-2e06642bdbe3" /> |  |  |  |
+|
+
+<img width="1318" height="736" alt="image" src="https://github.com/user-attachments/assets/e60993e0-724a-4ee5-81cb-19863d78d03b" />
+
+
+|  |  |  |
 
 * **Target Partners:** Domestic and global IDMs, foundries, major electronics/telecom infrastructure firms, data center operators, and strategic investors in next-generation AI hardware.
 * **Contact:** To initiate NDA execution and collaboration discussions, send your company name, department, and brief business plan to `kujiraairplane@gmail.com` *(replies sent selectively to qualified organizations)*.
 
 ### 🏭 Manufacturing Advantage: Zero Expensive ASML EUV Required — Mature 1.3µm FeRAM Lines Suffice
 
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/6c6eb001-8635-4646-9998-9177f057a792" /> https://note.com/kujiraairplane/n/n5586e8afc6be?magazine_key=m0aaa0bfd671f
+
+
+<img width="1318" height="736" alt="image" src="https://github.com/user-attachments/assets/4df7ac17-88e9-4daf-bbbd-1e616c19a146" />
+
 
 The defining advantage of the **Physical Quantum-AI Unified LSI (QPU-ARK)** is total independence from the von Neumann scaling race (3nm / 2nm):
 
@@ -599,7 +631,11 @@ Because it can be mass-produced at low cost on existing 1.3µm FeRAM lines and c
 
 * `C@I_Press`: *Cyber AI Predictive Response & Emotion Synthesis Synapse @ Quantum Processing Unison*
 
-<img width="1408" height="768" alt="Gemini_Generated_Image_bil24cbil24cbil2" src="https://github.com/user-attachments/assets/f5eb4f44-ad36-4175-ae9d-eaa3d90d70af" />
+
+
+<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/ab1e05a9-6b06-4cb9-b376-837c75c2d778" />
+
+
 
 | Deployment Domain / Device | Transformation via `QPU-ARK` (`C@I_Press` Chip) |
 | :--- | :--- |
@@ -616,7 +652,14 @@ When `C@I_Press` chips carrying unique physical security (256-bit QuPUF + URL-bi
 
 * **Autonomous Optimization of Public Infrastructure:** ID cards, transit passes, and public terminals resonate in real time via 4W physical proof, drastically cutting administrative overhead and fraud-defense costs.
 * **Enterprise Self-Inferencing Predictive Management:** Embedded `C@I_Press` nodes across corporate PCs, SSDs, logistics fleets, and factory equipment autonomously forecast demand, optimize supply chains, and circulate capital (`Xcise`) without power-hungry data centers.
-* **Seamless Daily Life for Individuals:** Personal phones, cards, and smart appliances are linked by unique physical keys, freeing users from passwords and data-breach anxiety. <img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/7bf6fda6-1a62-443d-b25c-96d94f1861ed" /> <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/a8de15a4-a395-4c00-ab7d-e93c00c206eb" /> <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/a97b3098-0f4d-4b01-9902-78b666c8c79d" />
+* **Seamless Daily Life for Individuals:** Personal phones, cards, and smart appliances are linked by unique physical keys, freeing users from passwords and data-breach anxiety.
+
+
+<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/90c9919c-670e-41bc-9ec5-c0652f87b885" />
+<img width="1318" height="736" alt="image" src="https://github.com/user-attachments/assets/61c21664-f3ba-4412-b402-d3402b7c71b5" />
+
+<img width="1318" height="736" alt="image" src="https://github.com/user-attachments/assets/4b03d047-a813-4776-b98c-58ab237cf29b" />
+
 
 ### ⚡ Scaling from Artix-7 (100 MHz Limit) to 1 GHz ASIC Performance
 
@@ -639,7 +682,24 @@ Compare real-world effectiveness using our sample RTL (`ref_toctou_sha256_boot_g
 
 *(See `BENCHMARK_VS_TOCTOU.md` in the repository for complete Vivado reproduction steps.)*
 
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/ba17379b-dac0-4397-ab57-44c2ac9aa7c0" /> <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/cd2e65e0-7418-4bba-9c85-6932a950a57b" /> <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/b2405886-022e-4dbe-bdb6-97d28535fa51" /> <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/64feaa52-ff8a-4e65-83ff-f95e1b7954cc" /> <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/9b1b82ae-69d7-40ea-8619-c3aa188c7c10" /> <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/10b6b61b-d920-4cd5-abc0-333005c7fd86" /> <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/f7b8e3e9-8036-4c1d-8ada-b3ed82902b87" /> <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/d591beb9-9555-46d7-8592-07e9491f4dcd" /> <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/252906c8-3c0a-45b1-bd2d-b214bc25d3e6" /> <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/e614a6c4-4036-4134-a4e6-3c2255490e67" /> <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/855acd71-fc85-49bf-a563-93c483dde86e" /> <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/1e3a1ac7-870e-4cc9-9796-14e151f765a1" /> <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/6e8dae3a-daaf-4e99-aa0f-7898d6285307" />
+
+
+
+
+<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/5120f52c-1085-4187-8951-bf2df8e1c190" />
+<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/1a90d697-4b4e-43bb-bb86-334369433b90" />
+<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/30f6112f-2f4c-43dd-944e-b0c4404fda8f" />
+<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/a6266cf9-2035-4f43-b1a1-4a661113cd6e" />
+<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/6be7ccd9-d937-4d03-bb4c-c7c817cdacf4" />
+<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/397649a2-5e7d-4e4f-801d-2c970e8e8b60" />
+<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/4196d0e2-cb09-49e9-ac66-360df884bcf1" />
+<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/0ac8f0a8-f846-40d8-9d34-8641eb2c7f30" />
+<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/19819469-850b-4190-85aa-ffa63cc300db" />
+<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/c197598e-eb54-40bc-a57f-b4ac46b4467b" />
+<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/7de7d40f-be54-4c55-ad76-ef5dfffd2867" />
+<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/e597960e-3c6b-4fc9-8ab7-bc987c1388d0" />
+<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/fd95fea0-7773-432c-b1da-36e8a45dd5bc" />
+
 
 # CRYSTAL-ARK Implementation & Applications
 
@@ -1096,5 +1156,7 @@ The architectures and specifications described herein reflect public technical d
 © 2026 Deagletworks / Isac-Ashimov. All Rights Reserved.
 
 <p align="center"> <img src="./Crystal -ARK(OPU)C＠I_Press .jpeg" alt="Crystal-ARK-QPU by Deagletworks © Asset of Humanity" width="820"> </p>
+
+
 
 <p align="center"> <strong>Crystal-ARK-QPU by Deagletworks © Asset of Humanity</strong><br> <em>Conceptual package visualization of the C@I_Press Architecture (Fabless LSI-IP Licensing Model)</em> </p>
