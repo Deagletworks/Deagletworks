@@ -1,4 +1,6 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24961699.svg)](https://doi.org/10.5281/zenodo.24961699)
+<img width="1200" height="293" alt="1787628237-cyMtH3OjA9sm2x7QYNwFe5Lu" src="https://github.com/user-attachments/assets/27398cfa-b2d9-4cc7-8e4f-83f24018c453" />
+
 
 🌐 **Language:** **日本語** | [English (Global Enterprise & Technical Portal)](./README.en.md) <img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/a9f814eb-039c-422b-b721-f64f289d7405" />
 
