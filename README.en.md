@@ -1,4 +1,6 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24961699.svg)](https://doi.org/10.5281/zenodo.24961699)
+<img width="1965" height="480" alt="Gemini_Generated_Image" src="https://github.com/user-attachments/assets/d04094cb-d669-4c10-81f3-d95c0e276ecf" />
+
 
 🌐 **Language:** [日本語 (Japanese)](./README.md) | **English (Global Enterprise & Technical Portal)** <img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/a9f814eb-039c-422b-b721-f64f289d7405" />
 
