@@ -1470,4 +1470,4 @@ The architectures and specifications described herein reflect public technical d
 
 <p align="center"> <img src="./Crystal -ARK(OPU)C＠I_Press .jpeg" alt="Crystal-ARK-QPU by Deagletworks © Asset of Humanity" width="820"> </p>
 
-<p align="center"> <strong>Crystal-ARK-QPU by Deagletworks © Asset of Humanity</strong><br> C@I_Press アーキテクチャ統合パッケージのイメージ（ファブレス LSI-IP 提供モデル）<br> <em>Conceptual package visualization of the C@I_Press Architecture (Fabless LSI-IP Licensing Model)</em> </p>
+<p align="center"> <strong>CRYSTAL-ARK™ powered by C@I_Press / Deagletworks © Asset of Humanity</strong><br> C@I_Press アーキテクチャ統合パッケージのイメージ（ファブレス LSI-IP 提供モデル）<br> <em>Conceptual package visualization of the C@I_Press Architecture (Fabless LSI-IP Licensing Model)</em> </p>
