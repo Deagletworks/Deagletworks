@@ -94,7 +94,8 @@
 
 ---
 
-<img width="1200" height="653" alt="716933339-b976fe0f-8fd5-42eb-9bce-640d5d6b018a" src="https://github.com/user-attachments/assets/0168faed-f69a-4acd-9f5d-8d57f4e69c16" />
+
+<img width="1344" height="756" alt="C＠I＿Press  CRYSTAL-ARK図形" src="https://github.com/user-attachments/assets/a5578af1-f2da-466f-bb7b-a99b78839015" />
 
 ## C@I_Press：有料サービスについてのご紹介 🔮
 
