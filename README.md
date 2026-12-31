@@ -1,3 +1,4 @@
+（CRYSTAL-ARK™ powered by C@I_Press / Deagletworks © Asset of Humanity）
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24961699.svg)](https://doi.org/10.5281/zenodo.24961699)
 <img width="1200" height="293" alt="1787628237-cyMtH3OjA9sm2x7QYNwFe5Lu" src="https://github.com/user-attachments/assets/27398cfa-b2d9-4cc7-8e4f-83f24018c453" />
 
