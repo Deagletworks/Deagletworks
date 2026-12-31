@@ -1165,4 +1165,4 @@ The architectures and specifications described herein reflect public technical d
 
 
 
-<p align="center"> <strong>Crystal-ARK-QPU by Deagletworks © Asset of Humanity</strong><br> <em>Conceptual package visualization of the C@I_Press Architecture (Fabless LSI-IP Licensing Model)</em> </p>
+<p align="center"> <strong>CRYSTAL-ARK™ powered by C@I_Press / Deagletworks © Asset of Humanity</strong><br> <em>Conceptual package visualization of the C@I_Press Architecture (Fabless LSI-IP Licensing Model)</em> </p>
