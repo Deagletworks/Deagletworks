@@ -1,3 +1,4 @@
+（CRYSTAL-ARK™ powered by C@I_Press / Deagletworks © Asset of Humanity）
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24961699.svg)](https://doi.org/10.5281/zenodo.24961699)
 <img width="1965" height="480" alt="Gemini_Generated_Image" src="https://github.com/user-attachments/assets/d04094cb-d669-4c10-81f3-d95c0e276ecf" />
 
